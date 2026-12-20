@@ -1,0 +1,317 @@
+OUTPUT /home/tahiti/ReliefForge/STATS/FINAL/run_20261220_181831_507245
+[SCAN] AUTO_V48
+  AUTO_V48 500
+  AUTO_V48 1000
+[TABLE] AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/STATS/candidates.csv 140.6 MiB
+[TABLE] AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/STATS/selected.csv 4.6 MiB
+  AUTO_V48 1500
+[TABLE] AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/STATS/candidates.csv 1.1 MiB
+[SCAN] PARETO_V3
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/03e8529c18bdfb2316.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/08801b04691c6a4a2f.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/0a6533a6ce4cda2dbb.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/17955b0caae04d4f0c.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/1efc5d4d2985f490cb.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/23dd5c748a0a471956.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/2f8d6d5006f1a88f2d.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/3928d1af273ea04975.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/477fc4590bdd17b0ab.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/4da825263e2d7b5b86.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/52d7fc525f771857be.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/5ef5f7b38ed6fbd455.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/5fe3bfd1422fc5307f.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/60baf1d01f3b7c2575.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/61b1975b2eb1287653.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/62d0f17c19cc8f66f6.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/727457a862311b2cae.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/79bb4367ddd3924a36.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/7a90df513e9594d00a.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/7d58192845283aa622.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/7fcf32045a99f889eb.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/872a6568abc6936ddf.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/984d6cc5eac80c52b2.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/9d2e34f280ee77da0a.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/9e39b1500cf6cc1cd7.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/b6fcde4fb7fd3674ce.npz 2.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/bac3ac78597c734272.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/bc0a088c391f4bdc71.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/c278994cc69ee6fd6a.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/c37ab2a01f561d32fe.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/c3af09b904a395d8b2.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/ccb5077898ed11a9ee.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/ebf483a2b4b0837252.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/facfbca025b897486d.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/micro__unet__f0/predictions/feecf8a450bcfc6fe9.npz 2.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/140f3803d8e2736e0c.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/2968d86f67f342cce9.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/3bee20079162f4e883.npz 8.9 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/4a11f502998b7843ab.npz 8.7 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/4af784e64bd5f9ded2.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/577f349798cbc94c4f.npz 9.0 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/6e4cf274cf4081df12.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/6fc283d0ceb75613af.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/8517ca3298155b7d6a.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/bb464f72a6905e2f99.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/bc94f6b54ced159141.npz 8.9 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/dcd2fa452a052090b3.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/e530e673f6f7b626bd.npz 8.8 MiB
+[TABLE] PARETO_V3/pilot_f0_s42/vision__unet__f0/predictions/f2e581b34be94dfe2c.npz 8.8 MiB
+[SCAN] PILOT
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_140f3803d8e2736e0c.npz 9.3 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_2968d86f67f342cce9.npz 9.6 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_3bee20079162f4e883.npz 9.3 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_4a11f502998b7843ab.npz 9.4 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_4af784e64bd5f9ded2.npz 9.5 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_577f349798cbc94c4f.npz 9.6 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_6e4cf274cf4081df12.npz 9.5 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_6fc283d0ceb75613af.npz 9.3 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_8517ca3298155b7d6a.npz 9.4 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_bb464f72a6905e2f99.npz 9.6 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_bc94f6b54ced159141.npz 9.6 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_dcd2fa452a052090b3.npz 9.5 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_e530e673f6f7b626bd.npz 9.4 MiB
+[TABLE] PILOT/validation_f0_20261108_194628_213195/groove_native_balanced/best_val_f2e581b34be94dfe2c.npz 9.4 MiB
+[SCAN] QUALITATIVE
+[SCAN] RESCUE
+[TABLE] RESCUE/sanity_20261108_184042_001893/vision_n8_balanced/training_predictions.npz 2.6 MiB
+[TABLE] RESCUE/sanity_20261108_184042_001893/vision_n8_original/training_predictions.npz 2.5 MiB
+[SCAN] RFSeg2
+[SCAN] ReliefForgeBench_v2_5313536702
+[SCAN] ReliefForgeBench_v2_a248341f43
+[SCAN] ReliefForge_4_5
+[TABLE] ReliefForge_4_5/reference/controls44.csv 1.4 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/bands.csv 1.5 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/by_specimen.csv 1.8 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/candidate_objectives.csv 10.8 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/estimates.csv 49.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/fixed_grid_pairs.csv 2.0 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/intervals.csv 1.8 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/paired.csv 3.8 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/predictive_bounds.csv 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/profiles.csv 5.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/scores.csv 5.8 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-01_i.npz 1.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-02_i.npz 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-07_i.npz 1.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-08_i.npz 1.7 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-09_i.npz 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-11_i.npz 1.6 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-13_i.npz 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/results/draws/LA-14_i.npz 1.6 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-01_i.json.gz 1.5 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-01_i.npz 1.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-02_i.json.gz 1.4 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-02_i.npz 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-04_i.json.gz 1.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-05_i.json.gz 1.3 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-06_i.json.gz 1.3 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-07_i.json.gz 1.4 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-07_i.npz 1.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-08_i.json.gz 2.0 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-08_i.npz 1.7 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-09_i.json.gz 1.4 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-09_i.npz 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-11_i.json.gz 2.0 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-11_i.npz 1.6 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-12_i.json.gz 1.2 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-13_i.json.gz 1.4 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-13_i.npz 1.1 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-13_ii.json.gz 1.0 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-14_i.json.gz 2.0 MiB
+[TABLE] ReliefForge_4_5/work/run01/units/LA-14_i.npz 1.6 MiB
+[SCAN] ReliefForge_4_6
+[TABLE] ReliefForge_4_6/engine45/reference/controls44.csv 1.4 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/candidates.csv 14.6 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/conditional.csv 1.6 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/controls.csv 5.9 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/decisions.csv 3.9 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/paired.csv 1.2 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/profiles.csv 5.2 MiB
+[TABLE] ReliefForge_4_6/work/run01/results/scores.csv 1.8 MiB
+[SCAN] ReliefForge_5_0
+[TABLE] ReliefForge_5_0/plan_full.json 40.3 MiB
+[TABLE] ReliefForge_5_0/STATS/all_runs.csv 871.2 MiB
+[TABLE] ReliefForge_5_0/STATS/pareto_fronts.csv 57.0 MiB
+[TABLE] ReliefForge_5_0/STATS/specimen_summary.csv 1.4 MiB
+[SCAN] ReliefForge_6_0
+[TABLE] ReliefForge_6_0/work/full/SECTIONS/rf5_associations.csv 69.7 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/ablation.csv 1.1 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/basis.csv 26.7 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/conditional_real.csv 4.3 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/learned_basis.csv 1.3 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/maps.csv 3.3 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/moo.csv 1.7 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/perturb.csv 3.2 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/propagation.csv 8.7 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/simulation.csv 10.1 MiB
+[TABLE] ReliefForge_6_0/work/full/STATS/stress.csv 3.8 MiB
+[SCAN] ReliefForge_Seg
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-02_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-02_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-12_i/groove.npz 5.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-12_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-15_i/groove.npz 5.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-15_ii/groove.npz 5.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-17_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold0/predictions/LA-17_ii/groove.npz 5.5 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-05_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-05_ii/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-06_i/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-06_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-11_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-11_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-16_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold1/predictions/LA-16_ii/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold2/predictions/LA-08_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold2/predictions/LA-08_ii/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold2/predictions/LA-10_i/groove.npz 5.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold2/predictions/LA-10_ii/groove.npz 5.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold2/predictions/LA-13_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold2/predictions/LA-13_ii/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold3/predictions/LA-04_i/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold3/predictions/LA-04_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold3/predictions/LA-07_i/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold3/predictions/LA-07_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold3/predictions/LA-09_i/groove.npz 5.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold3/predictions/LA-09_ii/groove.npz 5.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold4/predictions/LA-01_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold4/predictions/LA-01_ii/groove.npz 5.3 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold4/predictions/LA-03_i/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold4/predictions/LA-03_ii/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold4/predictions/LA-14_i/groove.npz 5.5 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/geo/fold4/predictions/LA-14_ii/groove.npz 5.4 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-02_i/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-02_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-12_i/groove.npz 1.9 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-12_ii/groove.npz 1.9 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-15_i/groove.npz 1.8 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-15_ii/groove.npz 1.8 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-17_i/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold0/predictions/LA-17_ii/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-05_i/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-05_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-06_i/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-06_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-11_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-11_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-16_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold1/predictions/LA-16_ii/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold2/predictions/LA-08_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold2/predictions/LA-08_ii/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold2/predictions/LA-10_i/groove.npz 1.8 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold2/predictions/LA-10_ii/groove.npz 1.8 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold2/predictions/LA-13_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold2/predictions/LA-13_ii/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold3/predictions/LA-04_i/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold3/predictions/LA-04_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold3/predictions/LA-07_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold3/predictions/LA-07_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold3/predictions/LA-09_i/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold3/predictions/LA-09_ii/groove.npz 2.0 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold4/predictions/LA-01_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold4/predictions/LA-01_ii/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold4/predictions/LA-03_i/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold4/predictions/LA-03_ii/groove.npz 2.1 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold4/predictions/LA-14_i/groove.npz 2.2 MiB
+[TABLE] ReliefForge_Seg/work/ti_oof/unet/fold4/predictions/LA-14_ii/groove.npz 2.1 MiB
+[SCAN] STATS
+[TABLE] STATS/SEG_BRIDGE_20261220_095328_826878/rf5_associations.csv 69.7 MiB
+[TABLE] STATS/V48_CORRECTED/selected_with_metadata.csv 4.7 MiB
+[SCAN] TEST_V47
+[SCAN] experiments_adaptive_v2
+  experiments_adaptive_v2 500
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_blur_1.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_blur_2.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_blur_3.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_contrast_1.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_contrast_2.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_contrast_3.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_noise_1.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_noise_2.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_noise_3.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_occlusion_1.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_occlusion_2.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/corrupt_occlusion_3.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__no_smooth__f0/test.npz 1.1 MiB
+[TABLE] experiments_adaptive_v2/runs/micro__unet__f0/controls/ridge_image/test.npz 1.3 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_13__f0/test.npz 1.3 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_13__f1/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_13__f2/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_5__f0/test.npz 1.3 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_5__f1/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_5__f2/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_9__f0/test.npz 1.3 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_9__f1/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__bspline_9__f2/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__cheb_5__f0/test.npz 1.3 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__cheb_5__f1/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__cheb_5__f2/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__poly_5__f0/test.npz 1.3 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__poly_5__f1/test.npz 1.2 MiB
+[TABLE] experiments_adaptive_v2/runs/representation__poly_5__f2/test.npz 1.2 MiB
+  experiments_adaptive_v2 1000
+[TABLE] experiments_adaptive_v2/runs/vision__segformer__f0/cal.npz 7.4 MiB
+[TABLE] experiments_adaptive_v2/runs/vision__segformer__f0/test.npz 12.4 MiB
+[TABLE] experiments_adaptive_v2/runs/vision__unet__f0/cal.npz 7.4 MiB
+[TABLE] experiments_adaptive_v2/runs/vision__unet__f0/test.npz 12.3 MiB
+
+ Ti_consensus_paired 
+   control       metric  sections  groups  consensus  baseline   delta      lo      hi       p    holm
+ adaptive interval_iou        21      12    0.82997   0.55520 0.27477 0.20298 0.34390 0.00049 0.03125
+  no_grid interval_iou        21      12    0.82997   0.39839 0.43158 0.34151 0.52073 0.00049 0.03125
+watershed interval_iou        21      12    0.82997   0.49684 0.33313 0.17571 0.51422 0.00098 0.06055
+   frangi interval_iou        21      12    0.82997   0.47156 0.35841 0.22209 0.49959 0.00098 0.06055
+
+ Ti_1D 
+          method  interval_iou  within5  edge_mae_um  width_ae_um  recall   FPR
+      consensus       0.82997  0.83333      3.42642      6.13330 1.00000 0.750
+       fallback       0.76038  0.66667      7.70956     14.63102 1.00000 1.000
+            rf6       0.75306  0.58333      7.40100     14.42508 1.00000 1.000
+      rf1_local       0.70627  0.70833      5.05395      8.66877 0.95238 0.750
+     local_otsu       0.69708  0.70833      5.46512      9.55963 0.95238 0.750
+           otsu       0.68829  0.50000      8.80601     17.26936 0.95238 1.000
+         strict       0.67343  0.50000      7.99905     15.73645 0.95238 1.000
+        seg2_dp       0.65658  0.64583      2.85535      5.07109 0.71429 0.750
+   local_refine       0.65608  0.64583      2.85536      5.16247 0.71429 0.750
+           mask       0.65491  0.66667      2.71831      4.61428 0.71429 0.750
+no_longitudinal       0.59465  0.50000      4.86552      9.00008 0.71429 0.750
+           unet       0.58826  0.50000      9.92998     19.20211 0.85714 1.000
+            geo       0.57641  0.50000     11.45126     22.32688 0.85714 1.000
+       adaptive       0.55520  0.41667      7.40115     14.18556 0.90476 1.000
+      watershed       0.49684  0.35417      6.25895     11.01032 0.76190 0.750
+         frangi       0.47156  0.18750      9.08326     17.94223 0.90476 1.000
+        no_grid       0.39839  0.18750      9.67978     18.94840 0.85714 0.875
+
+
+RF6 · Сводка по сохранённым результатам. Ti_1D — исходная сводка сечений A/B.
+    Ti_consensus_paired — поисковое сравнение на общих наблюдениях, разность Consensus минус контроль, одинаковый вес образцов, бутстрэп 95%, точный знаковый перестановочный тест, Holm по таблице. Границы и ширина условны.
+    E06_macro — сначала средние по изображениям в классе, затем по доступным классам, затем по seed. SD между seed. E06_pooled — исходное объединение каналов внутри seed.
+    iou_pos и dice_pos — только непустая эталонная маска. fp_empty — доля пустых эталонов с хотя бы одним ложным пикселем. fpr — пиксельная. Пустая ячейка означает отсутствие оценки. MCC и precision условны при пропусках.
+    ALL_METRICS.csv — среднее, SD и медиана по указанным единицам, с числом валидных строк и единиц. SD строк не является доверительным интервалом.
+    maps, rgb, pair_screen и vision описывают данные. transfer — инъекции. defects — объединение классов. conditional_real — условные алгоритмические цели. Профили, 1D и 2D не объединяются.
+    coverage_source — исходный журнал, может предшествовать E06. Исторические версии перечислены отдельно. Производные сводки, списки хешей и выборка ошибок повторно не учитываются.
+
+
+/home/tahiti/ReliefForge/ReliefForge_6_0/work/full/STATS/neural.csv NameError("name 'itertools' is not defined")
+Inventory only /home/tahiti/ReliefForge/ReliefForge_6_0/work/full/SECTIONS/rf5_associations.csv
+Inventory only /home/tahiti/ReliefForge/ReliefForge_6_0/work/full/SECTIONS/rf5_id_candidates.csv
+                       version  files  scored_sources  metric_rows  errors  duplicates  other     status
+                      AUTO_V48   1893            1402        59843       0         300    221     PARSED
+                     PARETO_V3    269              26          536       0           0    319     PARSED
+                         PILOT     54              38          203       0           4     24     PARSED
+                   QUALITATIVE      4               1           30       0           0     14     PARSED
+                        RESCUE     94              72          515       0          17     39     PARSED
+                        RFSeg2      3               2          182       0           0      5     PARSED
+ReliefForgeBench_v2_5313536702      2               0            0       0           0     22 NO_METRICS
+ReliefForgeBench_v2_a248341f43      2               0            0       0           2     22 NO_METRICS
+               ReliefForge_4_5    164              73        90006       0          38     73     PARSED
+               ReliefForge_4_6    151              55        28266       0          65     89     PARSED
+               ReliefForge_5_0     30              27        45467       0           0      0     PARSED
+               ReliefForge_6_0     47              34        22334       0           0   1071     PARSED
+               ReliefForge_Seg    192              57         1740       0          21    149     PARSED
+                         STATS    123              74         6229       0           2    146     PARSED
+                      TEST_V47     45              35         1112       0           5      0     PARSED
+       experiments_adaptive_v2   1149             592         1772       0          49    139     PARSED
+Issues: 3 
+ /home/tahiti/ReliefForge/STATS/FINAL/run_20261220_181831_507245/index.html 
+ /home/tahiti/ReliefForge/STATS/FINAL/run_20261220_181831_507245.zip

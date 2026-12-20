@@ -1,0 +1,11 @@
+block,fold,train_groups,val_groups,cal_groups,test_groups,overlap_pairs,prediction_rows
+micro,0,47,13,11,36,[],103
+ti,0,9,2,2,4,[],8
+ti,1,9,3,2,3,[],6
+ti,2,9,2,2,4,[],8
+ti,3,9,3,2,3,[],6
+ti,4,9,3,2,3,[],6
+vision,0,53,14,12,20,[],20
+representation,0,47,13,11,36,[],103
+representation,1,47,13,11,36,[],100
+representation,2,48,13,11,35,[],101

@@ -1,0 +1,7 @@
+id,group,domain,task,method,foreground,seconds,reference
+LA-08_i,LA-08,ti,groove,geo,90445,0.09101717686280608,none
+LA-08_ii,LA-08,ti,groove,geo,87454,0.09675343707203865,none
+LA-10_i,LA-10,ti,groove,geo,26479,0.09224868612363935,none
+LA-10_ii,LA-10,ti,groove,geo,27689,0.08937701117247343,none
+LA-13_i,LA-13,ti,groove,geo,82921,0.08757539698854089,none
+LA-13_ii,LA-13,ti,groove,geo,92153,0.09015195490792394,none

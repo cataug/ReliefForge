@@ -1,0 +1,285 @@
+{
+  "version": "4.6.0",
+  "eps_pct": [
+    5.0,
+    5.0,
+    5.0
+  ],
+  "mode": "cached",
+  "env": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "system": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+    "blas_threads": 1
+  },
+  "manifest": "fbe7f6af939584c578e911c21ba1e17793d6071576f150629deb0bca3cb7d978",
+  "protocol_sha256": "571cfc1dd2dfa2c46b680249744f4cd3c351a001855620a05f787a73325f7ae1",
+  "input_hashes": {
+    "LA-01_i": "d5a3fadf6c215cba646ee510e6cabd33f1dc59a4aca607411bd203d276b08006",
+    "LA-01_ii": "df8db020d89e1a69d324a5c83a4d7294f02954020c4c51e831b00d0a70fa3e97",
+    "LA-02_i": "32c2dd11131424ac4e7daa05973c85d8b82c1be929bedea7120ec82074d6497c",
+    "LA-02_ii": "3ae3ba6e04200de998bf763da8fb129c6ee0dd9c724b9623cbb4b951adea662a",
+    "LA-03_i": "d3cfec781cce9377580c1cf88d7541792a53ad4400e23a2a6c4ffd7c2180cafe",
+    "LA-03_ii": "f89f5b9f5bef3e077f5e5597db48176273dc8d1c42a2e327d12d9309d15a1f5c",
+    "LA-04_i": "cea9530679af4cd46ba64f006e22dfeab7e2c636fae3b53bd990aec8a5caed6f",
+    "LA-04_ii": "e65a7eb3bd8c97b7f861794d7934e249249ca4d216260274792fbb83222d0b24",
+    "LA-05_i": "4170a967dad09752879aaf6ae4aba3e922c67d4e3d5ff44ab79a16530e522141",
+    "LA-05_ii": "5af504bd407f57a2d6501f01cd01c970ec881eb337fc45f352fda9a2a5032e53",
+    "LA-06_i": "150d99da9ae5f55cf8518f6d3fe0be4bbb7cd0e2943a13b5fbcdea631dc3981c",
+    "LA-06_ii": "df7d579925fddb26a4a05affa8de2a7195505e42957c0dbcc1e5ac9228fa078c",
+    "LA-07_i": "3a72cd7841f2c40de267dc95eda064784dfb876266c92176a9c69495e20201b4",
+    "LA-07_ii": "e9425289d9ef6e344f155067a749fe515d8161be2e9930a793a56140435d3b86",
+    "LA-08_i": "79a95645814e0c013d50a82a0641bb3eab4dc8e8c5dc716fda4254413d0ff5ef",
+    "LA-08_ii": "10bb7c5521f582173fe1948542ab91709340cde6be71bf66ebc38a3e635648c9",
+    "LA-09_i": "3735ca73bed8243ab843e9e525575de51904312e6031ed0e642778957e9667c6",
+    "LA-09_ii": "1d2fedf09f646992d0f6f0433f65fc0050b2161aec04de7ffb9529bd761b04e1",
+    "LA-10_i": "d6a6220c372495f7d8202e9ae849d487f13f4537bbe2f2c5f8754eb1f6b701e6",
+    "LA-10_ii": "3de24c92aa6e642e76205a12380e0da8ea7dbded82c06c53a3ab59b2d770dbcb",
+    "LA-11_i": "82d83c243b145350e646bf492d2457f72bb394aa29b891ed3087e211086bcb62",
+    "LA-11_ii": "15017d2bf66371184e460faa2662bb6d1d3f7e44616fbe3e66911412d2235e33",
+    "LA-12_i": "12fcf10a3f0626cafded119f45b8adf2b6f72718f2960c0b09977c70de75b2e9",
+    "LA-12_ii": "74bd3b575dd85e643b49c403af1a8307af4d83f22436db6742df2717c9478f0e",
+    "LA-13_i": "fd390de9f96538bbc76e1d6dfa71234ad3593a2186ac5000c10da1968488095c",
+    "LA-13_ii": "01c027c66ae0eed0ed0da4e47c60f3a74ffe9263de047c562c21f863d5d1eddc",
+    "LA-14_i": "acbfc3ba2f0c18d952c68ad754d09771e20020ec3779241636943bc0da890999",
+    "LA-14_ii": "05abe88e60ccd71980ce63a1e54f6916fb8ca5022fe47172496de4efb2f2ab5b",
+    "LA-15_i": "1b50a6a01d94a220710c834ada275541a7287a07b747afd0c04d6161ad52e264",
+    "LA-15_ii": "7aa1d095d31c9e6ca2b9e3318653cca02cf2184ae73c9c507d6b44c1d91fc64a",
+    "LA-16_i": "e311dfb2d62cad7d913eee328d561e7f0cac50931b9a48a44ce92146451bbad2",
+    "LA-16_ii": "f10b0faf01f2d2da555bffd5efacc072ca7a4c4eff3ceb272e4a4ca9f4275236",
+    "LA-17_i": "04d78129bc478c43ca7484944c692d362b403f3322bbc96d555f8ee2cb11b9bd",
+    "LA-17_ii": "9140f93e3f4951cb517b1d17d8ded39c88d87f108610fa8228e0f160df53745f"
+  },
+  "jobs": 2,
+  "micro": {
+    "name": "LA-09_ii",
+    "n_profiles": 1,
+    "n_accepted": 1,
+    "seconds": 0.0854,
+    "peak_MiB": 156.67
+  },
+  "prior": {
+    "checks": {
+      "status": "PASS",
+      "methods": 44,
+      "pareto_choices": 485,
+      "fallback": 15,
+      "n_directional": 12481,
+      "paired_scores": 6233,
+      "transfer_summaries": 122,
+      "common": 139,
+      "calibrated_boxes": 2556,
+      "atol": 1e-07,
+      "rtol": 1e-07
+    },
+    "files_sha256": "94d76277a8f119c57dc0d70dade297f61c9c4776068e3c95023d86bc56fa1911",
+    "engine_environment": {
+      "python": "3.12.3",
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "system": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+      "blas_threads": 1
+    },
+    "prior_evaluation_sha": "758b901be1bdd63cc8caa271485e3f46c07aaa045b267ba36a35fa6e6320c4a5",
+    "engine_drift": null
+  },
+  "pilot": {
+    "status": "PASS",
+    "maps": [
+      "LA-09_ii",
+      "LA-04_ii",
+      "LA-11_ii"
+    ],
+    "matched": {
+      "mc": {
+        "mc": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6357208877546967,
+          "geom_rel": 0.14363032516340887,
+          "instability_um": 6.115042851435613
+        },
+        "moo": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6227953021379988,
+          "geom_rel": 0.13893575985754483,
+          "instability_um": 3.619565658409204
+        },
+        "bs5_positive": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6703583411592706,
+          "geom_rel": 0.14373404074036644,
+          "instability_um": 7.671456666385164
+        }
+      },
+      "mc_F": {
+        "mc_F": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6387379323587368,
+          "geom_rel": 0.14290653312945398,
+          "instability_um": 6.604751947983707
+        },
+        "moo": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6227953021379988,
+          "geom_rel": 0.13893575985754483,
+          "instability_um": 3.619565658409204
+        },
+        "bs5_positive": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6703583411592706,
+          "geom_rel": 0.14373404074036644,
+          "instability_um": 7.671456666385164
+        }
+      },
+      "mc_FG": {
+        "mc_FG": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6320821825901823,
+          "geom_rel": 0.14135925041442607,
+          "instability_um": 6.677994246911048
+        },
+        "moo": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6227953021379988,
+          "geom_rel": 0.13893575985754483,
+          "instability_um": 3.619565658409204
+        },
+        "bs5_positive": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6703583411592706,
+          "geom_rel": 0.14373404074036644,
+          "instability_um": 7.671456666385164
+        }
+      },
+      "minus_H": {
+        "minus_H": {
+          "n_ids": 10,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.7118224952251966,
+          "geom_rel": 0.1986090657169017,
+          "instability_um": 5.036747396175962
+        },
+        "moo": {
+          "n_ids": 10,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.7059616916227525,
+          "geom_rel": 0.19711815385705458,
+          "instability_um": 4.435355765925688
+        },
+        "bs5_positive": {
+          "n_ids": 10,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.776914379028252,
+          "geom_rel": 0.2034423702253597,
+          "instability_um": 8.228004286356962
+        }
+      },
+      "minus_W": {
+        "minus_W": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.634185524951996,
+          "geom_rel": 0.14386002518026636,
+          "instability_um": 6.096994953756121
+        },
+        "moo": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6227953021379988,
+          "geom_rel": 0.13893575985754483,
+          "instability_um": 3.619565658409204
+        },
+        "bs5_positive": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6703583411592706,
+          "geom_rel": 0.14373404074036644,
+          "instability_um": 7.671456666385164
+        }
+      },
+      "minus_A": {
+        "minus_A": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.630110606384835,
+          "geom_rel": 0.1431340191137763,
+          "instability_um": 5.812625229055222
+        },
+        "moo": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6227953021379988,
+          "geom_rel": 0.13893575985754483,
+          "instability_um": 3.619565658409204
+        },
+        "bs5_positive": {
+          "n_ids": 8,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.6703583411592706,
+          "geom_rel": 0.14373404074036644,
+          "instability_um": 7.671456666385164
+        }
+      },
+      "mc_or_trace": {
+        "mc_or_trace": {
+          "n_ids": 10,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.7501823582170706,
+          "geom_rel": 0.20855368359025347,
+          "instability_um": 6.824496861272905
+        },
+        "moo": {
+          "n_ids": 10,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.7059616916227525,
+          "geom_rel": 0.19711815385705458,
+          "instability_um": 4.435355765925688
+        },
+        "bs5_positive": {
+          "n_ids": 10,
+          "n_specimens": 3,
+          "n_families": 3,
+          "mae_fixed_um": 1.776914379028252,
+          "geom_rel": 0.2034423702253597,
+          "instability_um": 8.228004286356962
+        }
+      }
+    },
+    "note": "Feasibility test only. Technical success does not imply scientific superiority."
+  },
+  "bootstrap_seed": 441218,
+  "stats_seed": 461219,
+  "parent_peak_MiB": 353.04,
+  "worker_max_MiB": 151.34,
+  "seconds_before_pack": 37.194939225912094
+}

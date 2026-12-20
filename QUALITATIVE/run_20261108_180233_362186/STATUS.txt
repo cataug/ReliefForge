@@ -1,0 +1,56 @@
+ReliefForge — saved experiment status
+Work: /home/tahiti/ReliefForge/experiments_adaptive_v2
+Scheduled tasks: 112; blocked: 15; available: 97
+DONE with prediction/metrics files: 73/97 (75.3%)
+States: BLOCKED=15, DONE=73, QUEUED=23, RUNNING=1
+
+BLOCK                     ALL  DONE   RUN QUEUE  FAIL BLOCK OTHER
+micro                       24     8     1    15     0     0     0
+  MicroTopo: RGB -> profile
+representation              18    18     0     0     0     0     0
+  Profile reconstruction
+ti                          60    45     0     0     0    15     0
+  Ti: process -> profile
+vision                      10     2     0     8     0     0     0
+  Groove: defect segmentation
+
+MODEL / FOLDS OR MEMBERS: DONE / SCHEDULED
+  micro             da2                       1/ 3
+  micro             da3                       1/ 3
+  micro             no_smooth                 1/ 3
+  micro             no_uncertainty            1/ 3
+  micro             ours0                     1/ 3
+  micro             ours1                     1/ 3
+  micro             ours2                     1/ 3
+  micro             unet                      1/ 3
+  representation    bspline:13                3/ 3
+  representation    bspline:5                 3/ 3
+  representation    bspline:9                 3/ 3
+  representation    cheb:5                    3/ 3
+  representation    pca:5                     3/ 3
+  representation    poly:5                    3/ 3
+  ti                gpr                       5/ 5
+  ti                huber_mlp                 5/ 5
+  ti                mean                      5/ 5
+  ti                mlp                       5/ 5
+  ti                pgnn                      0/ 5
+  ti                physics_only              0/ 5
+  ti                physics_residual_gpr      0/ 5
+  ti                polynomial4_mlp           5/ 5
+  ti                rf                        5/ 5
+  ti                ridge                     5/ 5
+  ti                svr                       5/ 5
+  ti                xgb                       5/ 5
+  vision            segformer                 1/ 5
+  vision            unet                      1/ 5
+
+ACTIVE / REQUIRING ATTENTION
+  RUNNING: micro__da2__f1 device=cpu stage=training epoch=16/80
+
+Recorded model fits in completed tasks: 103; auxiliary CPU controls: 4.
+A scheduled task may include a small hyperparameter grid; derived ensembles add no training.
+Task percentage is not elapsed-time percentage. File presence is not an accuracy audit.
+Data micro: 304 observations, 107 groups
+Data ti: 34 observations, 17 groups
+Data ti_edm: 12 observations, 6 groups
+Data vision: 99 observations, 99 groups

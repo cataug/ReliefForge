@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "ti__polynomial4_mlp__f2",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "polynomial4_mlp",
+    "fold": 2,
+    "seed": 42,
+    "signature": "7f0bb2f80604e0cb29a1a410c324dcf7efe4b66b2639b4ddabb42713bb3ebc83"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

@@ -1,0 +1,25 @@
+block,fold,id,group,model,path_index,selected_path_mae_um,all_paths_mae_um,source,category,dice
+micro,0,38080499bb41b115b7,SEH-PVC-Schleifen,ensemble,2,3.507589101791382,3.6656150817871094,derived for plotting from /home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__ours0__f0/test.npz; /home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__ours1__f0/test.npz; /home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__ours2__f0/test.npz,,
+micro,0,38080499bb41b115b7,SEH-PVC-Schleifen,unet,2,3.3575265407562256,3.4951202869415283,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__unet__f0/test.npz,,
+micro,0,38080499bb41b115b7,SEH-PVC-Schleifen,da3,2,3.498547077178955,3.6579904556274414,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__da3__f0/test.npz,,
+micro,0,38080499bb41b115b7,SEH-PVC-Schleifen,da2,2,3.50235915184021,3.660947561264038,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__da2__f0/test.npz,,
+micro,0,742013de147b850792,Al2O3-Counterdisk-11,ensemble,2,2.0733516216278076,2.2392895221710205,derived for plotting from /home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__ours0__f0/test.npz; /home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__ours1__f0/test.npz; /home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__ours2__f0/test.npz,,
+micro,0,742013de147b850792,Al2O3-Counterdisk-11,unet,2,2.15083384513855,2.342633008956909,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__unet__f0/test.npz,,
+micro,0,742013de147b850792,Al2O3-Counterdisk-11,da3,2,2.070838212966919,2.2403416633605957,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__da3__f0/test.npz,,
+micro,0,742013de147b850792,Al2O3-Counterdisk-11,da2,2,2.0710341930389404,2.240186929702759,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/micro__da2__f0/test.npz,,
+ti,0,LA-01_ii_meanprofile,LA-01,gpr,0,0.4489413676627401,0.4489413676627401,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__gpr__f0/test.npz,,
+ti,0,LA-01_ii_meanprofile,LA-01,svr,0,0.22858774431740989,0.22858774431740989,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__svr__f0/test.npz,,
+ti,0,LA-01_ii_meanprofile,LA-01,xgb,0,0.18794187021641323,0.18794187021641323,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__xgb__f0/test.npz,,
+ti,0,LA-01_ii_meanprofile,LA-01,mlp,0,0.17663390934467316,0.17663390934467316,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__mlp__f0/test.npz,,
+ti,0,LA-12_ii_meanprofile,LA-12,gpr,0,6.0783987131589,6.0783987131589,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__gpr__f0/test.npz,,
+ti,0,LA-12_ii_meanprofile,LA-12,svr,0,6.295413508611513,6.295413508611513,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__svr__f0/test.npz,,
+ti,0,LA-12_ii_meanprofile,LA-12,xgb,0,6.340205808070367,6.340205808070367,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__xgb__f0/test.npz,,
+ti,0,LA-12_ii_meanprofile,LA-12,mlp,0,6.06221342086792,6.06221342086792,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/ti__mlp__f0/test.npz,,
+vision,0,ee5af7a15f72782615,ee5af7a15f727826159aead2a13c1dca41d79b3a4d42fc25fa146eca4a9b9ff5,segformer,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__segformer__f0/test.npz,burr,0.0
+vision,0,ee5af7a15f72782615,ee5af7a15f727826159aead2a13c1dca41d79b3a4d42fc25fa146eca4a9b9ff5,segformer,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__segformer__f0/test.npz,scratch,0.0
+vision,0,ee5af7a15f72782615,ee5af7a15f727826159aead2a13c1dca41d79b3a4d42fc25fa146eca4a9b9ff5,unet,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__unet__f0/test.npz,burr,0.0
+vision,0,ee5af7a15f72782615,ee5af7a15f727826159aead2a13c1dca41d79b3a4d42fc25fa146eca4a9b9ff5,unet,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__unet__f0/test.npz,scratch,0.0
+vision,0,f0de83cd1848afe1d6,f0de83cd1848afe1d6c735f36979d6f04a21816b3b99de6ddc4418f5aeee653c,segformer,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__segformer__f0/test.npz,burr,0.0
+vision,0,f0de83cd1848afe1d6,f0de83cd1848afe1d6c735f36979d6f04a21816b3b99de6ddc4418f5aeee653c,segformer,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__segformer__f0/test.npz,scratch,0.0
+vision,0,f0de83cd1848afe1d6,f0de83cd1848afe1d6c735f36979d6f04a21816b3b99de6ddc4418f5aeee653c,unet,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__unet__f0/test.npz,burr,0.0
+vision,0,f0de83cd1848afe1d6,f0de83cd1848afe1d6c735f36979d6f04a21816b3b99de6ddc4418f5aeee653c,unet,,,,/home/tahiti/ReliefForge/experiments_adaptive_v2/runs/vision__unet__f0/test.npz,scratch,0.0

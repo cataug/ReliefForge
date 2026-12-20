@@ -1,0 +1,9 @@
+learning
+Traceback (most recent call last):
+  File "/home/tahiti/ReliefForge/ReliefForge_6_0/main.py", line 200, in attempt
+    fn(*args)
+  File "/home/tahiti/ReliefForge/ReliefForge_6_0/main.py", line 307, in train
+    run(root, out, quick)
+  File "/home/tahiti/ReliefForge/ReliefForge_6_0/learning.py", line 169, in run
+    raise RuntimeError("GPU needs >=10 GiB free, rerun neural later")
+RuntimeError: GPU needs >=10 GiB free, rerun neural later

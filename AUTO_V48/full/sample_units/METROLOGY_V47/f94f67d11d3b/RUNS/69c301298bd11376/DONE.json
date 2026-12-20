@@ -1,0 +1,14 @@
+{
+  "status": "DONE",
+  "profile": "0342c559bcd9211f.npz",
+  "profile_id": "69c301298bd11376",
+  "n_candidates": 320,
+  "n_failures": 0,
+  "n_feasible": 70,
+  "n_pareto": 8,
+  "n_robust_feasible": 29,
+  "selected": 312,
+  "compact": 311,
+  "least_violation_index": 40,
+  "elapsed_sec": 3.472817084286362
+}

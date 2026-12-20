@@ -1,0 +1,7 @@
+{
+  "state": "BLOCKED_MODEL",
+  "updated": "2026-11-08T21:40:01.922285+03:00",
+  "task": "vision",
+  "model": "dinov2",
+  "reason": "dinov2: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/facebook/dinov2-small (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 7ac21ddb-e47c-49d1-a039-1cd8f8053af0)')"
+}

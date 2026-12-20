@@ -1,0 +1,9 @@
+source,status,n_candidates,n_consensus,n_accepted,noise_um
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-02_ii_meanprofile.csv,DONE,22,4,2,0.015708398591512327
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-01_ii_meanprofile.csv,DONE,31,9,4,0.013916717733688593
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-04_i_meanprofile.csv,DONE,19,5,5,0.47855442705139767
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-04_ii_meanprofile.csv,DONE,21,5,5,0.4484127232670161
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-02_i_meanprofile.csv,DONE,25,6,5,0.01754800147667562
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-01_i_meanprofile.csv,DONE,38,10,6,0.014731243336195467
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-03_ii_meanprofile.csv,DONE,34,9,6,0.020315100790342478
+/home/tahiti/ReliefForge/Ti6Al4V/Mean Profiles/csv/LA-03_i_meanprofile.csv,DONE,31,9,6,0.01946127288014287

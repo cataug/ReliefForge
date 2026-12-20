@@ -1,0 +1,3 @@
+domain,id,group,family,rgb,height,mask,kind,registered,eligible,invalid,dx_um,dy_um,dz_um
+micro,M_example,MT_specimen_01,process_01,MicroTopo/RGB/example.npy,MicroTopo/height/example.npy,,,0,0,,,,
+znse,Z_example,Z_specimen_01,process_02,ZnSe/original/SEM_01.png,,ZnSe/masks/SEM_01.png,independent,0,1,,,,

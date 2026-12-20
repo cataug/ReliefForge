@@ -1,0 +1,15 @@
+{
+  "job": {
+    "id": "ti__physics_only__f3",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "physics_only",
+    "fold": 3,
+    "seed": 42,
+    "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+    "signature": "990b903dba4e029ef8bf8f72f6f63bbfdf3b8fa8f2285a3198ddbfe572f3f1fd"
+  },
+  "signature": "990b903dba4e029ef8bf8f72f6f63bbfdf3b8fa8f2285a3198ddbfe572f3f1fd",
+  "status": "BLOCKED",
+  "reason": "No physics.json: physical units and beam calibration are unconfirmed"
+}

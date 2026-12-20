@@ -1,0 +1,92 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReliefForge · Разметка</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#11171d;color:#eef6fa;font:15px/1.48 system-ui,sans-serif}
+header,main{max-width:1180px;margin:auto;padding:18px 24px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #293943}
+h1{font-size:21px;margin:0}b{color:#65dfd4}small,.dim{color:#aec1cd}main{display:grid;grid-template-columns:1fr 315px;gap:24px}
+h2{font-size:16px;margin:0 0 7px}article{min-width:0} #pane{background:#060d11;overflow:auto;max-height:76vh}
+canvas{display:block;width:100%;image-rendering:pixelated;cursor:crosshair;touch-action:none}aside>div{border-top:1px solid #394651;padding:14px 0}
+button,select{cursor:pointer;background:#22333e;color:#eef6fa;border:1px solid #405461;border-radius:6px;padding:8px 11px;font:inherit;margin:2px 0}
+button:hover,select:hover{border-color:#62dace}button.active,.main{background:#70dfce;color:#0c202a;border-color:#70dfce}
+button:disabled{opacity:.55;cursor:default}#save{width:100%;font-weight:600}input{accent-color:#70dfce;vertical-align:middle}p{margin:.5em 0}
+#flag{color:#ffcb83}#count{font-variant-numeric:tabular-nums}label{display:block;margin:7px 0}
+@media(max-width:840px){main{grid-template-columns:1fr;padding:12px}header{padding:10px}#pane{max-height:61vh}}
+</style>
+<header><h1>ReliefForge <b> / </b> Разметка впадин</h1><span id="count"></span></header>
+<main><article><div id="pane"><canvas id="canvas"></canvas></div>
+<p class="dim" id="meta"></p><p><b>Бирюзовый</b> — впадина · <span style="color:#ffbe56">Жёлтый</span> — неопределённость · <span style="color:#ea85b4">Розовый</span> — нет измерения.</p>
+<small>Выделяйте центральное углубление между боковыми границами. Не включайте выступы и соседнюю текстуру. В местах пересечения отмечайте видимую впадину. Прерывайте маску, если рельеф этого требует. Неопределённые места помечайте «?». Пропуски прибора защищены.</small></article>
+<aside><h2>Карта <span id="num"></span></h2>
+<button id="prev">←</button> <select id="sel"></select> <button id="next">→</button>
+<p id="flag"></p><div>
+<button id="fg" class="active">Впадина</button> <button id="bg">Фон</button> <button id="ig">?</button>
+<label>Радиус <input id="radius" type="range" min="1" max="40" value="6"> <span id="rv">6</span> px</label>
+<label>Масштаб <select id="zoom"><option value="1">По ширине</option><option value="2">2×</option><option value="4">4×</option></select></label>
+<label>Маска <input id="opacity" type="range" min="0" max="100" value="54"></label>
+<button id="undo">Отменить</button> <button id="clear">Очистить</button>
+</div><div><h2>Разметка без подсказки</h2>
+<p class="dim">Изначально все измеренные пиксели считаются фоном. Перед сохранением проверьте весь кадр. Пока файл открыт, правки сохраняются в памяти.</p>
+<label><input id="confirm" type="checkbox"> Проверен весь кадр</label>
+<button class="main" id="save">Скачать маску PNG</button></div>
+<div><button id="draft">Загрузить авторазметку</button>
+<p class="dim">После просмотра этой подсказки маска получит статус corrected. Для независимого теста нужны отдельные разметчики, которые не видели прогноз.</p></div>
+</aside></main>
+<script>
+const data=/*DATA*/[], E=id=>document.getElementById(id),can=E('canvas'),ctx=can.getContext('2d',{willReadFrequently:true});
+let idx=0,paint=1,work={},cur,raw,ref,width,height,p0=null,loading=false;
+const read=async s=>{const im=new Image();im.src='data:image/png;base64,'+s;await im.decode();return im};
+function draw(){
+ if(!cur||loading)return;
+ const m=ctx.createImageData(width,height),a=+E('opacity').value/100; m.data.set(raw);
+ let n=0,u=0;
+ for(let j=0;j<cur.y.length;j++){
+  const t=cur.y[j];if(t===1)n++;if(t===255)u++;
+  if(t===0||ref[j]===255)continue;
+  const col=t===1?[0,240,195]:[255,175,45];for(let k=0;k<3;k++)m.data[j*4+k]=(1-a)*raw[j*4+k]+a*col[k]
+ }
+ ctx.putImageData(m,0,0);
+ E('meta').textContent=width+' × '+height+' пикс.   ·   Впадина '+n+'   ·   Исключено '+u+'   ·   Пропуски '+data[idx][3];
+ E('flag').textContent=cur.seen?'Коррекция черновика':'Без подсказки';
+ E('save').disabled=!E('confirm').checked;E('undo').disabled=!cur.undo.length;
+}
+async function go(k){
+ if(loading)return;loading=true;idx=(k+data.length)%data.length;p0=null;
+ E('sel').value=idx;E('num').textContent=(idx+1)+' / '+data.length;
+ E('count').textContent='Экспортировано '+Object.values(work).filter(x=>x.saved).length+' из '+data.length;
+ const [im,mask]=await Promise.all([read(data[idx][1]),read(data[idx][2])]);
+ width=can.width=im.width;height=can.height=im.height;
+ ctx.drawImage(im,0,0);raw=ctx.getImageData(0,0,width,height).data;
+ ctx.drawImage(mask,0,0);const pix=ctx.getImageData(0,0,width,height).data;
+ ref=Uint8Array.from({length:width*height},(_,i)=>pix[4*i]);
+ if(!work[idx])work[idx]={y:ref.map(t=>t===255?255:0),seen:false,undo:[]};
+ cur=work[idx];E('confirm').checked=false;loading=false;draw()
+}
+function backup(){cur.undo.push(cur.y.slice());if(cur.undo.length>15)cur.undo.shift();dirty()}
+function dirty(){cur.saved=false;cur.dirty=true;E('confirm').checked=false}
+function brush(e){
+ const q=can.getBoundingClientRect(),x=Math.floor((e.clientX-q.left)*width/q.width),y=Math.floor((e.clientY-q.top)*height/q.height),r=+E('radius').value;
+ const [u,v]=p0||[x,y],n=Math.max(1,Math.ceil(Math.hypot(u-x,v-y)));
+ for(let l=1;l<=n;l++){const cx=Math.round(u+(x-u)*l/n),cy=Math.round(v+(y-v)*l/n);
+ for(let b=Math.max(0,cy-r);b<=Math.min(height-1,cy+r);b++)for(let a=Math.max(0,cx-r);a<=Math.min(width-1,cx+r);a++){
+ const j=b*width+a;if((a-cx)**2+(b-cy)**2<=r*r&&ref[j]!==255)cur.y[j]=paint;}}
+ p0=[x,y];draw()
+}
+can.onpointerdown=e=>{if(loading)return;can.setPointerCapture(e.pointerId);backup();brush(e)};
+can.onpointermove=e=>{if(p0)brush(e)};can.onpointercancel=can.onpointerup=()=>p0=null;
+for(const [id,val] of [['fg',1],['bg',0],['ig',255]])E(id).onclick=()=>{paint=val;for(const k of ['fg','bg','ig'])E(k).classList.toggle('active',k===id)};
+E('opacity').oninput=draw;E('radius').oninput=()=>E('rv').textContent=E('radius').value;E('zoom').onchange=()=>can.style.width=(100*E('zoom').value)+'%';
+E('draft').onclick=()=>{if(!loading&&confirm('Заменить текущую маску черновиком и отметить просмотр подсказки?')){backup();cur.y=ref.slice();cur.seen=true;draw()}};
+E('clear').onclick=()=>{if(!loading){backup();cur.y=ref.map(t=>t===255?255:0);draw()}};
+E('undo').onclick=()=>{if(!loading&&cur.undo.length){cur.y=cur.undo.pop();dirty();draw()}};
+E('confirm').onchange=draw;
+E('save').onclick=()=>{
+ if(loading||!E('confirm').checked)return;
+ const c=document.createElement('canvas');c.width=width;c.height=height;const t=c.getContext('2d'),im=t.createImageData(width,height);
+ cur.y.forEach((v,i)=>{for(let k=0;k<3;k++)im.data[i*4+k]=v;im.data[i*4+3]=255});t.putImageData(im,0,0);
+ const a=document.createElement('a');a.download=data[idx][0]+(cur.seen?'.corrected':'.independent')+'.png';a.href=c.toDataURL();a.click();cur.saved=true;cur.dirty=false;
+ E('count').textContent='Экспортировано '+Object.values(work).filter(x=>x.saved).length+' из '+data.length
+};
+data.forEach((d,i)=>E('sel').add(new Option(d[0],i)));E('sel').onchange=()=>go(+E('sel').value);E('prev').onclick=()=>go(idx-1);E('next').onclick=()=>go(idx+1);
+window.onbeforeunload=e=>{if(Object.values(work).some(x=>x.dirty)){e.preventDefault();e.returnValue=''}};
+go(0);
+</script></html>

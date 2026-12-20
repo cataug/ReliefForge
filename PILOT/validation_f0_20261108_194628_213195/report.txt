@@ -1,0 +1,130 @@
+[19:46:28] ReliefForge-validation-pilot-1.0 — VALIDATION ONLY
+[19:46:28] Read: /home/tahiti/ReliefForge/experiments_adaptive_v2
+Write: /home/tahiti/ReliefForge/PILOT/validation_f0_20261108_194628_213195
+[19:46:28] MicroTopo target remains the original five measured profiles. Variance/calibration are not evaluated in this mean-prediction pilot.
+[19:46:28] Groove validation covers full native images; crop coordinates depend on image dimensions, not validation masks.
+[19:46:28] micro: train=133/47 groups, val=35/13 groups
+[19:46:28] vision: train=53/53 groups, val=14/14 groups
+[19:46:28] No live adaptive supervisor identified for this work directory.
+[19:46:30] Existing environment: torch=2.6.0+cu124; CPU threads=1; batch size=1 for images
+[19:46:30] [BASELINE] micro_zero: MAE=4.4378
+[19:46:30] [BASELINE] micro_train_mean: MAE=4.4548
+[19:46:30] [PLAN] 3 pilot fits; validation only; GPU allocator capped at 1 GiB
+[19:46:31] GPU admission after context: free=3.07 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:46:32] [TRAIN] micro_mse64: device=cuda, updates=600, accumulate=4, no NLL/smoothing
+[19:46:32] [VAL] micro_mse64 step=0: val_mae_um=4.5745, val_rmse_um=12.1490, skill0_pct=-3.0784, corr=0.0032, rq_ratio=0.2116, val_groups=13.0000
+[19:46:33]   micro_mse64 update=1/600 loss=1.66113 device=cuda
+[19:46:34]   micro_mse64 update=25/600 loss=1.73681 device=cuda
+[19:46:35]   micro_mse64 update=50/600 loss=5.63702 device=cuda
+[19:46:37]   micro_mse64 update=75/600 loss=1.01314 device=cuda
+[19:46:38]   micro_mse64 update=100/600 loss=3.78032 device=cuda
+[19:46:38] [VAL] micro_mse64 step=100: val_mae_um=4.4340, val_rmse_um=12.1218, skill0_pct=0.0873, corr=0.0793, rq_ratio=0.0540, val_groups=13.0000
+[19:46:40]   micro_mse64 update=125/600 loss=9.49929 device=cuda
+[19:46:41]   micro_mse64 update=150/600 loss=3.12666 device=cuda
+[19:46:42]   micro_mse64 update=175/600 loss=0.49322 device=cuda
+[19:46:44]   micro_mse64 update=200/600 loss=0.46408 device=cuda
+[19:46:44] [VAL] micro_mse64 step=200: val_mae_um=4.4377, val_rmse_um=12.1066, skill0_pct=0.0028, corr=0.1449, rq_ratio=0.2607, val_groups=13.0000
+[19:46:45]   micro_mse64 update=225/600 loss=0.99365 device=cuda
+[19:46:46]   micro_mse64 update=250/600 loss=0.50858 device=cuda
+[19:46:48]   micro_mse64 update=275/600 loss=1.89772 device=cuda
+[19:46:49]   micro_mse64 update=300/600 loss=3.67063 device=cuda
+[19:46:49] [VAL] micro_mse64 step=300: val_mae_um=4.4359, val_rmse_um=12.1341, skill0_pct=0.0446, corr=0.0567, rq_ratio=0.0705, val_groups=13.0000
+[19:46:51]   micro_mse64 update=325/600 loss=0.86338 device=cuda
+[19:46:52]   micro_mse64 update=350/600 loss=1.17742 device=cuda
+[19:46:53]   micro_mse64 update=375/600 loss=1.87067 device=cuda
+[19:46:55]   micro_mse64 update=400/600 loss=1.75445 device=cuda
+[19:46:55] [VAL] micro_mse64 step=400: val_mae_um=4.4486, val_rmse_um=12.1263, skill0_pct=-0.2422, corr=0.1068, rq_ratio=0.2393, val_groups=13.0000
+[19:46:56]   micro_mse64 update=425/600 loss=0.81434 device=cuda
+[19:46:57]   micro_mse64 update=450/600 loss=0.29364 device=cuda
+[19:46:59]   micro_mse64 update=475/600 loss=2.43608 device=cuda
+[19:47:00]   micro_mse64 update=500/600 loss=1.12891 device=cuda
+[19:47:00] [VAL] micro_mse64 step=500: val_mae_um=4.4515, val_rmse_um=12.1320, skill0_pct=-0.3068, corr=0.1147, rq_ratio=0.2412, val_groups=13.0000
+[19:47:02]   micro_mse64 update=525/600 loss=3.90557 device=cuda
+[19:47:03]   micro_mse64 update=550/600 loss=12.36258 device=cuda
+[19:47:04]   micro_mse64 update=575/600 loss=0.72564 device=cuda
+[19:47:06]   micro_mse64 update=600/600 loss=1.18374 device=cuda
+[19:47:06] [VAL] micro_mse64 step=600: val_mae_um=4.7312, val_rmse_um=12.1993, skill0_pct=-6.6115, corr=0.0021, rq_ratio=0.8310, val_groups=13.0000
+[19:47:06] [DONE] micro_mse64: {'val_mae_um': 4.433967507038361, 'val_rmse_um': 12.121784190178193, 'skill0_pct': 0.08726403391352555, 'corr': 0.0792697169758284, 'rq_ratio': 0.0539853429593136, 'val_groups': 13}
+[19:47:08] GPU admission after context: free=2.53 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:47:08] [TRAIN] micro_relative_mse64: device=cuda, updates=600, accumulate=4, no NLL/smoothing
+[19:47:08] [VAL] micro_relative_mse64 step=0: val_mae_um=4.5745, val_rmse_um=12.1490, skill0_pct=-3.0784, corr=0.0032, rq_ratio=0.2116, val_groups=13.0000
+[19:47:08]   micro_relative_mse64 update=1/600 loss=5.90097 device=cuda
+[19:47:09]   micro_relative_mse64 update=25/600 loss=0.99794 device=cuda
+[19:47:11]   micro_relative_mse64 update=50/600 loss=0.99963 device=cuda
+[19:47:12]   micro_relative_mse64 update=75/600 loss=1.00147 device=cuda
+[19:47:14]   micro_relative_mse64 update=100/600 loss=0.99839 device=cuda
+[19:47:14] [VAL] micro_relative_mse64 step=100: val_mae_um=4.4325, val_rmse_um=12.1214, skill0_pct=0.1204, corr=0.1376, rq_ratio=0.0370, val_groups=13.0000
+[19:47:15]   micro_relative_mse64 update=125/600 loss=1.00394 device=cuda
+[19:47:16]   micro_relative_mse64 update=150/600 loss=0.98043 device=cuda
+[19:47:18]   micro_relative_mse64 update=175/600 loss=0.98318 device=cuda
+[19:47:19]   micro_relative_mse64 update=200/600 loss=0.99478 device=cuda
+[19:47:19] [VAL] micro_relative_mse64 step=200: val_mae_um=4.4280, val_rmse_um=12.1199, skill0_pct=0.2208, corr=0.1536, rq_ratio=0.0608, val_groups=13.0000
+[19:47:21]   micro_relative_mse64 update=225/600 loss=0.99181 device=cuda
+[19:47:22]   micro_relative_mse64 update=250/600 loss=0.96992 device=cuda
+[19:47:23]   micro_relative_mse64 update=275/600 loss=0.98849 device=cuda
+[19:47:25]   micro_relative_mse64 update=300/600 loss=0.96737 device=cuda
+[19:47:25] [VAL] micro_relative_mse64 step=300: val_mae_um=4.4270, val_rmse_um=12.1245, skill0_pct=0.2446, corr=0.1071, rq_ratio=0.1238, val_groups=13.0000
+[19:47:26]   micro_relative_mse64 update=325/600 loss=0.99867 device=cuda
+[19:47:28]   micro_relative_mse64 update=350/600 loss=0.94661 device=cuda
+[19:47:29]   micro_relative_mse64 update=375/600 loss=0.98462 device=cuda
+[19:47:30]   micro_relative_mse64 update=400/600 loss=0.98574 device=cuda
+[19:47:31] [VAL] micro_relative_mse64 step=400: val_mae_um=4.4218, val_rmse_um=12.1221, skill0_pct=0.3613, corr=0.1674, rq_ratio=0.1222, val_groups=13.0000
+[19:47:32]   micro_relative_mse64 update=425/600 loss=0.99345 device=cuda
+[19:47:33]   micro_relative_mse64 update=450/600 loss=0.96707 device=cuda
+[19:47:35]   micro_relative_mse64 update=475/600 loss=0.96827 device=cuda
+[19:47:36]   micro_relative_mse64 update=500/600 loss=0.99180 device=cuda
+[19:47:36] [VAL] micro_relative_mse64 step=500: val_mae_um=4.4228, val_rmse_um=12.1202, skill0_pct=0.3400, corr=0.1540, rq_ratio=0.1109, val_groups=13.0000
+[19:47:38]   micro_relative_mse64 update=525/600 loss=0.99334 device=cuda
+[19:47:39]   micro_relative_mse64 update=550/600 loss=0.94054 device=cuda
+[19:47:40]   micro_relative_mse64 update=575/600 loss=0.97640 device=cuda
+[19:47:42]   micro_relative_mse64 update=600/600 loss=0.97714 device=cuda
+[19:47:42] [VAL] micro_relative_mse64 step=600: val_mae_um=4.4280, val_rmse_um=12.1231, skill0_pct=0.2213, corr=0.1347, rq_ratio=0.0557, val_groups=13.0000
+[19:47:42] [DONE] micro_relative_mse64: {'val_mae_um': 4.421804127784875, 'val_rmse_um': 12.122056381239359, 'skill0_pct': 0.36134734595399953, 'corr': 0.16735469393479901, 'rq_ratio': 0.12220975313217501, 'val_groups': 13}
+[19:47:43] Loading native Groove TRAIN/VAL images and original COCO masks
+[19:47:51] Native Groove ready: 67 images; no cal/test masks decoded
+[19:47:51] GPU admission after context: free=2.53 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:47:51] [TRAIN] groove_native_balanced: device=cuda, updates=400, accumulate=4, no NLL/smoothing
+[19:47:53]   Native validation: 5/14 full images tiled
+[19:47:56]   Native validation: 10/14 full images tiled
+[19:47:58] [VAL] groove_native_balanced step=0: val_dice=0.0016, dice_positive_burr=0.0035, dice_positive_scratch=0.0009, empty_fp_burr=1.0000, empty_fp_scratch=1.0000
+[19:48:19]   groove_native_balanced update=1/400 loss=0.85499 device=cuda
+[19:48:20]   groove_native_balanced update=25/400 loss=1.51070 device=cuda
+[19:48:22]   groove_native_balanced update=50/400 loss=0.89047 device=cuda
+[19:48:23]   groove_native_balanced update=75/400 loss=1.07938 device=cuda
+[19:48:25]   groove_native_balanced update=100/400 loss=0.42584 device=cuda
+[19:48:28]   Native validation: 5/14 full images tiled
+[19:48:30]   Native validation: 10/14 full images tiled
+[19:48:32] [VAL] groove_native_balanced step=100: val_dice=0.0251, dice_positive_burr=0.0490, dice_positive_scratch=0.0576, empty_fp_burr=1.0000, empty_fp_scratch=1.0000
+[19:48:54]   groove_native_balanced update=125/400 loss=0.45023 device=cuda
+[19:48:55]   groove_native_balanced update=150/400 loss=0.73939 device=cuda
+[19:48:57]   groove_native_balanced update=175/400 loss=0.32643 device=cuda
+[19:48:58]   groove_native_balanced update=200/400 loss=0.48833 device=cuda
+[19:49:01]   Native validation: 5/14 full images tiled
+[19:49:03]   Native validation: 10/14 full images tiled
+[19:49:06] [VAL] groove_native_balanced step=200: val_dice=0.0215, dice_positive_burr=0.0431, dice_positive_scratch=0.0432, empty_fp_burr=1.0000, empty_fp_scratch=1.0000
+[19:49:07]   groove_native_balanced update=225/400 loss=0.77071 device=cuda
+[19:49:09]   groove_native_balanced update=250/400 loss=0.50839 device=cuda
+[19:49:10]   groove_native_balanced update=275/400 loss=0.66540 device=cuda
+[19:49:12]   groove_native_balanced update=300/400 loss=0.73075 device=cuda
+[19:49:14]   Native validation: 5/14 full images tiled
+[19:49:17]   Native validation: 10/14 full images tiled
+[19:49:19] [VAL] groove_native_balanced step=300: val_dice=0.0154, dice_positive_burr=0.0287, dice_positive_scratch=0.0434, empty_fp_burr=1.0000, empty_fp_scratch=1.0000
+[19:49:20]   groove_native_balanced update=325/400 loss=0.20588 device=cuda
+[19:49:22]   groove_native_balanced update=350/400 loss=0.20506 device=cuda
+[19:49:24]   groove_native_balanced update=375/400 loss=0.39336 device=cuda
+[19:49:25]   groove_native_balanced update=400/400 loss=0.40281 device=cuda
+[19:49:28]   Native validation: 5/14 full images tiled
+[19:49:30]   Native validation: 10/14 full images tiled
+[19:49:32] [VAL] groove_native_balanced step=400: val_dice=0.0123, dice_positive_burr=0.0243, dice_positive_scratch=0.0259, empty_fp_burr=1.0000, empty_fp_scratch=1.0000
+[19:49:35]   Native validation: 5/14 full images tiled
+[19:49:37]   Native validation: 10/14 full images tiled
+[19:49:39] [DONE] groove_native_balanced: {'val_dice': 0.02509884788231987, 'dice_positive_burr': 0.048955823982738685, 'dice_positive_scratch': 0.05764892645604609, 'empty_fp_burr': 1.0, 'empty_fp_scratch': 1.0}
+[19:49:45] 
+PILOT SUMMARY — validation, not test
+[19:49:45] micro_zero: val_mae_um=4.4378, skill0_pct=0.0000, corr=nan, rq_ratio=0.0000
+[19:49:45] micro_train_mean: val_mae_um=4.4548, skill0_pct=-0.3824, corr=0.0149, rq_ratio=0.2033
+[19:49:45] micro_mse64: val_mae_um=4.4340, skill0_pct=0.0873, corr=0.0793, rq_ratio=0.0540
+[19:49:45] micro_relative_mse64: val_mae_um=4.4218, skill0_pct=0.3613, corr=0.1674, rq_ratio=0.1222
+[19:49:45] groove_native_balanced: val_dice=0.0251, dice_positive_burr=0.0490, dice_positive_scratch=0.0576, empty_fp_burr=1.0000, empty_fp_scratch=1.0000
+[19:49:45] Errors: 0
+OUTPUT: /home/tahiti/ReliefForge/PILOT/validation_f0_20261108_194628_213195

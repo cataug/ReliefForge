@@ -1,0 +1,41 @@
+id,table,rows,status,scope
+E01,maps,8750,evidence,hashes and observed support
+E02,maps,8750,evidence,orientation and scale
+E03,sections,1156,evidence,existing A/B only
+E04,reference,4000,evidence,synthetic reference recovery
+E05,simulation,44800,evidence,classical controls
+E06,neural,4860,evidence,optional neural suite
+E07,summary,17,evidence,native 1D scores
+E08,paired,64,evidence,RF1 plus local Otsu
+E09,transfer,46,evidence,Ti specimen injection
+E10,transfer,350,evidence,material injection where identified
+E11,transfer,350,evidence,process injection where identified
+E12,transfer,350,evidence,held-domain injection
+E13,maps,8750,evidence,height proposals
+E14,rgb,304,evidence,RGB proposals
+E15,pair_screen,69,evidence,heuristic alignment screen
+E16,pair_screen,69,evidence,single channels vs fusion
+E17,simulation,32900,evidence,known support
+E18,simulation,11900,evidence,injected support
+E19,simulation,44800,evidence,ten shapes
+E20,simulation,44800,evidence,width and depth
+E21,basis,60364,evidence,basis fits
+E22,ablation,4320,evidence,adaptive order
+E23,basis,60364,evidence,depth and area
+E24,basis,60364,evidence,parameter count
+E25,ablation,4320,evidence,objective removal
+E26,moo,6300,evidence,optional pymoo
+E27,moo,6300,evidence,geometry threshold
+E28,moo,6300,evidence,balanced and constrained
+E29,perturb,14400,evidence,fixed shifts
+E30,stress,14800,evidence,stress tests
+E31,uncertainty,3600,evidence,odd/even sensitivity
+E32,calibration,75,evidence,group calibration
+E33,simulation,44800,evidence,detector variants
+E34,ablation,4320,evidence,fit variants
+E35,propagation,32930,evidence,known injected geometry
+E36,sweep,3600,evidence,two-factor sweep
+E37,maps,8750,evidence,CPU timing
+E38,scaling,18,evidence,scaling
+E39,failures,44800,evidence,worst synthetic cases
+E40,scaling,18,evidence,same-process repeat

@@ -1,0 +1,3 @@
+reader,method,positive,detected,absent,fp_absent,excluded,interval_iou,interval_iou_groups,edge_mae_um,edge_mae_um_groups,width_ae_um,width_ae_um_groups
+A,unet,5,4,1,1,0,0.4597338873610896,3,8.634441028709412,2,17.26888205741882,2
+B,unet,5,4,0,0,1,0.4093137200888701,3,10.690268903709413,2,21.380537807418825,2

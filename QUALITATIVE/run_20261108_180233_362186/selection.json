@@ -1,0 +1,78 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "selection": "SHA256(seed:sample_id), distinct specimen groups; no error-based selection",
+  "seed": 42,
+  "selected": [
+    {
+      "block": "micro",
+      "fold": 0,
+      "id": "38080499bb41b115b7",
+      "group": "SEH-PVC-Schleifen",
+      "models": [
+        "ensemble",
+        "unet",
+        "da3",
+        "da2"
+      ]
+    },
+    {
+      "block": "micro",
+      "fold": 0,
+      "id": "742013de147b850792",
+      "group": "Al2O3-Counterdisk-11",
+      "models": [
+        "ensemble",
+        "unet",
+        "da3",
+        "da2"
+      ]
+    },
+    {
+      "block": "ti",
+      "fold": 0,
+      "id": "LA-01_ii_meanprofile",
+      "group": "LA-01",
+      "models": [
+        "gpr",
+        "svr",
+        "xgb",
+        "mlp"
+      ]
+    },
+    {
+      "block": "ti",
+      "fold": 0,
+      "id": "LA-12_ii_meanprofile",
+      "group": "LA-12",
+      "models": [
+        "gpr",
+        "svr",
+        "xgb",
+        "mlp"
+      ]
+    },
+    {
+      "block": "vision",
+      "fold": 0,
+      "id": "ee5af7a15f72782615",
+      "group": "ee5af7a15f727826159aead2a13c1dca41d79b3a4d42fc25fa146eca4a9b9ff5",
+      "models": [
+        "segformer",
+        "unet"
+      ]
+    },
+    {
+      "block": "vision",
+      "fold": 0,
+      "id": "f0de83cd1848afe1d6",
+      "group": "f0de83cd1848afe1d6c735f36979d6f04a21816b3b99de6ddc4418f5aeee653c",
+      "models": [
+        "segformer",
+        "unet"
+      ]
+    }
+  ],
+  "errors": [],
+  "style_source": "https://github.com/cataug/fractional-lora-unlearning/blob/main/FIGURES/build_figures.py",
+  "note": "Archived test predictions only; no inference or training. Spread is not a calibrated interval."
+}

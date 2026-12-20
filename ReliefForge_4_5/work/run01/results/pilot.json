@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "maps": [
+    "LA-09_ii",
+    "LA-04_ii",
+    "LA-11_ii"
+  ],
+  "pairs": 10,
+  "directional_mean": {
+    "base_geometry": 1.8651068176307863,
+    "bern5_pen3": 1.8536408413824528,
+    "bern6_positive": 1.8500795598092274,
+    "bs5_positive": 1.904178628762106,
+    "equal_sum": 1.839933525853926,
+    "fixed_bern5": 1.833653139016188,
+    "fixed_both": 1.9044888728182614,
+    "fixed_edges": 1.9048892449800203,
+    "fixed_line": 1.8996676505399086,
+    "fixed_spl5": 1.8346763676339084,
+    "geometry_only": 1.8529546634320735,
+    "joint": 1.8992826060139838,
+    "joint_geometry": 1.8403619980489911,
+    "joint_rep": 1.8861260722854696,
+    "moo": 1.8363686442905458,
+    "no_geometry": 1.8558301136038993,
+    "no_shape": 1.8369444474032055,
+    "no_stability": 1.828808600998999,
+    "shape_only": 1.8278966749832701,
+    "spl5_pen3": 1.854175719496207,
+    "stability_only": 1.8476619356147885,
+    "unpenalised": 1.8556602114336354
+  },
+  "diagnostic": true,
+  "adaptive_profiles": 33,
+  "reserve": 1,
+  "mean_front": 12.878787878787879,
+  "basis_counts": {
+    "ber3": 6,
+    "ber5": 5,
+    "ber7": 2,
+    "spl3": 6,
+    "spl5": 7,
+    "spl7": 7
+  },
+  "production_replacement": false
+}

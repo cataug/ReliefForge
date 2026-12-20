@@ -1,0 +1,34 @@
+{
+  "job": {
+    "id": "micro__da3__f0",
+    "block": "micro",
+    "dataset": "micro",
+    "model": "da3",
+    "fold": 0,
+    "seed": 42,
+    "signature": "da8e6fd9e3813732bc50b081622f065d9d0d1de6ca95408eddfa0c077fd01c62"
+  },
+  "signature": "da8e6fd9e3813732bc50b081622f065d9d0d1de6ca95408eddfa0c077fd01c62",
+  "status": "DONE",
+  "pid": 836604,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794078795.7957537,
+  "nice": 19,
+  "parameters": 34299465,
+  "trainable": 3873856,
+  "seconds": 13782.993660926819,
+  "latency_ms": 1620.4654880469511,
+  "peak_gpu_mib": 0.0,
+  "model_fits": 1,
+  "scale_um": 1.522680401802063,
+  "best_val": 4.431981711051403,
+  "device_history": [
+    {
+      "device": "cpu",
+      "start_epoch": 0,
+      "cpu_threads": 1,
+      "amp": false
+    }
+  ]
+}

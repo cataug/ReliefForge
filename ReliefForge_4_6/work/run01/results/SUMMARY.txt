@@ -1,0 +1,79 @@
+ReliefForge 4.6 | Ti6Al4V V1 | CPU
+H/W/A limits (%) = 5/5/5 | relative to the measured source proxy
+Maps 34, windows 284, source measurable 168, unresolved 116. Compact full windows 154/168.
+Strict profiles 452/500. No feasible candidate 33. Too few inner splits 15.
+Strict paired transfer 122/142. The all-44 matched comparison has 119 pairs.
+4.5 original selection within these limits 156/500. No rejected curve is counted as a compact fit.
+Conditional refits within limits 34686/57856, valid refits 55373.
+Only the source has hard bounds. Held-out half and human marks were not used to select the main model.
+
+Both halves accepted, matched IDs
+method                 N     MAE_um       G      Dcoef_um   abs_H_um   abs_W_um  abs_A_um2
+mc                    122    1.00442    0.25588    3.74793    3.42204    7.61856  108.47217
+zero                  122    1.87630    0.48591    0.00000   12.21761    7.71921  327.41054
+poly4                 122    0.99951    0.25729    3.55388    3.45382    7.71921  108.72293
+bs5_positive          122    1.00625    0.25725    4.25262    3.39008    7.71921  109.35997
+moo                   122    0.99321    0.25362    2.50860    3.48518    7.53930  107.73317
+fixed_bern5           122    0.99482    0.25388    2.49852    3.49674    7.54219  107.70407
+fixed_spl5            122    0.99512    0.25388    2.49865    3.49257    7.57620  107.68028
+joint_geometry        122    0.99094    0.25273    2.45321    3.47269    7.42000  107.41514
+spl5_pen3             122    0.99805    0.25498    2.50121    3.49212    7.71921  108.71020
+
+All eligible pairs, with measured trace on refusal
+method                 N     MAE_um       G      Dcoef_um   abs_H_um   abs_W_um  abs_A_um2
+mc_or_trace           142    1.06101    0.26017    3.91386    3.54644    8.94979  117.22969
+zero                  142    1.86193    0.48501    0.00000   12.10513    9.00726  324.91131
+poly4                 142    1.04167    0.26044    3.43953    3.54779    9.00726  117.14611
+bs5_positive          142    1.03786    0.25972    4.34779    3.41168    9.00726  117.14032
+moo                   142    1.03177    0.25811    2.43666    3.70389    8.89770  116.21873
+fixed_bern5           142    1.02850    0.25836    2.38454    3.71426    8.88364  116.34480
+fixed_spl5            142    1.02830    0.25824    2.45038    3.68303    8.90759  116.54064
+joint_geometry        142    1.02936    0.25771    2.39657    3.68947    8.81587  116.31092
+spl5_pen3             142    1.03042    0.25983    2.42059    3.74385    9.00726  117.08024
+
+Manual A, matched IDs
+method                 N     MAE_um       G      Dcoef_um   abs_H_um   abs_W_um  abs_A_um2
+mc                     18    0.24746    0.35393          -    1.22658    4.21390   35.40803
+zero                   18    1.58916    0.47085          -    9.84032    4.11111  277.30446
+poly4                  18    0.23234    0.35346          -    1.11731    4.11111   30.99653
+bs5_positive           18    0.20145    0.35287          -    0.91857    4.11111   30.71729
+moo                    18    0.30310    0.35673          -    1.74485    4.21390   41.64688
+fixed_bern5            18    0.30434    0.35625          -    1.65901    4.28243   43.06774
+fixed_spl5             18    0.30479    0.35621          -    1.65272    4.28243   43.04580
+joint_geometry         18    0.30601    0.35901          -    1.73301    4.17964   42.63932
+spl5_pen3              18    0.29765    0.35161          -    1.68802    4.11111   40.85641
+
+Manual B, matched IDs
+method                 N     MAE_um       G      Dcoef_um   abs_H_um   abs_W_um  abs_A_um2
+mc                     18    0.27710    0.36083          -    1.30116    3.46257   39.77566
+zero                   18    1.62585    0.47729          -    9.98110    3.63390  283.73620
+poly4                  18    0.26464    0.36117          -    1.18913    3.63390   35.17315
+bs5_positive           18    0.23269    0.36056          -    0.94789    3.63390   34.89007
+moo                    18    0.33419    0.36380          -    1.81942    3.52567   46.01451
+fixed_bern5            18    0.33235    0.36251          -    1.73445    3.45714   47.43469
+fixed_spl5             18    0.33280    0.36246          -    1.72811    3.45714   47.41228
+joint_geometry         18    0.33421    0.36571          -    1.80833    3.35435   47.02460
+spl5_pen3              18    0.32982    0.36025          -    1.76320    3.63390   45.22077
+
+Coverage and sensitivity (all numbers are counts)
+method                accepted/500     full/168     pairs/142
+mc                        452          154           122
+minus_H                   485          163           139
+minus_W                   452          154           122
+minus_A                   454          154           123
+mc_F                      452          154           122
+mc_FG                     452          154           122
+mc_spl5                   421          142           114
+mc_ber5                   382          133            96
+sweep_2                   411          143           108
+sweep_5                   452          154           122
+sweep_10                  473          160           130
+sweep_15                  479          163           133
+sweep_20                  482          163           136
+reader_sensitivity        458          155           125
+
+Dcoef is disagreement between independently fitted C5 projections, not coefficient accuracy.
+The 101-point reserve is uncompressed. Inner F/G/S and outer scores are distinct.
+Automatic references and neighbouring halves share a map. No external accuracy or SOTA claim.
+4.4 regression tolerance warnings: unlogged in source (see runtime.json).
+Open RF46_Atlas.html. See comparisons.csv and sensitivity.csv for matched denominators.

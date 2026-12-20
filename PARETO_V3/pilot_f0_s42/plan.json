@@ -1,0 +1,55 @@
+{
+  "jobs": [
+    {
+      "task": "micro",
+      "model": "dinov3"
+    },
+    {
+      "task": "vision",
+      "model": "dinov3"
+    },
+    {
+      "task": "micro",
+      "model": "dinov3_famo"
+    },
+    {
+      "task": "vision",
+      "model": "dinov3_famo"
+    },
+    {
+      "task": "micro",
+      "model": "dinov3_cagrad"
+    },
+    {
+      "task": "vision",
+      "model": "dinov3_cagrad"
+    },
+    {
+      "task": "micro",
+      "model": "dinov2"
+    },
+    {
+      "task": "vision",
+      "model": "dinov2"
+    },
+    {
+      "task": "micro",
+      "model": "unet"
+    },
+    {
+      "task": "vision",
+      "model": "unet"
+    },
+    {
+      "task": "micro",
+      "model": "reference"
+    },
+    {
+      "task": "vision",
+      "model": "reference"
+    }
+  ],
+  "scheduled_fits": 12,
+  "sanity_checks": 2,
+  "note": "pilot feasibility study; reference adapters use frozen pretrained encoders"
+}

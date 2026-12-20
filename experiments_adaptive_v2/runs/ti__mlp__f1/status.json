@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__mlp__f1",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "mlp",
+    "fold": 1,
+    "seed": 42,
+    "signature": "92b27e10c5e18d305746149fa24bbff20e13a1399593df3fcae3130fa71975be"
+  },
+  "signature": "92b27e10c5e18d305746149fa24bbff20e13a1399593df3fcae3130fa71975be",
+  "status": "DONE",
+  "pid": 810704,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072420.3791606,
+  "nice": 19,
+  "seconds": 1.1870088577270508,
+  "model_fits": 1,
+  "scale_um": 8.837528228759766,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

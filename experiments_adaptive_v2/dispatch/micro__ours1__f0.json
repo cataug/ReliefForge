@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "micro__ours1__f0",
+    "block": "micro",
+    "dataset": "micro",
+    "model": "ours1",
+    "fold": 0,
+    "seed": 43,
+    "signature": "954fd96b56ebb471021503dcc54ea9e985f6d930cb651ad197a57727cf3fa643"
+  },
+  "device": "cuda",
+  "threads": 2,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

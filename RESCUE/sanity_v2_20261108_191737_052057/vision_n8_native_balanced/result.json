@@ -1,0 +1,18 @@
+{
+  "name": "vision_n8_native_balanced",
+  "kind": "seg",
+  "samples": 8,
+  "status": "PASSED",
+  "steps": 140,
+  "best_step": 140,
+  "examples_seen": 1120,
+  "seconds": 20.480037356028333,
+  "device": "cuda",
+  "rank": 9,
+  "dice_positive": 0.9206417641160759,
+  "predicted_area_pct": 1.757049560546875,
+  "score": 0.9206417641160759,
+  "initial_dice_positive": 0.05191786492340269,
+  "initial_predicted_area_pct": 24.657440185546875,
+  "initial_score": 0.05191786492340269
+}

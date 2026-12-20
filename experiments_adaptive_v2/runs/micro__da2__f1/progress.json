@@ -1,0 +1,6 @@
+{
+  "stage": "training",
+  "epoch": 24,
+  "epochs": 80,
+  "device": "cpu"
+}

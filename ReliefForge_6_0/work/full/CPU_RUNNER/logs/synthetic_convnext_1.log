@@ -1,0 +1,12 @@
+[17:04:31] START synthetic_convnext_1 threads 4 pid 3501981
+convnext 50 1200 1.1784404516220093
+convnext 100 1200 0.8226759433746338
+convnext 150 1200 0.9014999866485596
+Traceback (most recent call last):
+  File "/home/tahiti/ReliefForge/ReliefForge_6_0/work/full/CPU_RUNNER/parallel.py", line 385, in <module>
+    worker(*sys.argv[2:])
+  File "/home/tahiti/ReliefForge/ReliefForge_6_0/work/full/CPU_RUNNER/parallel.py", line 94, in worker
+    learning_cpu.fit(
+  File "/home/tahiti/ReliefForge/ReliefForge_6_0/work/full/CPU_RUNNER/learning_cpu.py", line 240, in fit
+    opt.step()
+  File "/home/tahiti/Malashin_Projects/.venv_a100/lib/python3.12/site-packages/torch/optim/optimizer.py", line 493, in wrapper

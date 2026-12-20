@@ -1,0 +1,143 @@
+{
+  "full": {
+    "n": 168,
+    "n_solved": 163,
+    "fallback": 5,
+    "insufficient": 5,
+    "basis": {
+      "ber3": 42,
+      "ber5": 17,
+      "ber7": 24,
+      "spl3": 29,
+      "spl5": 16,
+      "spl7": 35
+    },
+    "geometry": {
+      "base": 57,
+      "joint": 71,
+      "mid": 35
+    },
+    "penalty": {
+      "0.0": 4,
+      "0.3": 5,
+      "3.0": 154
+    },
+    "front_mean": 13.417177914110429,
+    "front_median": 12.0,
+    "varies_all": 161,
+    "hypervolume": 0.1682880420422767,
+    "HV_bern5": 0.16415451602733339,
+    "HV_spl5": 0.16475686852322213,
+    "range_F": 0.004545511965245399,
+    "range_G": 0.007284079844760733,
+    "range_S": 0.06809413794668098
+  },
+  "A": {
+    "n": 168,
+    "n_solved": 165,
+    "fallback": 3,
+    "insufficient": 3,
+    "basis": {
+      "ber3": 34,
+      "ber5": 19,
+      "ber7": 23,
+      "spl3": 28,
+      "spl5": 29,
+      "spl7": 32
+    },
+    "geometry": {
+      "base": 66,
+      "joint": 62,
+      "mid": 37
+    },
+    "penalty": {
+      "0.0": 5,
+      "0.3": 5,
+      "3.0": 155
+    },
+    "front_mean": 13.545454545454545,
+    "front_median": 12.0,
+    "varies_all": 164,
+    "hypervolume": 0.1472468419003502,
+    "HV_bern5": 0.14279348603289377,
+    "HV_spl5": 0.14363291174531878,
+    "range_F": 0.004444541010824242,
+    "range_G": 0.00871246380801818,
+    "range_S": 0.08372936652019394
+  },
+  "B": {
+    "n": 164,
+    "n_solved": 157,
+    "fallback": 7,
+    "insufficient": 7,
+    "basis": {
+      "ber3": 45,
+      "ber5": 10,
+      "ber7": 18,
+      "spl3": 34,
+      "spl5": 21,
+      "spl7": 29
+    },
+    "geometry": {
+      "base": 65,
+      "joint": 65,
+      "mid": 27
+    },
+    "penalty": {
+      "0.0": 5,
+      "0.3": 5,
+      "3.0": 147
+    },
+    "front_mean": 13.273885350318471,
+    "front_median": 12.0,
+    "varies_all": 157,
+    "hypervolume": 0.16099640821257846,
+    "HV_bern5": 0.1562457702091845,
+    "HV_spl5": 0.15687629489136973,
+    "range_F": 0.004593268884993629,
+    "range_G": 0.00741688889569427,
+    "range_S": 0.0790671815361019
+  },
+  "all": {
+    "n": 500,
+    "n_solved": 485,
+    "fallback": 15,
+    "insufficient": 15,
+    "basis": {
+      "ber3": 121,
+      "ber5": 46,
+      "ber7": 65,
+      "spl3": 91,
+      "spl5": 66,
+      "spl7": 96
+    },
+    "geometry": {
+      "base": 188,
+      "joint": 198,
+      "mid": 99
+    },
+    "penalty": {
+      "0.0": 14,
+      "0.3": 15,
+      "3.0": 456
+    },
+    "front_mean": 13.414432989690722,
+    "front_median": 12.0,
+    "varies_all": 482,
+    "hypervolume": 0.15876931104293546,
+    "HV_bern5": 0.15432721078499956,
+    "HV_spl5": 0.1550193367117688,
+    "range_F": 0.004526620478484535,
+    "range_G": 0.007813016700294844,
+    "range_S": 0.07696543806661649
+  },
+  "paired": {
+    "pairs": 142,
+    "any_fallback": 3,
+    "changed": 129,
+    "basis_change": 110,
+    "penalty_change": 12,
+    "geometry_change": 86,
+    "family_change": 69
+  }
+}

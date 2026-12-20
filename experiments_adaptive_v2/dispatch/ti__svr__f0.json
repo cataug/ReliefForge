@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "ti__svr__f0",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "svr",
+    "fold": 0,
+    "seed": 42,
+    "signature": "fc3c6bfb969b7de9177836f4974e45cdba614023cb172d209737ca52a306b074"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

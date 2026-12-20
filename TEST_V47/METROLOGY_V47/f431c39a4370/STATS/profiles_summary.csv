@@ -1,0 +1,5 @@
+status,profile,profile_id,n_candidates,n_failures,n_feasible,n_pareto,n_robust_feasible,selected,compact,least_violation_index,elapsed_sec
+DONE,asymmetric.csv,1491a663ec8aa386,36,0,24,11,16,12,12,0,0.1304848869331181
+DONE,flat_bottom.csv,ad634fd2d04717ef,36,0,28,8,16,33,6,2,0.11551239620894194
+DONE,parabolic.csv,e311f88431c5e475,36,0,24,13,24,9,19,0,0.12157885916531086
+DONE,quartic.csv,771b49d4bab2cd5d,36,0,16,11,16,15,21,3,0.11491156183183193

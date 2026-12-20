@@ -1,0 +1,13 @@
+{
+  "H": 12.125441302243017,
+  "W": 58.52862319076688,
+  "A": 480.32927474898395,
+  "centroid": -0.011786314727454505,
+  "left": -29.218762218095726,
+  "right": 29.309860972671157,
+  "width_threshold": 0.6062720651121509,
+  "n_points": 151,
+  "block_length": 8,
+  "source": "/home/tahiti/ReliefForge/TEST_V47/PROFILES/parabolic.csv",
+  "profile_id": "e311f88431c5e475"
+}

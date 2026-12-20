@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__mean__f3",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "mean",
+    "fold": 3,
+    "seed": 42,
+    "signature": "f42c27e853282636e6139436a471d2ed3053f2ae87a7c63c85ebfaf11427ed96"
+  },
+  "signature": "f42c27e853282636e6139436a471d2ed3053f2ae87a7c63c85ebfaf11427ed96",
+  "status": "DONE",
+  "pid": 834641,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072551.9869454,
+  "nice": 19,
+  "seconds": 0.03503084182739258,
+  "model_fits": 1,
+  "scale_um": 1.130132794380188,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

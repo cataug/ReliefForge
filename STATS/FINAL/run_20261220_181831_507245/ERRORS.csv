@@ -1,0 +1,4 @@
+source,issue
+RF6,"/home/tahiti/ReliefForge/ReliefForge_6_0/work/full/STATS/neural.csv NameError(""name 'itertools' is not defined"")"
+RF6,Inventory only /home/tahiti/ReliefForge/ReliefForge_6_0/work/full/SECTIONS/rf5_associations.csv
+RF6,Inventory only /home/tahiti/ReliefForge/ReliefForge_6_0/work/full/SECTIONS/rf5_id_candidates.csv

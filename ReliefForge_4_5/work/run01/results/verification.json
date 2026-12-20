@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "methods": 44,
+  "pareto_choices": 485,
+  "fallback": 15,
+  "n_directional": 12481,
+  "paired_scores": 6233,
+  "transfer_summaries": 122,
+  "common": 139,
+  "calibrated_boxes": 2556,
+  "atol": 1e-07,
+  "rtol": 1e-07
+}

@@ -1,0 +1,51 @@
+ReliefForge 4.5.0 / Ti6Al4V V1
+Laser maps 34, windows 284, measured 168, unresolved 116.
+MOO conditional profiles 500, draws 64000, successful 60323.
+Primary transfer on 142 pairs. Columns: shape MAE (um), G, coefficient disagreement (um)
+Fallback on 15 of 500 eligible profiles. Joint superiority criterion met: False
+  fixed_spl5                1.028303    0.258240    2.450375
+  fixed_bern5               1.028495    0.258358    2.384542
+  equal_sum                 1.028766    0.258086    2.419492
+  joint_geometry            1.029363    0.257713    2.396568
+  no_geometry               1.030275    0.258497    2.411321
+  bern5_pen3                1.030387    0.259927    2.412965
+  spl5_pen3                 1.030419    0.259835    2.420589
+  base_geometry             1.031173    0.258790    2.481935
+  shape_only                1.031484    0.258244    3.359907
+  moo                       1.031767    0.258107    2.436660
+  bern6_positive            1.031820    0.259418    3.554102
+  no_shape                  1.032609    0.257974    2.434751
+  stability_only            1.032867    0.258620    2.325814
+  bs5_positive_rep          1.033374    0.260045    4.143805
+  no_stability              1.036459    0.257823    3.474944
+  fixed_edges               1.036481    0.259478    4.346712
+  bs5_robust                1.037524    0.260051    4.340973
+  bs5_positive              1.037862    0.259723    4.347791
+  fixed_both                1.037929    0.259725    4.348333
+  bs5_robust_area           1.038148    0.260122    4.341203
+  bs5_area                  1.038478    0.259742    4.345349
+  joint_rep                 1.039172    0.260432    4.339975
+  bs5_exact_area            1.039224    0.259770    4.342771
+  unpenalised               1.040117    0.259535    3.218478
+  poly4                     1.041666    0.260436    3.439532
+  bern6_free                1.045669    0.259518    4.315916
+  joint                     1.045743    0.259131    4.527652
+  bs5_free                  1.045780    0.259334    4.347791
+  geometry_only             1.046048    0.257813    3.823862
+  fixed_line                1.046842    0.259644    4.523315
+  supergauss                1.062099    0.263420    3.891050
+  quadratic                 1.066044    0.262872    3.030938
+  trace101                  1.068049    0.261348    4.347791
+  zero                      1.861926    0.485010    0.000000
+All-filter comparison on 139 pairs in point_summary.csv (transfer, all_common).
+Predicting the other half. Coverage is specimen-balanced, simultaneous for all five coefficients.
+  bs5_positive_adaptive      90.03%   average width 22.8885 um
+  bs5_positive_constant      84.81%   average width 32.2197 um
+  bs5_positive_depth         87.11%   average width 20.5233 um
+  joint_adaptive             88.85%   average width 21.5968 um
+  joint_constant             85.29%   average width 33.6478 um
+  joint_depth                86.21%   average width 20.8641 um
+  moo_adaptive               89.58%   average width 26.3793 um
+  moo_constant               85.58%   average width 28.1993 um
+  moo_depth                  87.31%   average width 17.3685 um
+Conditional measurements. The target is algorithmic and the two halves share a map. No external accuracy guarantee.

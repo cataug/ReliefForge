@@ -1,0 +1,12 @@
+{
+  "method": "global_LOFO",
+  "n_ids": 142,
+  "n_specimens": 13,
+  "mae_fixed_um": 1.0292271596940006,
+  "geom_rel": 0.2591961252012924,
+  "instability_um": 2.3257909183100405,
+  "raw_height_um": 4.56598797871468,
+  "cmae_um": 3.8595848117618727,
+  "abs_depth_um": 3.736843308545995,
+  "abs_area_um2": 116.74708073236594
+}

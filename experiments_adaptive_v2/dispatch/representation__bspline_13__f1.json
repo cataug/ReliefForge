@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "representation__bspline_13__f1",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "bspline:13",
+    "fold": 1,
+    "seed": 42,
+    "signature": "72af45f8029661a2b2cffa7502e47eed41724f6f26b1c155ef317df2dfd8dcad"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

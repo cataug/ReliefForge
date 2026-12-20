@@ -1,0 +1,14 @@
+{
+  "status": "DONE",
+  "profile": "asymmetric.csv",
+  "profile_id": "1491a663ec8aa386",
+  "n_candidates": 36,
+  "n_failures": 0,
+  "n_feasible": 24,
+  "n_pareto": 11,
+  "n_robust_feasible": 16,
+  "selected": 12,
+  "compact": 12,
+  "least_violation_index": 0,
+  "elapsed_sec": 0.1304848869331181
+}

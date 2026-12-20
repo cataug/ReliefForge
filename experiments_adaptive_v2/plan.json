@@ -1,0 +1,1059 @@
+{
+  "jobs": [
+    {
+      "id": "micro__unet__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "unet",
+      "fold": 0,
+      "seed": 42,
+      "signature": "cdf51117e3c1dd9db77033aab5ea1f27adf3d9e82eda4cfbabf64e44cfb52238"
+    },
+    {
+      "id": "micro__da2__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "da2",
+      "fold": 0,
+      "seed": 42,
+      "signature": "686768d48c9d9967ed75906e10de5b88827eb86d57738510acd052021446730e"
+    },
+    {
+      "id": "micro__da3__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "da3",
+      "fold": 0,
+      "seed": 42,
+      "signature": "da8e6fd9e3813732bc50b081622f065d9d0d1de6ca95408eddfa0c077fd01c62"
+    },
+    {
+      "id": "micro__ours0__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours0",
+      "fold": 0,
+      "seed": 42,
+      "signature": "2b5b19b9f04cb6a0b486825590fda4fc6653d4274536817d189080a12749b8b7"
+    },
+    {
+      "id": "micro__ours1__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours1",
+      "fold": 0,
+      "seed": 43,
+      "signature": "954fd96b56ebb471021503dcc54ea9e985f6d930cb651ad197a57727cf3fa643"
+    },
+    {
+      "id": "micro__ours2__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours2",
+      "fold": 0,
+      "seed": 44,
+      "signature": "9b5eba83bc62b5ad59d3c5394545ef7eecc0445e11b3c1e896ca9b773c6d5034"
+    },
+    {
+      "id": "micro__no_uncertainty__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "no_uncertainty",
+      "fold": 0,
+      "seed": 42,
+      "signature": "ae3e701b750ccf191decb705e35b687609323028ad82baf5613b721fdfb76559"
+    },
+    {
+      "id": "micro__no_smooth__f0",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "no_smooth",
+      "fold": 0,
+      "seed": 42,
+      "signature": "a9a911252ab89fd914459cccf17a5112172fd55b5dc81d34e4882285f0ef9b31"
+    },
+    {
+      "id": "micro__unet__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "unet",
+      "fold": 1,
+      "seed": 42,
+      "signature": "68fefcf4dbee103f87c2eb295428774289d660133393d14e89ae319f73b96d3b"
+    },
+    {
+      "id": "micro__da2__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "da2",
+      "fold": 1,
+      "seed": 42,
+      "signature": "65f289738620ce2eba1b14a5e5a2debf43a93e6dffe2478fbfe83119722a6cd0"
+    },
+    {
+      "id": "micro__da3__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "da3",
+      "fold": 1,
+      "seed": 42,
+      "signature": "cda6082c2b689b45067f0f23620503b3a9bb4c952c265e1dd87ea7796b1c026e"
+    },
+    {
+      "id": "micro__ours0__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours0",
+      "fold": 1,
+      "seed": 42,
+      "signature": "6de4cf37a55f4d3a8118040669e725bdf7f3426d9caca101430babe6d9414676"
+    },
+    {
+      "id": "micro__ours1__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours1",
+      "fold": 1,
+      "seed": 43,
+      "signature": "d236b327bda6295b74a4512bd3266ffec035c10d27bd9ff086b3b2bab8025cd1"
+    },
+    {
+      "id": "micro__ours2__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours2",
+      "fold": 1,
+      "seed": 44,
+      "signature": "91b0153110af3c725d097063bc9718c8e7ee974a6f6b8a4e60b39d955db84c34"
+    },
+    {
+      "id": "micro__no_uncertainty__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "no_uncertainty",
+      "fold": 1,
+      "seed": 42,
+      "signature": "c1d94dd05f8e0ce6ffb57872737de55fb09e563a792e9aeec6f24f9042a848bc"
+    },
+    {
+      "id": "micro__no_smooth__f1",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "no_smooth",
+      "fold": 1,
+      "seed": 42,
+      "signature": "f2b1d6bb7f04a424cb8f2c355740ca0871adb9d76dc6c5888237674ae88d1bdd"
+    },
+    {
+      "id": "micro__unet__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "unet",
+      "fold": 2,
+      "seed": 42,
+      "signature": "a8850a7ab07456cb36bab28ecded492b00899f52b5223a436678dac9f9511196"
+    },
+    {
+      "id": "micro__da2__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "da2",
+      "fold": 2,
+      "seed": 42,
+      "signature": "2c29d2b11605d26ca5d3d4ce28808b40cea6a03d0a679cdd70ec43c6bdb67650"
+    },
+    {
+      "id": "micro__da3__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "da3",
+      "fold": 2,
+      "seed": 42,
+      "signature": "8796722c0d049e1d3245b88a87cdfe42824ddacc096ba187d259d6e602b6d24d"
+    },
+    {
+      "id": "micro__ours0__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours0",
+      "fold": 2,
+      "seed": 42,
+      "signature": "41984ab43ef5eb2173d6e788efe3a70e4d53bd9eee47de67dae7f23597405515"
+    },
+    {
+      "id": "micro__ours1__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours1",
+      "fold": 2,
+      "seed": 43,
+      "signature": "3572c6639404fa2f1a75245c1409f07ac614860a68a443f901f61e72d0bd54d7"
+    },
+    {
+      "id": "micro__ours2__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "ours2",
+      "fold": 2,
+      "seed": 44,
+      "signature": "fa75ef6dfe92d5aa4a51af9090ec6b13a191128f4e36b212fae3a605587e1ec0"
+    },
+    {
+      "id": "micro__no_uncertainty__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "no_uncertainty",
+      "fold": 2,
+      "seed": 42,
+      "signature": "c4ac5ad5680b5b00a1003dbd17bfc9391c5ad0668dffe80b71b13416ebbf3730"
+    },
+    {
+      "id": "micro__no_smooth__f2",
+      "block": "micro",
+      "dataset": "micro",
+      "model": "no_smooth",
+      "fold": 2,
+      "seed": 42,
+      "signature": "4b7d892f51983a45183dbc9bd265981a707028a726edac08ec235021f9b83d64"
+    },
+    {
+      "id": "ti__mean__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mean",
+      "fold": 0,
+      "seed": 42,
+      "signature": "a46944690803611433de3572736946febffea70b2568768f688cd21cb55dae5d"
+    },
+    {
+      "id": "ti__ridge__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "ridge",
+      "fold": 0,
+      "seed": 42,
+      "signature": "2b3b157a341472dac708009d02b102d56a72c82b74e56b26562d6bc4875ca0f9"
+    },
+    {
+      "id": "ti__svr__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "svr",
+      "fold": 0,
+      "seed": 42,
+      "signature": "fc3c6bfb969b7de9177836f4974e45cdba614023cb172d209737ca52a306b074"
+    },
+    {
+      "id": "ti__gpr__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "gpr",
+      "fold": 0,
+      "seed": 42,
+      "signature": "86cff4be6f896919ec4a1d849e84e3feaa4b30ae98f9a0050a2c3c781e160752"
+    },
+    {
+      "id": "ti__rf__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "rf",
+      "fold": 0,
+      "seed": 42,
+      "signature": "23ab94c3067a36cf30801b3ba712919ddfa971d95e840b88f044bd9b74b4c4cb"
+    },
+    {
+      "id": "ti__xgb__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "xgb",
+      "fold": 0,
+      "seed": 42,
+      "signature": "5216d90f75a79eaa9331b1ced3dcb15a0469c420bc9d3960a688d6a1d23f7207"
+    },
+    {
+      "id": "ti__mlp__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mlp",
+      "fold": 0,
+      "seed": 42,
+      "signature": "bd345614c926e9058a08e7b7a9fcfcfe36b12963da2efc66b47d400cdf44cad6"
+    },
+    {
+      "id": "ti__polynomial4_mlp__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "polynomial4_mlp",
+      "fold": 0,
+      "seed": 42,
+      "signature": "cb7b333c72bf2bac177a00cb187bc24c13f80bc29e3927608a28236519f6c800"
+    },
+    {
+      "id": "ti__huber_mlp__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "huber_mlp",
+      "fold": 0,
+      "seed": 42,
+      "signature": "f4eef0f1986974214c802494f6c46732de33b5c9f0de0bf3328090df8b9d9bf3"
+    },
+    {
+      "id": "ti__physics_only__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_only",
+      "fold": 0,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "767f66b82898201a21dcd6221bd6806e084c24b6a9b528781e1f1ed5d223c026"
+    },
+    {
+      "id": "ti__physics_residual_gpr__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_residual_gpr",
+      "fold": 0,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "95386f1fe559e080f6b871ba4d8152dac59828debe226f2298747a6223b15b46"
+    },
+    {
+      "id": "ti__pgnn__f0",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "pgnn",
+      "fold": 0,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "b53b5a499e9e819c2d7ba80c5bb3ac441bda5dc9e7d4d4144b6d23c550001288"
+    },
+    {
+      "id": "ti__mean__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mean",
+      "fold": 1,
+      "seed": 42,
+      "signature": "e184a7e2c68813b3db022044f390e75314810e5a21d04bff91f93e1ad8ef51f0"
+    },
+    {
+      "id": "ti__ridge__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "ridge",
+      "fold": 1,
+      "seed": 42,
+      "signature": "671061ff5f6750048b2b8fb7e6b61aebbb746b994fec880bfdc1d54c0b013681"
+    },
+    {
+      "id": "ti__svr__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "svr",
+      "fold": 1,
+      "seed": 42,
+      "signature": "ea9ea33caf63123e2f0dbbda1b1dc5270e167953d414e106611484485cd2fd00"
+    },
+    {
+      "id": "ti__gpr__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "gpr",
+      "fold": 1,
+      "seed": 42,
+      "signature": "b035d11e03051e55ab4b2dedb0ad267f93255593215498c85f2bfe44aa6a7a3a"
+    },
+    {
+      "id": "ti__rf__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "rf",
+      "fold": 1,
+      "seed": 42,
+      "signature": "524ef1df9a0a392f1b5333b2debf34efe72d0e9461088a8caa43cbcdfc0b5c77"
+    },
+    {
+      "id": "ti__xgb__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "xgb",
+      "fold": 1,
+      "seed": 42,
+      "signature": "a055a6c688326d460ef52a2b208a55fddceda4b6eb2f6b6092e4ac043f0b4779"
+    },
+    {
+      "id": "ti__mlp__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mlp",
+      "fold": 1,
+      "seed": 42,
+      "signature": "92b27e10c5e18d305746149fa24bbff20e13a1399593df3fcae3130fa71975be"
+    },
+    {
+      "id": "ti__polynomial4_mlp__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "polynomial4_mlp",
+      "fold": 1,
+      "seed": 42,
+      "signature": "cdbd49e633a3180b0b124503012fe12cabc7967c8361d07426b845993d2412d4"
+    },
+    {
+      "id": "ti__huber_mlp__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "huber_mlp",
+      "fold": 1,
+      "seed": 42,
+      "signature": "155d10aa4e1f5b57ebbab3dd09b34f3dab75136e45bb79bb7677ea6d1ee34d8c"
+    },
+    {
+      "id": "ti__physics_only__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_only",
+      "fold": 1,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "f710792f853cbaa4bb16cf69f65e774b6d822d2f038858c9c2e8d829c3a15110"
+    },
+    {
+      "id": "ti__physics_residual_gpr__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_residual_gpr",
+      "fold": 1,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "7c1f4f24d718f0e649d43544fe1074148d21e222d89375270271d3941cf6915a"
+    },
+    {
+      "id": "ti__pgnn__f1",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "pgnn",
+      "fold": 1,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "dd3568313cb4154fa8a004260d01bbfe537040b51a73b94cb04e66a50a81daf0"
+    },
+    {
+      "id": "ti__mean__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mean",
+      "fold": 2,
+      "seed": 42,
+      "signature": "2e510cb3f4d48f7781c22b5103eea2ec4742e472242983250d605492bc68fee3"
+    },
+    {
+      "id": "ti__ridge__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "ridge",
+      "fold": 2,
+      "seed": 42,
+      "signature": "cb60edafff3fadca552285f89263aa00a72b56d949016f836c3df6813bcbf881"
+    },
+    {
+      "id": "ti__svr__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "svr",
+      "fold": 2,
+      "seed": 42,
+      "signature": "983a82cc2463f293254eed7d875ca405cc5bbd35d6f2fc3598042ee3db095f54"
+    },
+    {
+      "id": "ti__gpr__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "gpr",
+      "fold": 2,
+      "seed": 42,
+      "signature": "064da1280c497c5364c928f4287b6207d1da251ef603178e5e86d8fc99c0fb2f"
+    },
+    {
+      "id": "ti__rf__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "rf",
+      "fold": 2,
+      "seed": 42,
+      "signature": "573e8403422378083edd7c8c430dcd1d2499b362deefc85da5251075db737886"
+    },
+    {
+      "id": "ti__xgb__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "xgb",
+      "fold": 2,
+      "seed": 42,
+      "signature": "95fc887c46752755701420f331152a5052cf337171a6277f80043f392ef3b02e"
+    },
+    {
+      "id": "ti__mlp__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mlp",
+      "fold": 2,
+      "seed": 42,
+      "signature": "daa4b88c71f993c099317dfccc06d006cf0af25f665af42caaa0f8451f14b9ab"
+    },
+    {
+      "id": "ti__polynomial4_mlp__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "polynomial4_mlp",
+      "fold": 2,
+      "seed": 42,
+      "signature": "7f0bb2f80604e0cb29a1a410c324dcf7efe4b66b2639b4ddabb42713bb3ebc83"
+    },
+    {
+      "id": "ti__huber_mlp__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "huber_mlp",
+      "fold": 2,
+      "seed": 42,
+      "signature": "dfca62eb04ecf62e9159f9f93d15e194cc28b8cfc15d53dfdeea6202df67bf4d"
+    },
+    {
+      "id": "ti__physics_only__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_only",
+      "fold": 2,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "3428253c57883281437144e71c9d4c7f6decdb9535e356c00878ff5d5fa9cab3"
+    },
+    {
+      "id": "ti__physics_residual_gpr__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_residual_gpr",
+      "fold": 2,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "d48b78b335f785aa5968feaba4dc95e3254d8b269802d2c960d6eb8588dccdcb"
+    },
+    {
+      "id": "ti__pgnn__f2",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "pgnn",
+      "fold": 2,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "795cc38455452fab6366a04402cc7b949fd026b8cebabe3df2aa25301added6a"
+    },
+    {
+      "id": "ti__mean__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mean",
+      "fold": 3,
+      "seed": 42,
+      "signature": "f42c27e853282636e6139436a471d2ed3053f2ae87a7c63c85ebfaf11427ed96"
+    },
+    {
+      "id": "ti__ridge__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "ridge",
+      "fold": 3,
+      "seed": 42,
+      "signature": "67ea12bf9bd3aa9427be948fe8967bc4b73e75d297ecfc2d8ecb43b38a23d1b7"
+    },
+    {
+      "id": "ti__svr__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "svr",
+      "fold": 3,
+      "seed": 42,
+      "signature": "a33fb5445848b27a798440208d60b3cc5ec3a78378cce8fbbcec57a7756febe2"
+    },
+    {
+      "id": "ti__gpr__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "gpr",
+      "fold": 3,
+      "seed": 42,
+      "signature": "b7e6888c27bb8d4ca629241268e1311387036ede54d0534dc6d7ba7b1d086459"
+    },
+    {
+      "id": "ti__rf__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "rf",
+      "fold": 3,
+      "seed": 42,
+      "signature": "8507e9a564ce43b4d21af67a58fc78a6b29b0458d0e8b53ba14a42a21fe09d5b"
+    },
+    {
+      "id": "ti__xgb__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "xgb",
+      "fold": 3,
+      "seed": 42,
+      "signature": "d30460be0eaec5052181c3996f1d66e7616cf56d636117d73c2e0b046d9d25a8"
+    },
+    {
+      "id": "ti__mlp__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mlp",
+      "fold": 3,
+      "seed": 42,
+      "signature": "b61e8c5ed89cd2855e33ca68d8a1349b3179e8e1f34da4ecd37e709f506d4e76"
+    },
+    {
+      "id": "ti__polynomial4_mlp__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "polynomial4_mlp",
+      "fold": 3,
+      "seed": 42,
+      "signature": "9b5bcc9b497fa0e9a5df2bc70f3e72f1fafa5daab42aab9f550b7122b782a160"
+    },
+    {
+      "id": "ti__huber_mlp__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "huber_mlp",
+      "fold": 3,
+      "seed": 42,
+      "signature": "ee9dd7f84c42eadaaabc1eb3a093b54698dd4d496c9055bae8f510b61038fe11"
+    },
+    {
+      "id": "ti__physics_only__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_only",
+      "fold": 3,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "990b903dba4e029ef8bf8f72f6f63bbfdf3b8fa8f2285a3198ddbfe572f3f1fd"
+    },
+    {
+      "id": "ti__physics_residual_gpr__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_residual_gpr",
+      "fold": 3,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "2b0d5cd79dfce887c1ddfe58b3fc2896bf05bca0ed97cdb0d13b2f145b5ab278"
+    },
+    {
+      "id": "ti__pgnn__f3",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "pgnn",
+      "fold": 3,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "921f7804ccdc46220bc8cf1da2122a3e7aa1a5982f3dca29180ce937ed0ebb40"
+    },
+    {
+      "id": "ti__mean__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mean",
+      "fold": 4,
+      "seed": 42,
+      "signature": "a4448c51f6304b2c1f2b6f6d7ac31e006ed724f049e3e14d5bf88e32ac91786c"
+    },
+    {
+      "id": "ti__ridge__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "ridge",
+      "fold": 4,
+      "seed": 42,
+      "signature": "c3d1271f51fc24cc40d07c514be2bd496e373968a3ee0d9fb2d4f397a43b5391"
+    },
+    {
+      "id": "ti__svr__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "svr",
+      "fold": 4,
+      "seed": 42,
+      "signature": "37af318000d664f40c75f740a8012e6923bf5604d4732ddfff91c1155162f87d"
+    },
+    {
+      "id": "ti__gpr__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "gpr",
+      "fold": 4,
+      "seed": 42,
+      "signature": "fa8f069e2705b12f92ca0df72be0f8e03b74045639de52f74ba8d4c0a34e689b"
+    },
+    {
+      "id": "ti__rf__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "rf",
+      "fold": 4,
+      "seed": 42,
+      "signature": "15e5d076310c959a6d2f80c6914bfdf11a4dbfec4d873aa9973c538533492ced"
+    },
+    {
+      "id": "ti__xgb__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "xgb",
+      "fold": 4,
+      "seed": 42,
+      "signature": "2aa0e4bc3b0dba7fbdf7bf6d733d482c97028b7f438675328b6f0d55d4514e95"
+    },
+    {
+      "id": "ti__mlp__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "mlp",
+      "fold": 4,
+      "seed": 42,
+      "signature": "61c99f76b95f723b5e1b10aee701dc1f649ffde29236373f07a932125e2b84f7"
+    },
+    {
+      "id": "ti__polynomial4_mlp__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "polynomial4_mlp",
+      "fold": 4,
+      "seed": 42,
+      "signature": "975427deee9827f7fa8e183ddfcec29c45bf27822c99165708fa9c081f70c1d1"
+    },
+    {
+      "id": "ti__huber_mlp__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "huber_mlp",
+      "fold": 4,
+      "seed": 42,
+      "signature": "a32d66276027d7f6d9efd91f571bab08e217ff841692a561cb1b428842821c2a"
+    },
+    {
+      "id": "ti__physics_only__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_only",
+      "fold": 4,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "69f24c01857a1deb0df5fd5b1ca0d2ed53fa45c18eef6ab3d4383a9a2ca657bb"
+    },
+    {
+      "id": "ti__physics_residual_gpr__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "physics_residual_gpr",
+      "fold": 4,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "fb8c9032bb265644b611149e358214063a56047ae3175bb205dd63de55f9f174"
+    },
+    {
+      "id": "ti__pgnn__f4",
+      "block": "ti",
+      "dataset": "ti",
+      "model": "pgnn",
+      "fold": 4,
+      "seed": 42,
+      "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+      "signature": "fe83349664f8378b2a8ee0704183def4b707cc65c4b982771fbfa4a022cd2547"
+    },
+    {
+      "id": "vision__unet__f0",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "unet",
+      "fold": 0,
+      "seed": 42,
+      "signature": "8121cbaa6f1f870f8b32a9057e452b57b6a4f3bc1dc08925f2b138e5cd1d8c8e"
+    },
+    {
+      "id": "vision__segformer__f0",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "segformer",
+      "fold": 0,
+      "seed": 42,
+      "signature": "69fc7068b9c52b25725fc7606c3e91a3025ee762b4d250219947e6a183e6860a"
+    },
+    {
+      "id": "vision__unet__f1",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "unet",
+      "fold": 1,
+      "seed": 42,
+      "signature": "c5ab9e2b265ede74a2dd93d267fd3fa22f80f281c569d5a472f5f133f380f3c4"
+    },
+    {
+      "id": "vision__segformer__f1",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "segformer",
+      "fold": 1,
+      "seed": 42,
+      "signature": "9d9d308fa07fe1a5e6e514ff63ac2373d5eefbe8e33165811a1a0d55d9cfa397"
+    },
+    {
+      "id": "vision__unet__f2",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "unet",
+      "fold": 2,
+      "seed": 42,
+      "signature": "dcad109be23753197ce8f025508eab5f37ecdbea63029d3518422aac28c1df73"
+    },
+    {
+      "id": "vision__segformer__f2",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "segformer",
+      "fold": 2,
+      "seed": 42,
+      "signature": "fb20d7749b15996391ae9515d21f263916732ca9f01c6b9e9a5f79b39543c859"
+    },
+    {
+      "id": "vision__unet__f3",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "unet",
+      "fold": 3,
+      "seed": 42,
+      "signature": "2ce0ce24ab6555c15263432f1f1e85c456d9891292084d03e90a7c9da36955e5"
+    },
+    {
+      "id": "vision__segformer__f3",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "segformer",
+      "fold": 3,
+      "seed": 42,
+      "signature": "2444a67ddb4c4f9872764ab78db9b081c092e4c98bd702253ec52b85773a11e8"
+    },
+    {
+      "id": "vision__unet__f4",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "unet",
+      "fold": 4,
+      "seed": 42,
+      "signature": "029ad7c6357b6a2297ca4510bf60b556b3c83ed2f20b95f019ae51378c5daac6"
+    },
+    {
+      "id": "vision__segformer__f4",
+      "block": "vision",
+      "dataset": "vision",
+      "model": "segformer",
+      "fold": 4,
+      "seed": 42,
+      "signature": "4890fd52be09d8c2a5b080dd2ffbc3bbf8aa48cafe88d658766320fde092d98b"
+    },
+    {
+      "id": "representation__poly_5__f0",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "poly:5",
+      "fold": 0,
+      "seed": 42,
+      "signature": "65a20fcbe22db9770a50f10feffc3d60a9ee303c7212d221bdc7d95eb533dfdc"
+    },
+    {
+      "id": "representation__cheb_5__f0",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "cheb:5",
+      "fold": 0,
+      "seed": 42,
+      "signature": "dbb5c790bd151d695708da7b53e9fc8954d9430265f168fa5dae35b67ea5f878"
+    },
+    {
+      "id": "representation__pca_5__f0",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "pca:5",
+      "fold": 0,
+      "seed": 42,
+      "signature": "f1a2375981d699b37603bfcd3f6e05356c423f7d34ebf9827a555037ae28e364"
+    },
+    {
+      "id": "representation__bspline_5__f0",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:5",
+      "fold": 0,
+      "seed": 42,
+      "signature": "acfc7ae38706944886e0319529e9b74aa02afe366d6fbc47828574c9e0eeaea6"
+    },
+    {
+      "id": "representation__bspline_9__f0",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:9",
+      "fold": 0,
+      "seed": 42,
+      "signature": "c4046d1f8155898bf28531556157efa52f0a8da816a328ade95911c1b02c2bbc"
+    },
+    {
+      "id": "representation__bspline_13__f0",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:13",
+      "fold": 0,
+      "seed": 42,
+      "signature": "8e15f6516234256993831c2e32d2db1c60e6abdd94b497edf51f8a89525471a9"
+    },
+    {
+      "id": "representation__poly_5__f1",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "poly:5",
+      "fold": 1,
+      "seed": 42,
+      "signature": "834bc04e875ad45d494b8967a57bca79be66f545896f28a68f8e1c3a09c72b03"
+    },
+    {
+      "id": "representation__cheb_5__f1",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "cheb:5",
+      "fold": 1,
+      "seed": 42,
+      "signature": "0a1e534fd2cdae9735cbdb303e47725bb581392b8d63a6d2f757577ac859a7e9"
+    },
+    {
+      "id": "representation__pca_5__f1",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "pca:5",
+      "fold": 1,
+      "seed": 42,
+      "signature": "01cc46c1d9aeb3522bc9430223bac63b49ba55fc109269958ab38aa57e28dbe2"
+    },
+    {
+      "id": "representation__bspline_5__f1",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:5",
+      "fold": 1,
+      "seed": 42,
+      "signature": "160752054d7d949b99be7426dab8d004f74ea91d5b820c69cb9c9ea34fe4e4d0"
+    },
+    {
+      "id": "representation__bspline_9__f1",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:9",
+      "fold": 1,
+      "seed": 42,
+      "signature": "b847b9fe95ec12e03d12c27b6787691a533e383ead1f4ce64c89794fd8bf8cfe"
+    },
+    {
+      "id": "representation__bspline_13__f1",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:13",
+      "fold": 1,
+      "seed": 42,
+      "signature": "72af45f8029661a2b2cffa7502e47eed41724f6f26b1c155ef317df2dfd8dcad"
+    },
+    {
+      "id": "representation__poly_5__f2",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "poly:5",
+      "fold": 2,
+      "seed": 42,
+      "signature": "7e139aea2eb13062f5f30d1926a632503a4f64c58840f84f0338865d94be1ef6"
+    },
+    {
+      "id": "representation__cheb_5__f2",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "cheb:5",
+      "fold": 2,
+      "seed": 42,
+      "signature": "f38cab2e4fe58d4ac17ee347221f985f5d808091ddac5a63ea705f3b76060ad4"
+    },
+    {
+      "id": "representation__pca_5__f2",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "pca:5",
+      "fold": 2,
+      "seed": 42,
+      "signature": "fb53be1c74d171473bfced1191be45fe50a5d1bf573bf4e7cfab730ffe76931b"
+    },
+    {
+      "id": "representation__bspline_5__f2",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:5",
+      "fold": 2,
+      "seed": 42,
+      "signature": "77b735ca0a9113fbf3fa51c74f2d7334f4336a8e3d7a29d5dc2f4f33298e4b89"
+    },
+    {
+      "id": "representation__bspline_9__f2",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:9",
+      "fold": 2,
+      "seed": 42,
+      "signature": "5288d26ca1d748a83f3cbd1e3ccb889ec48f295e546976a6e7ddeab7b7cd59f7"
+    },
+    {
+      "id": "representation__bspline_13__f2",
+      "block": "representation",
+      "dataset": "micro",
+      "model": "bspline:13",
+      "fold": 2,
+      "seed": 42,
+      "signature": "7b3286c9fd4c9a6296432e5d3bd5f44eed6c7ec04ad83760fcbabd66ec7ce3b0"
+    }
+  ],
+  "index_fingerprint": "f6448e72aee978b21905da8a37e6c415b3727336e878f5a602b5807ce950b50a",
+  "config": {
+    "size": 224,
+    "length": 224,
+    "rank": 9,
+    "epochs": 80,
+    "patience": 12,
+    "batch_size": 4,
+    "workers": 0,
+    "lr": 0.001,
+    "foundation_lr": 0.0001,
+    "foundation_tune": "head",
+    "smooth": 1e-05,
+    "amp": true,
+    "device": "auto",
+    "cpu_threads": 4,
+    "process_epochs": 400,
+    "process_patience": 50,
+    "process_lr": 0.003,
+    "physics_weight": 0.1,
+    "corruptions": true,
+    "seed": 42,
+    "ensemble_members": 3,
+    "train_fraction": 1.0,
+    "holdout_material": null,
+    "holdout_feature": null,
+    "holdout_tail": "high",
+    "holdout_ratio": 0.2,
+    "extended": false,
+    "covariance": "full"
+  },
+  "source_hash": "3497ed0153f844cff38b9504ef190ed5da5bb2cc845764ded588a6d0f44a9447"
+}

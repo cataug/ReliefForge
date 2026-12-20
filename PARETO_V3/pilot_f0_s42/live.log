@@ -1,0 +1,281 @@
+[21:36:39] ReliefForge-Pareto-3.0.0 — NEW VALIDATION-ONLY PILOT
+[21:36:39] Output: /home/tahiti/ReliefForge/PARETO_V3/pilot_f0_s42
+[21:36:39] No claim of SOTA. No calibration/test masks or heights are loaded. Existing test results are development-exposed.
+[21:36:39] micro: train=133/47 groups; val=35/13 groups
+[21:36:39] vision: train=53/53 groups; val=14/14 groups
+[21:36:40] [DATA] MicroTopo native maps 1/168
+[21:36:40] [DATA] MicroTopo native maps 11/168
+[21:36:41] [DATA] MicroTopo native maps 21/168
+[21:36:41] [DATA] MicroTopo native maps 31/168
+[21:36:42] [DATA] MicroTopo native maps 41/168
+[21:36:42] [DATA] MicroTopo native maps 51/168
+[21:36:43] [DATA] MicroTopo native maps 61/168
+[21:36:43] [DATA] MicroTopo native maps 71/168
+[21:36:44] [DATA] MicroTopo native maps 81/168
+[21:36:44] [DATA] MicroTopo native maps 91/168
+[21:36:45] [DATA] MicroTopo native maps 101/168
+[21:36:46] [DATA] MicroTopo native maps 111/168
+[21:36:46] [DATA] MicroTopo native maps 121/168
+[21:36:47] [DATA] MicroTopo native maps 131/168
+[21:36:47] [DATA] MicroTopo native maps 141/168
+[21:36:48] [DATA] MicroTopo native maps 151/168
+[21:36:48] [DATA] MicroTopo native maps 161/168
+[21:36:49] [DATA] Native height targets verified; TRAIN-only scale=1.64253 um
+[21:36:49] [DATA] Original Groove annotations; native resolution; TRAIN/VAL only
+[21:36:58] [DATA] train/burr: 24/53 positive images, prevalence=0.0001531
+[21:36:58] [DATA] train/scratch: 31/53 positive images, prevalence=0.0005750
+[21:36:59] [DATA] val/burr: 12/14 positive images, prevalence=0.0002944
+[21:36:59] [DATA] val/scratch: 2/14 positive images, prevalence=0.0000646
+[21:37:01] [GPU] warm free=2.66 GiB; allocator cap=1.00; reserve=1.50
+[21:37:02] [HANDOFF] cpu -> cuda:0; optimizer preserved
+[21:37:02] [RESOURCES] device=cuda:0; RAM available=55.8 GiB; GPU free=2.66 GiB
+[21:37:02] [SANITY] micro: memorizing 1 fixed TRAIN patch(es), 128px, 250 updates
+[21:37:03] [SANITY] micro 25/250: loss=0.40444
+[21:37:03] [SANITY] micro 50/250: loss=0.24695
+[21:37:04] [SANITY] micro 75/250: loss=0.20401
+[21:37:04] [SANITY] micro 100/250: loss=0.18075
+[21:37:05] [SANITY] micro 125/250: loss=0.16947
+[21:37:05] [SANITY] micro 150/250: loss=0.17473
+[21:37:06] [SANITY] micro 175/250: loss=0.13465
+[21:37:06] [SANITY] micro 200/250: loss=0.13262
+[21:37:07] [SANITY] micro 225/250: loss=0.11442
+[21:37:08] [SANITY] micro 250/250: loss=0.1147
+[21:37:08] [SANITY PASS] micro: {'task': 'micro', 'passed': True, 'train_only': True, 'patches': 1, 'relative_mae_to_zero': 0.1824783980846405, 'positive_patch_dice_05': None, 'initial_loss': 2.5262820720672607, 'final_loss': 0.11470109224319458, 'criterion': 'TRAIN patch MAE/zero <0.35', 'note': 'engineering sanity gate; no validation or test performance claim'}
+[21:37:08] [GPU] warm free=2.52 GiB; allocator cap=1.00; reserve=1.50
+[21:37:08] [HANDOFF] cpu -> cuda:0; optimizer preserved
+[21:37:08] [RESOURCES] device=cuda:0; RAM available=55.1 GiB; GPU free=2.52 GiB
+[21:37:08] [SANITY] vision: memorizing 2 fixed TRAIN patch(es), 128px, 250 updates
+[21:37:09] [SANITY] vision 25/250: loss=1.0476
+[21:37:09] [SANITY] vision 50/250: loss=0.56272
+[21:37:10] [SANITY] vision 75/250: loss=1.0047
+[21:37:11] [SANITY] vision 100/250: loss=0.33333
+[21:37:11] [SANITY] vision 125/250: loss=0.7198
+[21:37:12] [SANITY] vision 150/250: loss=0.1672
+[21:37:12] [SANITY] vision 175/250: loss=0.26639
+[21:37:13] [SANITY] vision 200/250: loss=0.1051
+[21:37:14] [SANITY] vision 225/250: loss=0.11338
+[21:37:14] [SANITY] vision 250/250: loss=0.06511
+[21:37:14] [SANITY PASS] vision: {'task': 'vision', 'passed': True, 'train_only': True, 'patches': 2, 'relative_mae_to_zero': None, 'positive_patch_dice_05': 0.9727070301438978, 'initial_loss': 1.0340971946716309, 'final_loss': 0.06511009484529495, 'criterion': 'TRAIN positive-patch Dice@0.5 >0.65', 'note': 'engineering sanity gate; no validation or test performance claim'}
+[21:37:15] [CONTROL] MicroTopo ZERO and specimen-balanced TRAIN mean map
+[21:37:17] [CONTROL] Groove constant and coordinate-only TRAIN foreground prior
+[21:37:20] [QUEUE] 1/12: micro/dinov3
+[21:37:20] [MODEL] micro__dinov3__f0: loading real pretrained weights where requested; no random fallback
+[21:37:40] [BLOCKED_MODEL] dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: af5d106b-83d5-4436-a483-621e4915d0e2)')
+[21:37:40] [QUEUE] 2/12: vision/dinov3
+[21:37:40] [MODEL] vision__dinov3__f0: loading real pretrained weights where requested; no random fallback
+[21:38:00] [BLOCKED_MODEL] dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: e23d50b2-c0fe-412a-a7c5-5845ec5ed7fd)')
+[21:38:01] [QUEUE] 3/12: micro/dinov3_famo
+[21:38:01] [MODEL] micro__dinov3_famo__f0: loading real pretrained weights where requested; no random fallback
+[21:38:21] [BLOCKED_MODEL] dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 407d5506-7984-4571-be45-6dc5f96b437c)')
+[21:38:21] [QUEUE] 4/12: vision/dinov3_famo
+[21:38:21] [MODEL] vision__dinov3_famo__f0: loading real pretrained weights where requested; no random fallback
+[21:38:41] [BLOCKED_MODEL] dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 482a47fe-eb21-448c-a4b5-447989926b7a)')
+[21:38:41] [QUEUE] 5/12: micro/dinov3_cagrad
+[21:38:41] [MODEL] micro__dinov3_cagrad__f0: loading real pretrained weights where requested; no random fallback
+[21:39:01] [BLOCKED_MODEL] dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 6bdeda06-bd0e-4e25-98df-ca80d0977766)')
+[21:39:01] [QUEUE] 6/12: vision/dinov3_cagrad
+[21:39:01] [MODEL] vision__dinov3_cagrad__f0: loading real pretrained weights where requested; no random fallback
+[21:39:21] [BLOCKED_MODEL] dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: ec9b2f96-15f3-4a12-a4a3-1bb0553bc4cf)')
+[21:39:21] [QUEUE] 7/12: micro/dinov2
+[21:39:21] [MODEL] micro__dinov2__f0: loading real pretrained weights where requested; no random fallback
+[21:39:41] [BLOCKED_MODEL] dinov2: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/facebook/dinov2-small (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 3391216e-6c01-4e0e-b32c-89e6a300e1c0)')
+[21:39:42] [QUEUE] 8/12: vision/dinov2
+[21:39:42] [MODEL] vision__dinov2__f0: loading real pretrained weights where requested; no random fallback
+[21:40:01] [BLOCKED_MODEL] dinov2: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/facebook/dinov2-small (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 7ac21ddb-e47c-49d1-a039-1cd8f8053af0)')
+[21:40:02] [QUEUE] 9/12: micro/unet
+[21:40:02] [MODEL] micro__unet__f0: loading real pretrained weights where requested; no random fallback
+[21:40:02] [GPU] warm free=2.53 GiB; allocator cap=1.00; reserve=1.50
+[21:40:02] [HANDOFF] cpu -> cuda:0; optimizer preserved
+[21:40:02] [RESOURCES] device=cuda:0; RAM available=55.0 GiB; GPU free=2.52 GiB
+[21:40:02] [START] micro__unet__f0: fixed; updates=600; trainable=166,829; device=cuda:0
+[21:40:03] [VAL] micro__unet__f0 step=0: full native images 1/35 on cuda:0
+[21:40:04] [VAL] micro__unet__f0 step=0: full native images 6/35 on cuda:0
+[21:40:05] [VAL] micro__unet__f0 step=0: full native images 11/35 on cuda:0
+[21:40:06] [VAL] micro__unet__f0 step=0: full native images 16/35 on cuda:0
+[21:40:08] [VAL] micro__unet__f0 step=0: full native images 21/35 on cuda:0
+[21:40:09] [VAL] micro__unet__f0 step=0: full native images 26/35 on cuda:0
+[21:40:10] [VAL] micro__unet__f0 step=0: full native images 31/35 on cuda:0
+[21:40:11] [VAL] micro__unet__f0 step=0: full native images 35/35 on cuda:0
+[21:40:12] [TRAIN] micro__unet__f0 20/600; L=1.122,0.801,0.02715; w=0.333,0.333,0.333; 0.50s/update; cuda:0
+[21:40:13] [TRAIN] micro__unet__f0 40/600; L=0.9612,0.2154,0.4635; w=0.333,0.333,0.333; 0.28s/update; cuda:0
+[21:40:14] [TRAIN] micro__unet__f0 60/600; L=1.76,0.7449,0.3361; w=0.333,0.333,0.333; 0.20s/update; cuda:0
+[21:40:15] [TRAIN] micro__unet__f0 80/600; L=1.016,0.3363,0.5069; w=0.333,0.333,0.333; 0.16s/update; cuda:0
+[21:40:16] [TRAIN] micro__unet__f0 100/600; L=0.7184,0.4458,0.2562; w=0.333,0.333,0.333; 0.14s/update; cuda:0
+[21:40:17] [RESOURCES] device=cuda:0; RAM available=54.8 GiB; GPU free=2.42 GiB
+[21:40:18] [TRAIN] micro__unet__f0 120/600; L=0.8333,1.318,0.07665; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:40:19] [TRAIN] micro__unet__f0 140/600; L=0.5471,0.8407,0.4508; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:40:20] [TRAIN] micro__unet__f0 160/600; L=0.6978,0.7779,0.3536; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:21] [TRAIN] micro__unet__f0 180/600; L=0.7525,0.8108,0.2024; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:40:22] [TRAIN] micro__unet__f0 200/600; L=0.8196,0.3264,0.251; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:40:22] [VAL] micro__unet__f0 step=200: full native images 1/35 on cuda:0
+[21:40:23] [VAL] micro__unet__f0 step=200: full native images 6/35 on cuda:0
+[21:40:25] [VAL] micro__unet__f0 step=200: full native images 11/35 on cuda:0
+[21:40:26] [VAL] micro__unet__f0 step=200: full native images 16/35 on cuda:0
+[21:40:27] [VAL] micro__unet__f0 step=200: full native images 21/35 on cuda:0
+[21:40:28] [VAL] micro__unet__f0 step=200: full native images 26/35 on cuda:0
+[21:40:30] [VAL] micro__unet__f0 step=200: full native images 31/35 on cuda:0
+[21:40:30] [VAL] micro__unet__f0 step=200: full native images 35/35 on cuda:0
+[21:40:30] [SCORE] micro__unet__f0: MAE=4.9371 um; skill0=-4.82%; corr=-0.000; SqRatio=0.912
+[21:40:32] [TRAIN] micro__unet__f0 220/600; L=1.071,0.9744,0.4931; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:40:32] [RESOURCES] device=cuda:0; RAM available=54.8 GiB; GPU free=2.42 GiB
+[21:40:33] [TRAIN] micro__unet__f0 240/600; L=0.5823,0.333,0.2226; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:40:34] [TRAIN] micro__unet__f0 260/600; L=0.6997,0.1922,0.245; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:40:35] [TRAIN] micro__unet__f0 280/600; L=0.5657,1.032,0.2058; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:40:36] [TRAIN] micro__unet__f0 300/600; L=0.6588,0.2947,0.4604; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:37] [TRAIN] micro__unet__f0 320/600; L=0.7403,0.05179,0.5323; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:38] [TRAIN] micro__unet__f0 340/600; L=0.6858,0.7576,0.3065; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:39] [TRAIN] micro__unet__f0 360/600; L=0.7221,0.7002,0.3061; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:40:40] [TRAIN] micro__unet__f0 380/600; L=0.8569,0.3278,0.6036; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:40:41] [TRAIN] micro__unet__f0 400/600; L=0.717,0.1882,0.4568; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:40:41] [VAL] micro__unet__f0 step=400: full native images 1/35 on cuda:0
+[21:40:43] [VAL] micro__unet__f0 step=400: full native images 6/35 on cuda:0
+[21:40:44] [VAL] micro__unet__f0 step=400: full native images 11/35 on cuda:0
+[21:40:45] [VAL] micro__unet__f0 step=400: full native images 16/35 on cuda:0
+[21:40:47] [VAL] micro__unet__f0 step=400: full native images 21/35 on cuda:0
+[21:40:47] [RESOURCES] device=cuda:0; RAM available=54.8 GiB; GPU free=2.42 GiB
+[21:40:48] [VAL] micro__unet__f0 step=400: full native images 26/35 on cuda:0
+[21:40:50] [VAL] micro__unet__f0 step=400: full native images 31/35 on cuda:0
+[21:40:51] [VAL] micro__unet__f0 step=400: full native images 35/35 on cuda:0
+[21:40:51] [SCORE] micro__unet__f0: MAE=4.7895 um; skill0=-1.68%; corr=0.006; SqRatio=0.618
+[21:40:52] [TRAIN] micro__unet__f0 420/600; L=0.5112,0.3992,0.4588; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:40:53] [TRAIN] micro__unet__f0 440/600; L=0.7307,0.8494,0.07199; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:40:54] [TRAIN] micro__unet__f0 460/600; L=0.79,0.3894,0.1112; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:55] [TRAIN] micro__unet__f0 480/600; L=0.8597,0.0416,0.557; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:56] [TRAIN] micro__unet__f0 500/600; L=0.7647,0.3222,0.1569; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:57] [TRAIN] micro__unet__f0 520/600; L=0.7313,0.8133,0.1904; w=0.333,0.333,0.333; 0.11s/update; cuda:0
+[21:40:58] [TRAIN] micro__unet__f0 540/600; L=0.7603,0.3068,0.2448; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:40:59] [TRAIN] micro__unet__f0 560/600; L=3.32,1.31,0.5283; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:41:00] [TRAIN] micro__unet__f0 580/600; L=1.028,0.2193,0.4008; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:41:01] [TRAIN] micro__unet__f0 600/600; L=0.9463,0.2153,0.6016; w=0.333,0.333,0.333; 0.10s/update; cuda:0
+[21:41:02] [VAL] micro__unet__f0 step=600: full native images 1/35 on cuda:0
+[21:41:02] [RESOURCES] device=cuda:0; RAM available=54.8 GiB; GPU free=2.42 GiB
+[21:41:03] [VAL] micro__unet__f0 step=600: full native images 6/35 on cuda:0
+[21:41:04] [VAL] micro__unet__f0 step=600: full native images 11/35 on cuda:0
+[21:41:06] [VAL] micro__unet__f0 step=600: full native images 16/35 on cuda:0
+[21:41:07] [VAL] micro__unet__f0 step=600: full native images 21/35 on cuda:0
+[21:41:08] [VAL] micro__unet__f0 step=600: full native images 26/35 on cuda:0
+[21:41:09] [VAL] micro__unet__f0 step=600: full native images 31/35 on cuda:0
+[21:41:10] [VAL] micro__unet__f0 step=600: full native images 35/35 on cuda:0
+[21:41:10] [SCORE] micro__unet__f0: MAE=4.7628 um; skill0=-1.12%; corr=0.012; SqRatio=0.383
+[21:41:11] [VAL] micro__unet__f0 step=600: full native images 1/35 on cuda:0
+[21:41:13] [VAL] micro__unet__f0 step=600: full native images 6/35 on cuda:0
+[21:41:15] [VAL] micro__unet__f0 step=600: full native images 11/35 on cuda:0
+[21:41:17] [VAL] micro__unet__f0 step=600: full native images 16/35 on cuda:0
+[21:41:17] [RESOURCES] device=cuda:0; RAM available=54.8 GiB; GPU free=2.42 GiB
+[21:41:19] [VAL] micro__unet__f0 step=600: full native images 21/35 on cuda:0
+[21:41:21] [VAL] micro__unet__f0 step=600: full native images 26/35 on cuda:0
+[21:41:22] [VAL] micro__unet__f0 step=600: full native images 31/35 on cuda:0
+[21:41:24] [VAL] micro__unet__f0 step=600: full native images 35/35 on cuda:0
+[21:41:31] [FIGURES] /home/tahiti/ReliefForge/PARETO_V3/pilot_f0_s42/micro__unet__f0/QUALITATIVE
+[21:41:31] [VAL] micro__unet__f0 step=600: full native images 1/4 on cuda:0
+[21:41:32] [VAL] micro__unet__f0 step=600: full native images 4/4 on cuda:0
+[21:41:32] [DONE] micro__unet__f0; selected update=600; MicroTopo pilot feasibility screen NOT passed; inspect skill/correlation/amplitude, not just MAE
+[21:41:33] [QUEUE] 10/12: vision/unet
+[21:41:33] [MODEL] vision__unet__f0: loading real pretrained weights where requested; no random fallback
+[21:41:33] [GPU] warm free=2.52 GiB; allocator cap=1.00; reserve=1.50
+[21:41:33] [HANDOFF] cpu -> cuda:0; optimizer preserved
+[21:41:33] [RESOURCES] device=cuda:0; RAM available=54.6 GiB; GPU free=2.52 GiB
+[21:41:33] [START] vision__unet__f0: fixed; updates=1000; trainable=166,842; device=cuda:0
+[21:41:33] [VAL] vision__unet__f0 step=0: full native images 1/14 on cuda:0
+[21:41:36] [VAL] vision__unet__f0 step=0: full native images 6/14 on cuda:0
+[21:41:39] [VAL] vision__unet__f0 step=0: full native images 11/14 on cuda:0
+[21:41:41] [VAL] vision__unet__f0 step=0: full native images 14/14 on cuda:0
+[21:41:43] [TRAIN] vision__unet__f0 20/1000; L=0.03024,1.26,0.5745; w=0.333,0.333,0.333; 0.49s/update; cuda:0
+[21:41:44] [TRAIN] vision__unet__f0 40/1000; L=0.02226,1.205,0.6109; w=0.333,0.333,0.333; 0.28s/update; cuda:0
+[21:41:46] [TRAIN] vision__unet__f0 60/1000; L=0.0183,1.271,0.5815; w=0.333,0.333,0.333; 0.21s/update; cuda:0
+[21:41:47] [TRAIN] vision__unet__f0 80/1000; L=0.01847,1.225,0.7626; w=0.333,0.333,0.333; 0.18s/update; cuda:0
+[21:41:48] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:41:49] [TRAIN] vision__unet__f0 100/1000; L=0.0322,1.305,0.3863; w=0.333,0.333,0.333; 0.16s/update; cuda:0
+[21:41:51] [TRAIN] vision__unet__f0 120/1000; L=0.02474,1.134,0.3103; w=0.333,0.333,0.333; 0.15s/update; cuda:0
+[21:41:52] [TRAIN] vision__unet__f0 140/1000; L=0.03277,1.267,0.4939; w=0.333,0.333,0.333; 0.14s/update; cuda:0
+[21:41:54] [TRAIN] vision__unet__f0 160/1000; L=0.3283,1.276,0.589; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:41:55] [TRAIN] vision__unet__f0 180/1000; L=0.3602,1.251,0.4575; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:41:57] [TRAIN] vision__unet__f0 200/1000; L=0.03207,1.17,0.3444; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:41:57] [VAL] vision__unet__f0 step=200: full native images 1/14 on cuda:0
+[21:42:00] [VAL] vision__unet__f0 step=200: full native images 6/14 on cuda:0
+[21:42:03] [VAL] vision__unet__f0 step=200: full native images 11/14 on cuda:0
+[21:42:03] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:42:05] [VAL] vision__unet__f0 step=200: full native images 14/14 on cuda:0
+[21:42:05] [SCORE] vision__unet__f0: APbin=0.02731; Dice+=0.132; feasible=False
+[21:42:07] [TRAIN] vision__unet__f0 220/1000; L=0.02618,1.211,0.6112; w=0.333,0.333,0.333; 0.15s/update; cuda:0
+[21:42:08] [TRAIN] vision__unet__f0 240/1000; L=0.02635,1.229,0.8653; w=0.333,0.333,0.333; 0.15s/update; cuda:0
+[21:42:10] [TRAIN] vision__unet__f0 260/1000; L=0.02091,1.185,0.341; w=0.333,0.333,0.333; 0.14s/update; cuda:0
+[21:42:11] [TRAIN] vision__unet__f0 280/1000; L=0.01458,1.153,0.2538; w=0.333,0.333,0.333; 0.14s/update; cuda:0
+[21:42:13] [TRAIN] vision__unet__f0 300/1000; L=0.02145,1.24,0.5524; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:15] [TRAIN] vision__unet__f0 320/1000; L=0.01817,1.181,0.4489; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:16] [TRAIN] vision__unet__f0 340/1000; L=0.02467,1.124,0.4319; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:18] [TRAIN] vision__unet__f0 360/1000; L=0.02082,1.183,0.2656; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:42:18] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:42:19] [TRAIN] vision__unet__f0 380/1000; L=0.03241,1.212,0.6167; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:42:21] [TRAIN] vision__unet__f0 400/1000; L=0.02239,1.18,0.3113; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:42:21] [VAL] vision__unet__f0 step=400: full native images 1/14 on cuda:0
+[21:42:25] [VAL] vision__unet__f0 step=400: full native images 6/14 on cuda:0
+[21:42:28] [VAL] vision__unet__f0 step=400: full native images 11/14 on cuda:0
+[21:42:29] [VAL] vision__unet__f0 step=400: full native images 14/14 on cuda:0
+[21:42:29] [SCORE] vision__unet__f0: APbin=0.01795; Dice+=0.079; feasible=False
+[21:42:31] [TRAIN] vision__unet__f0 420/1000; L=0.02183,1.113,0.2145; w=0.333,0.333,0.333; 0.14s/update; cuda:0
+[21:42:33] [TRAIN] vision__unet__f0 440/1000; L=0.04419,1.183,0.4969; w=0.333,0.333,0.333; 0.14s/update; cuda:0
+[21:42:33] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:42:34] [TRAIN] vision__unet__f0 460/1000; L=0.01675,0.8618,0.3708; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:36] [TRAIN] vision__unet__f0 480/1000; L=0.1964,1.142,0.5109; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:37] [TRAIN] vision__unet__f0 500/1000; L=0.2074,1.055,0.391; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:39] [TRAIN] vision__unet__f0 520/1000; L=0.02319,1.173,0.6245; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:40] [TRAIN] vision__unet__f0 540/1000; L=0.02404,1.14,0.3548; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:42] [TRAIN] vision__unet__f0 560/1000; L=0.02248,1.087,0.782; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:42:44] [TRAIN] vision__unet__f0 580/1000; L=0.0275,1.146,0.387; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:42:45] [TRAIN] vision__unet__f0 600/1000; L=0.1666,1.062,0.2282; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:42:46] [VAL] vision__unet__f0 step=600: full native images 1/14 on cuda:0
+[21:42:48] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:42:49] [VAL] vision__unet__f0 step=600: full native images 6/14 on cuda:0
+[21:42:52] [VAL] vision__unet__f0 step=600: full native images 11/14 on cuda:0
+[21:42:54] [VAL] vision__unet__f0 step=600: full native images 14/14 on cuda:0
+[21:42:54] [SCORE] vision__unet__f0: APbin=0.02860; Dice+=0.153; feasible=False
+[21:42:55] [TRAIN] vision__unet__f0 620/1000; L=0.03007,1.102,0.4353; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:57] [TRAIN] vision__unet__f0 640/1000; L=0.03091,1.142,0.4216; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:42:59] [TRAIN] vision__unet__f0 660/1000; L=0.02895,1.117,0.4145; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:00] [TRAIN] vision__unet__f0 680/1000; L=0.01442,1.113,0.506; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:02] [TRAIN] vision__unet__f0 700/1000; L=0.01365,1.13,0.5284; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:03] [TRAIN] vision__unet__f0 720/1000; L=0.04408,1.004,0.6679; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:03] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:43:05] [TRAIN] vision__unet__f0 740/1000; L=0.0189,1.104,0.3122; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:06] [TRAIN] vision__unet__f0 760/1000; L=0.02088,1.045,0.4464; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:08] [TRAIN] vision__unet__f0 780/1000; L=0.2721,1.257,0.6577; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:10] [TRAIN] vision__unet__f0 800/1000; L=0.03079,0.9217,0.2032; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:10] [VAL] vision__unet__f0 step=800: full native images 1/14 on cuda:0
+[21:43:13] [VAL] vision__unet__f0 step=800: full native images 6/14 on cuda:0
+[21:43:16] [VAL] vision__unet__f0 step=800: full native images 11/14 on cuda:0
+[21:43:18] [VAL] vision__unet__f0 step=800: full native images 14/14 on cuda:0
+[21:43:18] [SCORE] vision__unet__f0: APbin=0.03322; Dice+=0.164; feasible=False
+[21:43:18] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:43:19] [TRAIN] vision__unet__f0 820/1000; L=0.0303,1.275,0.5367; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:21] [TRAIN] vision__unet__f0 840/1000; L=0.2524,0.8472,1.203; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:22] [TRAIN] vision__unet__f0 860/1000; L=0.01732,0.9706,0.3305; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:24] [TRAIN] vision__unet__f0 880/1000; L=0.04421,1.092,0.5089; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:26] [TRAIN] vision__unet__f0 900/1000; L=0.02479,0.6183,0.3986; w=0.333,0.333,0.333; 0.13s/update; cuda:0
+[21:43:27] [TRAIN] vision__unet__f0 920/1000; L=0.02686,1.013,0.3841; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:29] [TRAIN] vision__unet__f0 940/1000; L=0.02519,1.129,0.77; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:30] [TRAIN] vision__unet__f0 960/1000; L=0.02315,0.9928,0.1606; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:32] [TRAIN] vision__unet__f0 980/1000; L=0.02561,1.108,0.5173; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:33] [TRAIN] vision__unet__f0 1000/1000; L=0.02122,1.092,0.7682; w=0.333,0.333,0.333; 0.12s/update; cuda:0
+[21:43:34] [VAL] vision__unet__f0 step=1000: full native images 1/14 on cuda:0
+[21:43:34] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:43:37] [VAL] vision__unet__f0 step=1000: full native images 6/14 on cuda:0
+[21:43:40] [VAL] vision__unet__f0 step=1000: full native images 11/14 on cuda:0
+[21:43:41] [VAL] vision__unet__f0 step=1000: full native images 14/14 on cuda:0
+[21:43:42] [SCORE] vision__unet__f0: APbin=0.05618; Dice+=0.194; feasible=False
+[21:43:43] [VAL] vision__unet__f0 step=1000: full native images 1/14 on cuda:0
+[21:43:48] [VAL] vision__unet__f0 step=1000: full native images 6/14 on cuda:0
+[21:43:50] [RESOURCES] device=cuda:0; RAM available=54.7 GiB; GPU free=2.33 GiB
+[21:43:53] [VAL] vision__unet__f0 step=1000: full native images 11/14 on cuda:0
+[21:43:56] [VAL] vision__unet__f0 step=1000: full native images 14/14 on cuda:0
+[21:44:01] [FIGURES] /home/tahiti/ReliefForge/PARETO_V3/pilot_f0_s42/vision__unet__f0/QUALITATIVE
+[21:44:02] [VAL] vision__unet__f0 step=1000: full native images 1/4 on cuda:0
+[21:44:03] [VAL] vision__unet__f0 step=1000: full native images 4/4 on cuda:0
+[21:44:03] [DONE] vision__unet__f0; selected update=1000; NO FEASIBLE validation operating point; saved thresholds are diagnostic
+[21:44:04] [QUEUE] 11/12: micro/reference
+[21:44:04] [MODEL] micro__reference__f0: loading real pretrained weights where requested; no random fallback
+[21:44:24] [BLOCKED_MODEL] reference: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/depth-anything/Depth-Anything-V2-Small-hf (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 647eed15-59d2-4028-9248-dbf4600a8204)')
+[21:44:24] [QUEUE] 12/12: vision/reference
+[21:44:24] [MODEL] vision__reference__f0: loading real pretrained weights where requested; no random fallback
+[21:44:44] [BLOCKED_MODEL] reference: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /api/models/nvidia/segformer-b0-finetuned-ade-512-512 (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: c43553bb-90db-4524-b59c-794cff9acc2d)')
+[21:44:44] [OUTPUT] /home/tahiti/ReliefForge/PARETO_V3/pilot_f0_s42; completed 2/12 pilot fits; no test-set evaluation

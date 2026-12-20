@@ -1,0 +1,21 @@
+{
+  "job": {
+    "id": "representation__bspline_9__f2",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "bspline:9",
+    "fold": 2,
+    "seed": 42,
+    "signature": "5288d26ca1d748a83f3cbd1e3ccb889ec48f295e546976a6e7ddeab7b7cd59f7"
+  },
+  "signature": "5288d26ca1d748a83f3cbd1e3ccb889ec48f295e546976a6e7ddeab7b7cd59f7",
+  "status": "DONE",
+  "pid": 834582,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072476.450828,
+  "nice": 19,
+  "model_fits": 1,
+  "smoothing": 0.0,
+  "task": "measured_profile_reconstruction_not_prediction"
+}

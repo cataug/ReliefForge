@@ -1,0 +1,13 @@
+id,group,alpha,observable,finite,covered,width_um,calibration_groups
+LA-03_i_meanprofile,LA-03,0.1,Ra_um,False,,,2
+LA-03_ii_meanprofile,LA-03,0.1,Ra_um,False,,,2
+LA-07_i_meanprofile,LA-07,0.1,Ra_um,False,,,2
+LA-07_ii_meanprofile,LA-07,0.1,Ra_um,False,,,2
+LA-13_i_meanprofile,LA-13,0.1,Ra_um,False,,,2
+LA-13_ii_meanprofile,LA-13,0.1,Ra_um,False,,,2
+LA-03_i_meanprofile,LA-03,0.05,Ra_um,False,,,2
+LA-03_ii_meanprofile,LA-03,0.05,Ra_um,False,,,2
+LA-07_i_meanprofile,LA-07,0.05,Ra_um,False,,,2
+LA-07_ii_meanprofile,LA-07,0.05,Ra_um,False,,,2
+LA-13_i_meanprofile,LA-13,0.05,Ra_um,False,,,2
+LA-13_ii_meanprofile,LA-13,0.05,Ra_um,False,,,2

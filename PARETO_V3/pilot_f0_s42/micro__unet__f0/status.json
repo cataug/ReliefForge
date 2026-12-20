@@ -1,0 +1,9 @@
+{
+  "state": "DONE",
+  "updated": "2026-11-08T21:41:32.597514+03:00",
+  "task": "micro",
+  "model": "unet",
+  "step": 600,
+  "limit": 600,
+  "warning": "MicroTopo pilot feasibility screen NOT passed; inspect skill/correlation/amplitude, not just MAE"
+}

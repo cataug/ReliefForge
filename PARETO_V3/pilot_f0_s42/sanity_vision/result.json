@@ -1,0 +1,12 @@
+{
+  "task": "vision",
+  "passed": true,
+  "train_only": true,
+  "patches": 2,
+  "relative_mae_to_zero": null,
+  "positive_patch_dice_05": 0.9727070301438978,
+  "initial_loss": 1.0340971946716309,
+  "final_loss": 0.06511009484529495,
+  "criterion": "TRAIN positive-patch Dice@0.5 >0.65",
+  "note": "engineering sanity gate; no validation or test performance claim"
+}

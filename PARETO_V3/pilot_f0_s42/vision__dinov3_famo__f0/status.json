@@ -1,0 +1,7 @@
+{
+  "state": "BLOCKED_MODEL",
+  "updated": "2026-11-08T21:38:41.108010+03:00",
+  "task": "vision",
+  "model": "dinov3_famo",
+  "reason": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 482a47fe-eb21-448c-a4b5-447989926b7a)')"
+}

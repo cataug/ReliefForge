@@ -1,0 +1,16 @@
+{
+  "name": "vision_n8_original",
+  "kind": "seg",
+  "samples": 8,
+  "status": "TIME_LIMIT",
+  "steps": 70,
+  "seconds": 186.29704846499953,
+  "device": "cpu",
+  "rank": 9,
+  "dice_positive": 0.0010420693887664937,
+  "predicted_area_pct": 18.06752730389031,
+  "score": 0.0010420693887664937,
+  "initial_dice_positive": 0.0010420693887664937,
+  "initial_predicted_area_pct": 18.06752730389031,
+  "initial_score": 0.0010420693887664937
+}

@@ -1,0 +1,15 @@
+{
+  "job": {
+    "id": "ti__physics_residual_gpr__f3",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "physics_residual_gpr",
+    "fold": 3,
+    "seed": 42,
+    "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+    "signature": "2b0d5cd79dfce887c1ddfe58b3fc2896bf05bca0ed97cdb0d13b2f145b5ab278"
+  },
+  "signature": "2b0d5cd79dfce887c1ddfe58b3fc2896bf05bca0ed97cdb0d13b2f145b5ab278",
+  "status": "BLOCKED",
+  "reason": "No physics.json: physical units and beam calibration are unconfirmed"
+}

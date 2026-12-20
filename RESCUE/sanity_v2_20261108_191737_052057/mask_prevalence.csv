@@ -1,0 +1,5 @@
+partition,label,images,positive_images,positive_pixels,foreground_pct
+train,burr,53,24,405,0.0152294113400077
+train,scratch,53,31,1512,0.05685646900269542
+val,burr,14,12,213,0.030321838556851312
+val,scratch,14,2,43,0.0061213101311953354

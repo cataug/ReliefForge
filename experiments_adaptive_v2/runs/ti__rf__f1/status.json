@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__rf__f1",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "rf",
+    "fold": 1,
+    "seed": 42,
+    "signature": "524ef1df9a0a392f1b5333b2debf34efe72d0e9461088a8caa43cbcdfc0b5c77"
+  },
+  "signature": "524ef1df9a0a392f1b5333b2debf34efe72d0e9461088a8caa43cbcdfc0b5c77",
+  "status": "DONE",
+  "pid": 818770,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072440.846047,
+  "nice": 19,
+  "seconds": 0.41228795051574707,
+  "model_fits": 2,
+  "scale_um": 8.837528228759766,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

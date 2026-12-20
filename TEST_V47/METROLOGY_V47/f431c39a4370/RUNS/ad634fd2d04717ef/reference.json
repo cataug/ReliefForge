@@ -1,0 +1,13 @@
+{
+  "H": 12.148295417127159,
+  "W": 59.49007151174677,
+  "A": 616.6063245411556,
+  "centroid": -0.003136324910200468,
+  "left": -29.746538139921793,
+  "right": 29.743533371824977,
+  "width_threshold": 0.607414770856358,
+  "n_points": 151,
+  "block_length": 8,
+  "source": "/home/tahiti/ReliefForge/TEST_V47/PROFILES/flat_bottom.csv",
+  "profile_id": "ad634fd2d04717ef"
+}

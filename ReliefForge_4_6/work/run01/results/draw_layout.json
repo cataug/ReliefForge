@@ -1,0 +1,29 @@
+{
+  "fields": [
+    "left_um",
+    "right_um",
+    "width_um",
+    "ref_intercept_um",
+    "ref_slope",
+    "depth_um",
+    "area_um2",
+    "c1_um",
+    "c2_um",
+    "c3_um",
+    "c4_um",
+    "c5_um"
+  ],
+  "refit": "one row per within-source resample",
+  "errors": [
+    "H_pct",
+    "W_pct",
+    "A_pct",
+    "connected"
+  ],
+  "flag": {
+    "0": "unresolved",
+    "1": "valid but outside limits",
+    "2": "valid and within limits"
+  },
+  "conditional": "configuration fixed. Use flags 1 and 2 for quantiles. Intervals exclude selection variability."
+}

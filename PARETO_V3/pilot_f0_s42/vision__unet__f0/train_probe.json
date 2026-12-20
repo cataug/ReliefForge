@@ -1,0 +1,43 @@
+{
+  "indices": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "metrics": {
+    "burr_ap_binned": 0.03023754181641138,
+    "burr_prevalence": 0.00024471282958984377,
+    "burr_dice_positive_05": 0.0,
+    "burr_dice_positive_tuned": 0.19885344785191,
+    "burr_precision": 0.03871990653815663,
+    "burr_recall": 0.7233047544816835,
+    "burr_image_detection_recall": 1.0,
+    "burr_empty_fp": 1.0,
+    "burr_threshold": 0.05872255385491195,
+    "burr_feasible": false,
+    "burr_positive_images": 2,
+    "burr_empty_images": 2,
+    "scratch_ap_binned": 0.07931875933898772,
+    "scratch_prevalence": 0.00042743682861328124,
+    "scratch_dice_positive_05": 0.0,
+    "scratch_dice_positive_tuned": 0.1455844155844156,
+    "scratch_precision": 0.06476399560922064,
+    "scratch_recall": 0.500223114680946,
+    "scratch_image_detection_recall": 0.5,
+    "scratch_empty_fp": 1.0,
+    "scratch_threshold": 0.18251657322188963,
+    "scratch_feasible": false,
+    "scratch_positive_images": 2,
+    "scratch_empty_images": 2,
+    "mean_ap_binned": 0.054778150577699546,
+    "worst_class_ap_binned": 0.03023754181641138,
+    "mean_positive_dice_tuned": 0.1722189317181628,
+    "worst_class_positive_dice_tuned": 0.1455844155844156,
+    "feasible_empirical_validation": false,
+    "ap_definition": "full-pixel logit histogram, 65536 bins [-24,16]",
+    "threshold_selection_partition": "validation; exploratory, not an independent test",
+    "step": 1000
+  },
+  "note": "fixed <=4 TRAIN groups; diagnostic subset, not full TRAIN performance"
+}

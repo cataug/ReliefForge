@@ -1,0 +1,7 @@
+{
+  "state": "BLOCKED_MODEL",
+  "updated": "2026-11-08T21:44:44.706405+03:00",
+  "task": "vision",
+  "model": "reference",
+  "reason": "reference: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/nvidia/segformer-b0-finetuned-ade-512-512 (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: c43553bb-90db-4524-b59c-794cff9acc2d)')"
+}

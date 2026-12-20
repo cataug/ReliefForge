@@ -1,0 +1,8 @@
+id,title,checked_labels
+Q01_support,From surface relief to groove support  /  LA-01_i,4
+Q02_disagreement,Where the local support changes the mask,2
+Q03_track,Following one groove  /  LA-01_i   ·   H2,25
+Q04_waterfall,A stack of transverse sections  /  LA-07_i,8
+Q05_oblique,Relief and detected support  /  LA-08_i,2
+Q06_errors,Synthetic grooves  /  error anatomy,2
+Q07_measured,Measured section and model residuals  /  LA-05_i  ·  V1  ·  row 153,23

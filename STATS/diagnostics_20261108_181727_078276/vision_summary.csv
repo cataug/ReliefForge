@@ -1,0 +1,3 @@
+block,model,folds,observations,groups,dice,iou,dice_positive_burr,dice_positive_scratch,empty_fp_burr,empty_fp_scratch
+vision,unet,0,20,20,0.0,0.0,0.0,0.0,0.0,0.0
+vision,segformer,0,20,20,0.0,0.0,0.0,0.0,0.0,0.0

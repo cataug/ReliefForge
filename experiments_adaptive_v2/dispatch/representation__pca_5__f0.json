@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "representation__pca_5__f0",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "pca:5",
+    "fold": 0,
+    "seed": 42,
+    "signature": "f1a2375981d699b37603bfcd3f6e05356c423f7d34ebf9827a555037ae28e364"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

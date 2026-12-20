@@ -1,0 +1,34 @@
+{
+  "micro": {
+    "name": "LA-09_ii",
+    "n_profiles": 1,
+    "n_accepted": 1,
+    "seconds": 0.0854,
+    "peak_MiB": 156.67
+  },
+  "tests": {
+    "continuous_peak": 0.28163194656372015,
+    "basis_max_abs": 2.6645352591003757e-15,
+    "strict_gate": "PASS",
+    "disconnected_rejected": true
+  },
+  "reference": {
+    "status": "PASS",
+    "nnls_cases": 256,
+    "MOO": {
+      "status": "PASS",
+      "basis_nnls": 234,
+      "max_nnls_error": 5.357381205328693e-13,
+      "splits_checked": 40,
+      "analytic_volume": 0.16666666666666669,
+      "pareto_conflict": true
+    },
+    "max_solver_difference": 1.1102230246251565e-16,
+    "synthetic_cmae_um": 0.017072012349378295,
+    "synthetic_width_um": 60.0,
+    "synthetic_datum_um": 7.997140886853201,
+    "flat_rejected": true,
+    "dropout_rejected": true,
+    "vertical_translation": true
+  }
+}

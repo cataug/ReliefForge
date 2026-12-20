@@ -1,0 +1,201 @@
+[19:17:37] ReliefForge-sanity-2.0 — TRAINING/VALIDATION DIAGNOSTICS
+[19:17:37] Read: /home/tahiti/ReliefForge/experiments_adaptive_v2
+Source: /home/tahiti/ReliefForge/ReliefForgeBench_v2_5313536702
+Write: /home/tahiti/ReliefForge/RESCUE/sanity_v2_20261108_191737_052057
+[19:17:37] No fitting or selection uses test/calibration labels. Existing test archives are only audited descriptively.
+[19:17:37] No live adaptive supervisor identified for this work directory.
+[19:17:37] [AUDIT] spline reconstruction on TRAIN/VAL only
+[19:17:37]   micro/train rank=9: MAE=0.9058 um, retained=70.6%
+[19:17:37]   micro/train rank=13: MAE=0.7964 um, retained=78.0%
+[19:17:37]   micro/train rank=32: MAE=0.6213 um, retained=86.5%
+[19:17:37]   micro/train rank=64: MAE=0.5130 um, retained=90.8%
+[19:17:37]   micro/val rank=9: MAE=1.7891 um, retained=88.5%
+[19:17:37]   micro/val rank=13: MAE=1.4332 um, retained=93.4%
+[19:17:37]   micro/val rank=32: MAE=0.9021 um, retained=97.6%
+[19:17:37]   micro/val rank=64: MAE=0.6607 um, retained=98.8%
+[19:17:37]   ti/train rank=9: MAE=2.5113 um, retained=32.9%
+[19:17:37]   ti/train rank=13: MAE=2.3380 um, retained=43.6%
+[19:17:37]   ti/train rank=32: MAE=0.7836 um, retained=94.8%
+[19:17:37]   ti/train rank=64: MAE=0.3355 um, retained=99.0%
+[19:17:37]   ti/val rank=9: MAE=2.6673 um, retained=5.5%
+[19:17:37]   ti/val rank=13: MAE=2.6545 um, retained=7.6%
+[19:17:37]   ti/val rank=32: MAE=1.8124 um, retained=66.7%
+[19:17:37]   ti/val rank=64: MAE=0.3415 um, retained=99.2%
+[19:17:37] [AUDIT] repeated Ti process inputs (TRAIN only)
+[19:17:37]   LA-02_i_meanprofile | LA-02_ii_meanprofile: pair MAE=0.445 um, corr=0.013
+[19:17:37]   LA-04_i_meanprofile | LA-04_ii_meanprofile: pair MAE=6.726 um, corr=-0.703
+[19:17:37]   LA-05_i_meanprofile | LA-05_ii_meanprofile: pair MAE=3.908 um, corr=-0.129
+[19:17:37]   LA-07_i_meanprofile | LA-07_ii_meanprofile: pair MAE=0.392 um, corr=-0.132
+[19:17:37]   LA-09_i_meanprofile | LA-09_ii_meanprofile: pair MAE=3.882 um, corr=0.033
+[19:17:37]   LA-13_i_meanprofile | LA-13_ii_meanprofile: pair MAE=1.216 um, corr=0.062
+[19:17:37]   LA-14_i_meanprofile | LA-14_ii_meanprofile: pair MAE=5.711 um, corr=0.032
+[19:17:37]   LA-15_i_meanprofile | LA-15_ii_meanprofile: pair MAE=8.653 um, corr=0.363
+[19:17:37]   LA-16_i_meanprofile | LA-16_ii_meanprofile: pair MAE=17.028 um, corr=-0.618
+[19:17:37]   18 train profiles; 9 unique input vectors. Dispersion is descriptive, not a population noise bound.
+[19:17:37] [AUDIT] Groove foreground prevalence, original annotations, saved probabilities
+[19:17:37]   train/burr: positive images=24/53, foreground=0.01523%
+[19:17:37]   train/scratch: positive images=31/53, foreground=0.05686%
+[19:17:37]   val/burr: positive images=12/14, foreground=0.03032%
+[19:17:37]   val/scratch: positive images=2/14, foreground=0.00612%
+[19:17:38]   TRAIN/VAL annotations=78, no segmentation=0, vanished after resize=0
+[19:17:38]   Cached mask / original COCO mismatches: 0/67
+[19:17:38]   saved unet/burr: predicted area=0.000000%, p99=0.0000, pmax=0.0000
+[19:17:38]   saved unet/scratch: predicted area=0.000000%, p99=0.0000, pmax=0.0001
+[19:17:38]   saved segformer/burr: predicted area=0.000000%, p99=0.0832, pmax=0.1228
+[19:17:38]   saved segformer/scratch: predicted area=0.000000%, p99=0.0816, pmax=0.1104
+[19:17:38] [AUDIT] native-height rows versus height resampled to RGB resolution (TRAIN only)
+[19:17:39]   WX-Stahl-Fraesen-HR: cache/native match=True, bandwidth gap=0.185 RMS
+[19:17:39]   SMT-Laengsdrehen-Ra0.4: cache/native match=True, bandwidth gap=0.546 RMS
+[19:17:39]   SMT-Stirnfraesen-Ra0.4: cache/native match=True, bandwidth gap=0.613 RMS
+[19:17:39]   Al2O3-Counterdisk-14: cache/native match=True, bandwidth gap=0.605 RMS
+[19:17:39]   ZFA-Laengsdrehen-Ra0.95: cache/native match=True, bandwidth gap=0.492 RMS
+[19:17:39]   ZFA-Flachschleifen-Ra0.6: cache/native match=True, bandwidth gap=0.644 RMS
+[19:17:39]   SMT-Funkenerosion-Ra6.3: cache/native match=True, bandwidth gap=0.241 RMS
+[19:17:39]   Al2O3-Specimen-3: cache/native match=True, bandwidth gap=0.666 RMS
+[19:17:39] [FOCUSED PLAN] 4 fits; accumulate gradients over all selected objects, memory microbatch=1
+[19:17:39] The native defect crops are TRAINING SANITY ONLY; they cannot be compared to old full-image test Dice.
+[19:17:41] Existing environment: torch=2.6.0+cu124; CPU threads=1; batch size=1 for images
+[19:17:41] GPU admission after context: free=3.07 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:17:42] [FIT] micro_n1_nll_only: n=1, device=cuda, max_steps=400, max_seconds=240; no augmentation
+[19:17:43]   micro_n1_nll_only step=1/400 loss=4.37625 train rRMSE=0.915, to-basis=0.893
+[19:17:43]   micro_n1_nll_only step=10/400 loss=1.52279 train rRMSE=0.753, to-basis=0.680
+[19:17:43]   micro_n1_nll_only step=20/400 loss=1.19183 train rRMSE=0.676, to-basis=0.571
+[19:17:43]   micro_n1_nll_only step=30/400 loss=0.90035 train rRMSE=0.571, to-basis=0.404
+[19:17:44]   micro_n1_nll_only step=40/400 loss=0.74345 train rRMSE=0.508, to-basis=0.281
+[19:17:44]   micro_n1_nll_only step=50/400 loss=0.68504 train rRMSE=0.511, to-basis=0.287
+[19:17:44]   micro_n1_nll_only step=60/400 loss=0.62948 train rRMSE=0.478, to-basis=0.206
+[19:17:44]   micro_n1_nll_only step=70/400 loss=0.57516 train rRMSE=0.476, to-basis=0.198
+[19:17:44]   micro_n1_nll_only step=80/400 loss=0.51644 train rRMSE=0.479, to-basis=0.209
+[19:17:44]   micro_n1_nll_only step=90/400 loss=0.49432 train rRMSE=0.483, to-basis=0.219
+[19:17:44]   micro_n1_nll_only step=100/400 loss=0.46590 train rRMSE=0.491, to-basis=0.240
+[19:17:45]   micro_n1_nll_only step=110/400 loss=0.43076 train rRMSE=0.487, to-basis=0.231
+[19:17:45]   micro_n1_nll_only step=120/400 loss=0.40765 train rRMSE=0.498, to-basis=0.256
+[19:17:45]   micro_n1_nll_only step=130/400 loss=0.36430 train rRMSE=0.492, to-basis=0.243
+[19:17:45]   micro_n1_nll_only step=140/400 loss=0.34544 train rRMSE=0.496, to-basis=0.253
+[19:17:45]   micro_n1_nll_only step=150/400 loss=0.33906 train rRMSE=0.499, to-basis=0.260
+[19:17:45]   micro_n1_nll_only step=160/400 loss=0.29764 train rRMSE=0.498, to-basis=0.258
+[19:17:45]   micro_n1_nll_only step=170/400 loss=0.28532 train rRMSE=0.498, to-basis=0.256
+[19:17:46]   micro_n1_nll_only step=180/400 loss=0.26871 train rRMSE=0.494, to-basis=0.249
+[19:17:46]   micro_n1_nll_only step=190/400 loss=0.24355 train rRMSE=0.504, to-basis=0.272
+[19:17:46]   micro_n1_nll_only step=200/400 loss=0.23405 train rRMSE=0.501, to-basis=0.263
+[19:17:46]   micro_n1_nll_only step=210/400 loss=0.23323 train rRMSE=0.501, to-basis=0.264
+[19:17:46]   micro_n1_nll_only step=220/400 loss=0.21547 train rRMSE=0.503, to-basis=0.269
+[19:17:46]   micro_n1_nll_only step=230/400 loss=0.17404 train rRMSE=0.504, to-basis=0.271
+[19:17:47]   micro_n1_nll_only step=240/400 loss=0.17424 train rRMSE=0.506, to-basis=0.276
+[19:17:47]   micro_n1_nll_only step=250/400 loss=0.19981 train rRMSE=0.505, to-basis=0.274
+[19:17:47]   micro_n1_nll_only step=260/400 loss=0.15241 train rRMSE=0.504, to-basis=0.271
+[19:17:47]   micro_n1_nll_only step=270/400 loss=0.19069 train rRMSE=0.502, to-basis=0.267
+[19:17:47]   micro_n1_nll_only step=280/400 loss=0.14424 train rRMSE=0.502, to-basis=0.267
+[19:17:47]   micro_n1_nll_only step=290/400 loss=0.13074 train rRMSE=0.505, to-basis=0.273
+[19:17:48]   micro_n1_nll_only step=300/400 loss=0.12180 train rRMSE=0.506, to-basis=0.275
+[19:17:48]   micro_n1_nll_only step=310/400 loss=0.11302 train rRMSE=0.504, to-basis=0.271
+[19:17:48]   micro_n1_nll_only step=320/400 loss=0.11947 train rRMSE=0.504, to-basis=0.272
+[19:17:48]   micro_n1_nll_only step=330/400 loss=0.13526 train rRMSE=0.509, to-basis=0.283
+[19:17:48]   micro_n1_nll_only step=340/400 loss=0.06273 train rRMSE=0.511, to-basis=0.287
+[19:17:48]   micro_n1_nll_only step=350/400 loss=0.09977 train rRMSE=0.511, to-basis=0.287
+[19:17:48]   micro_n1_nll_only step=360/400 loss=0.09142 train rRMSE=0.511, to-basis=0.288
+[19:17:49]   micro_n1_nll_only step=370/400 loss=0.05401 train rRMSE=0.512, to-basis=0.289
+[19:17:49]   micro_n1_nll_only step=380/400 loss=0.09563 train rRMSE=0.510, to-basis=0.286
+[19:17:49]   micro_n1_nll_only step=390/400 loss=0.05970 train rRMSE=0.508, to-basis=0.281
+[19:17:49]   micro_n1_nll_only step=400/400 loss=0.04408 train rRMSE=0.508, to-basis=0.281
+[19:17:49] [LIMIT_REACHED] micro_n1_nll_only; 6.9s; these are training memorization scores
+[19:17:51] GPU admission after context: free=2.53 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:17:51] [FIT] micro_n8_mse64_accum: n=8, device=cuda, max_steps=400, max_seconds=240; no augmentation
+[19:17:51]   micro_n8_mse64_accum step=1/400 loss=1.26387 train rRMSE=0.988, to-basis=1.070
+[19:17:52]   micro_n8_mse64_accum step=10/400 loss=0.96358 train rRMSE=0.986, to-basis=1.017
+[19:17:53]   micro_n8_mse64_accum step=20/400 loss=0.95908 train rRMSE=0.982, to-basis=1.032
+[19:17:55]   micro_n8_mse64_accum step=30/400 loss=0.94799 train rRMSE=0.986, to-basis=1.029
+[19:17:56]   micro_n8_mse64_accum step=40/400 loss=0.91641 train rRMSE=0.985, to-basis=1.006
+[19:17:57]   micro_n8_mse64_accum step=50/400 loss=0.86392 train rRMSE=0.969, to-basis=1.036
+[19:17:58]   micro_n8_mse64_accum step=60/400 loss=0.81315 train rRMSE=0.951, to-basis=0.957
+[19:17:59]   micro_n8_mse64_accum step=70/400 loss=0.83167 train rRMSE=0.971, to-basis=1.105
+[19:18:00]   micro_n8_mse64_accum step=80/400 loss=0.70581 train rRMSE=0.924, to-basis=0.941
+[19:18:01]   micro_n8_mse64_accum step=90/400 loss=0.64727 train rRMSE=0.889, to-basis=0.910
+[19:18:02]   micro_n8_mse64_accum step=100/400 loss=0.59608 train rRMSE=0.868, to-basis=0.899
+[19:18:04]   micro_n8_mse64_accum step=110/400 loss=0.53593 train rRMSE=0.822, to-basis=0.842
+[19:18:05]   micro_n8_mse64_accum step=120/400 loss=0.47896 train rRMSE=0.761, to-basis=0.778
+[19:18:06]   micro_n8_mse64_accum step=130/400 loss=0.44004 train rRMSE=0.696, to-basis=0.707
+[19:18:07]   micro_n8_mse64_accum step=140/400 loss=0.41098 train rRMSE=0.695, to-basis=0.709
+[19:18:08]   micro_n8_mse64_accum step=150/400 loss=0.38400 train rRMSE=0.638, to-basis=0.643
+[19:18:09]   micro_n8_mse64_accum step=160/400 loss=0.34662 train rRMSE=0.564, to-basis=0.550
+[19:18:10]   micro_n8_mse64_accum step=170/400 loss=0.32795 train rRMSE=0.512, to-basis=0.482
+[19:18:11]   micro_n8_mse64_accum step=180/400 loss=0.30793 train rRMSE=0.477, to-basis=0.436
+[19:18:12]   micro_n8_mse64_accum step=190/400 loss=0.30034 train rRMSE=0.431, to-basis=0.366
+[19:18:14]   micro_n8_mse64_accum step=200/400 loss=0.28711 train rRMSE=0.396, to-basis=0.312
+[19:18:15]   micro_n8_mse64_accum step=210/400 loss=0.28445 train rRMSE=0.373, to-basis=0.276
+[19:18:16]   micro_n8_mse64_accum step=220/400 loss=0.27380 train rRMSE=0.356, to-basis=0.245
+[19:18:17]   micro_n8_mse64_accum step=230/400 loss=0.26606 train rRMSE=0.340, to-basis=0.216
+[19:18:18]   micro_n8_mse64_accum step=240/400 loss=0.26661 train rRMSE=0.329, to-basis=0.206
+[19:18:19]   micro_n8_mse64_accum step=250/400 loss=0.26031 train rRMSE=0.320, to-basis=0.178
+[19:18:20]   micro_n8_mse64_accum step=260/400 loss=0.25608 train rRMSE=0.310, to-basis=0.167
+[19:18:21]   micro_n8_mse64_accum step=270/400 loss=0.25969 train rRMSE=0.306, to-basis=0.172
+[19:18:22]   micro_n8_mse64_accum step=280/400 loss=0.25505 train rRMSE=0.302, to-basis=0.136
+[19:18:24]   micro_n8_mse64_accum step=290/400 loss=0.25219 train rRMSE=0.298, to-basis=0.124
+[19:18:25]   micro_n8_mse64_accum step=300/400 loss=0.25582 train rRMSE=0.298, to-basis=0.135
+[19:18:26]   micro_n8_mse64_accum step=310/400 loss=0.25114 train rRMSE=0.293, to-basis=0.131
+[19:18:27]   micro_n8_mse64_accum step=320/400 loss=0.25079 train rRMSE=0.292, to-basis=0.107
+[19:18:28]   micro_n8_mse64_accum step=330/400 loss=0.25000 train rRMSE=0.290, to-basis=0.108
+[19:18:29]   micro_n8_mse64_accum step=340/400 loss=0.25020 train rRMSE=0.289, to-basis=0.113
+[19:18:30]   micro_n8_mse64_accum step=350/400 loss=0.24880 train rRMSE=0.287, to-basis=0.075
+[19:18:30] [PASSED] micro_n8_mse64_accum; 39.2s; these are training memorization scores
+[19:18:32]   native TRAIN crop cfdc144257731618f3: 128x128, foreground=1.282%
+[19:18:32] GPU admission after context: free=2.53 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:18:32] [FIT] vision_n1_native_balanced: n=1, device=cuda, max_steps=400, max_seconds=240; no augmentation
+[19:18:32]   vision_n1_native_balanced step=1/400 loss=1.68688 train Dice+=0.019
+[19:18:33]   vision_n1_native_balanced step=10/400 loss=1.45723 train Dice+=0.063
+[19:18:33]   vision_n1_native_balanced step=20/400 loss=1.39848 train Dice+=0.139
+[19:18:33]   vision_n1_native_balanced step=30/400 loss=1.31749 train Dice+=0.177
+[19:18:33]   vision_n1_native_balanced step=40/400 loss=1.24707 train Dice+=0.252
+[19:18:33]   vision_n1_native_balanced step=50/400 loss=1.18142 train Dice+=0.274
+[19:18:34]   vision_n1_native_balanced step=60/400 loss=1.15284 train Dice+=0.484
+[19:18:34]   vision_n1_native_balanced step=70/400 loss=1.10561 train Dice+=0.601
+[19:18:34]   vision_n1_native_balanced step=80/400 loss=1.06112 train Dice+=0.683
+[19:18:34]   vision_n1_native_balanced step=90/400 loss=1.02101 train Dice+=0.745
+[19:18:34]   vision_n1_native_balanced step=100/400 loss=0.98181 train Dice+=0.709
+[19:18:35]   vision_n1_native_balanced step=110/400 loss=0.94033 train Dice+=0.693
+[19:18:35]   vision_n1_native_balanced step=120/400 loss=0.93760 train Dice+=0.699
+[19:18:35]   vision_n1_native_balanced step=130/400 loss=0.86373 train Dice+=0.686
+[19:18:35]   vision_n1_native_balanced step=140/400 loss=0.79998 train Dice+=0.808
+[19:18:35]   vision_n1_native_balanced step=150/400 loss=0.71842 train Dice+=0.870
+[19:18:35]   vision_n1_native_balanced step=160/400 loss=0.63184 train Dice+=0.927
+[19:18:36] [PASSED] vision_n1_native_balanced; 3.2s; these are training memorization scores
+[19:18:38]   native TRAIN crop c0d858a2a06ad65e86: 128x128, foreground=0.861%
+[19:18:38]   native TRAIN crop b0979fde55bdfa1387: 128x128, foreground=2.698%
+[19:18:38]   native TRAIN crop 90c58420907e28befe: 128x128, foreground=2.026%
+[19:18:38]   native TRAIN crop edffc7b2cd45679ee6: 128x128, foreground=7.587%
+[19:18:38]   native TRAIN crop cfdc144257731618f3: 128x128, foreground=1.282%
+[19:18:38]   native TRAIN crop b2ac6c9ff58491b6d8: 128x128, foreground=1.984%
+[19:18:38]   native TRAIN crop 7ee36c8dfe60ab090c: 128x128, foreground=3.943%
+[19:18:38]   native TRAIN crop 51c8e3335eef0b0a31: 128x128, foreground=3.638%
+[19:18:38] GPU admission after context: free=2.53 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:18:38] [FIT] vision_n8_native_balanced: n=8, device=cuda, max_steps=400, max_seconds=240; no augmentation
+[19:18:38]   vision_n8_native_balanced step=1/400 loss=1.61259 train Dice+=0.197
+[19:18:40]   vision_n8_native_balanced step=10/400 loss=1.30719 train Dice+=0.461
+[19:18:41]   vision_n8_native_balanced step=20/400 loss=1.21579 train Dice+=0.492
+[19:18:43]   vision_n8_native_balanced step=30/400 loss=1.16616 train Dice+=0.518
+[19:18:44]   vision_n8_native_balanced step=40/400 loss=1.11962 train Dice+=0.637
+[19:18:46]   vision_n8_native_balanced step=50/400 loss=1.05167 train Dice+=0.678
+[19:18:47]   vision_n8_native_balanced step=60/400 loss=0.99657 train Dice+=0.766
+[19:18:49]   vision_n8_native_balanced step=70/400 loss=0.94981 train Dice+=0.809
+[19:18:50]   vision_n8_native_balanced step=80/400 loss=0.90717 train Dice+=0.849
+[19:18:52]   vision_n8_native_balanced step=90/400 loss=0.88025 train Dice+=0.790
+[19:18:53]   vision_n8_native_balanced step=100/400 loss=0.82985 train Dice+=0.821
+[19:18:54]   vision_n8_native_balanced step=110/400 loss=0.78166 train Dice+=0.896
+[19:18:56]   vision_n8_native_balanced step=120/400 loss=0.74050 train Dice+=0.870
+[19:18:57]   vision_n8_native_balanced step=130/400 loss=0.68893 train Dice+=0.884
+[19:18:59]   vision_n8_native_balanced step=140/400 loss=0.63800 train Dice+=0.921
+[19:18:59] [PASSED] vision_n8_native_balanced; 20.5s; these are training memorization scores
+[19:19:00] GPU admission after context: free=2.53 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[19:19:00]   Old U-Net VAL/burr: best diagnostic Dice+=0.000 at threshold=0.05; old test was not rescored
+[19:19:00]   Old U-Net VAL/scratch: best diagnostic Dice+=0.000 at threshold=0.05; old test was not rescored
+[19:19:00] 
+SUMMARY — training memorization only
+[19:19:00]   micro_n1_nll_only: LIMIT_REACHED; worst-object rRMSE-to-basis=0.198; 400 steps
+[19:19:00]   micro_n8_mse64_accum: PASSED; worst-object rRMSE-to-basis=0.075; 350 steps
+[19:19:00]   vision_n1_native_balanced: PASSED; Dice+=0.927; 160 steps
+[19:19:00]   vision_n8_native_balanced: PASSED; Dice+=0.921; 140 steps
+[19:19:00] PASSED: every selected profile observation within 0.10 relative RMSE of fixed-basis target; masks mean positive-GT Dice >= 0.90.
+[19:19:00] TIME_LIMIT/LIMIT_REACHED are inconclusive optimization checks, not proof that prediction is impossible.
+[19:19:00] No full CV/pilot is launched automatically: first inspect these train/validation checks and sampling audit.
+[19:19:00] Errors: 0
+OUTPUT: /home/tahiti/ReliefForge/RESCUE/sanity_v2_20261108_191737_052057

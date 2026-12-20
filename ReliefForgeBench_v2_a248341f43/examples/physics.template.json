@@ -1,0 +1,28 @@
+{
+  "ti": {
+    "validated_regime": false,
+    "radius_m": null,
+    "power_to_w": null,
+    "frequency_to_hz": null,
+    "speed_to_m_s": null,
+    "power_feature": "Power",
+    "frequency_feature": "Frequency",
+    "speed_feature": "Scanning Speed",
+    "passes_feature": "Repetitions",
+    "delta_um": null,
+    "threshold_j_m2": null
+  },
+  "znse": {
+    "validated_regime": false,
+    "radius_m": null,
+    "power_to_w": null,
+    "frequency_to_hz": null,
+    "speed_to_m_s": null,
+    "power_feature": "p_power",
+    "frequency_feature": "p_frequency",
+    "speed_feature": "p_speed",
+    "passes_feature": "p_passes",
+    "delta_um": null,
+    "threshold_j_m2": null
+  }
+}

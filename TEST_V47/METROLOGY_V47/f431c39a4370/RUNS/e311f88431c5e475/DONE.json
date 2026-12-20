@@ -1,0 +1,14 @@
+{
+  "status": "DONE",
+  "profile": "parabolic.csv",
+  "profile_id": "e311f88431c5e475",
+  "n_candidates": 36,
+  "n_failures": 0,
+  "n_feasible": 24,
+  "n_pareto": 13,
+  "n_robust_feasible": 24,
+  "selected": 9,
+  "compact": 19,
+  "least_violation_index": 0,
+  "elapsed_sec": 0.12157885916531086
+}

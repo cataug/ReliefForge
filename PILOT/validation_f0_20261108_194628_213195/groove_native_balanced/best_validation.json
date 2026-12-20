@@ -1,0 +1,8 @@
+{
+  "val_dice": 0.02509884788231987,
+  "dice_positive_burr": 0.048955823982738685,
+  "dice_positive_scratch": 0.05764892645604609,
+  "empty_fp_burr": 1.0,
+  "empty_fp_scratch": 1.0,
+  "selected_step": 100
+}

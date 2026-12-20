@@ -1,0 +1,283 @@
+{
+  "dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a",
+  "format": "rf42-ratings-1",
+  "rater": "R01",
+  "order": "A",
+  "ratings": {
+    "02ce28c2381a": {
+      "status": "groove",
+      "marks": [
+        37,
+        45,
+        66,
+        75
+      ],
+      "note": ""
+    },
+    "e162d81bcf73": {
+      "status": "groove",
+      "marks": [
+        23,
+        39,
+        70,
+        85
+      ],
+      "note": ""
+    },
+    "6814635a5a99": {
+      "status": "groove",
+      "marks": [
+        42,
+        52,
+        63,
+        73
+      ],
+      "note": ""
+    },
+    "11f4cc68c14e": {
+      "status": "absent",
+      "marks": [],
+      "note": ""
+    },
+    "0470b595d8bc": {
+      "status": "groove",
+      "marks": [
+        28,
+        45,
+        61,
+        79
+      ],
+      "note": ""
+    },
+    "5681e654bccc": {
+      "status": "missing",
+      "marks": [],
+      "note": ""
+    },
+    "0f74bafbf78b": {
+      "status": "absent",
+      "marks": [],
+      "note": ""
+    },
+    "ec3d3b42e38d": {
+      "status": "absent",
+      "marks": [],
+      "note": ""
+    },
+    "1fe4c6040a77": {
+      "status": "groove",
+      "marks": [
+        41,
+        51,
+        63,
+        72
+      ],
+      "note": ""
+    },
+    "d815e3b3a448": {
+      "status": "missing",
+      "marks": [],
+      "note": ""
+    },
+    "b1f5cbdc8fa2": {
+      "status": "groove",
+      "marks": [
+        37,
+        47,
+        68,
+        78
+      ],
+      "note": ""
+    },
+    "79a7fe7bf17e": {
+      "status": "groove",
+      "marks": [
+        38,
+        47,
+        67,
+        76
+      ],
+      "note": ""
+    },
+    "2e2da0439e3f": {
+      "status": "ambiguous",
+      "marks": [],
+      "note": ""
+    },
+    "a46921eabb19": {
+      "status": "groove",
+      "marks": [
+        14,
+        51,
+        64,
+        98
+      ],
+      "note": ""
+    },
+    "7c6954f98f82": {
+      "status": "groove",
+      "marks": [
+        43,
+        51,
+        63,
+        71
+      ],
+      "note": ""
+    },
+    "629752e197df": {
+      "status": "missing",
+      "marks": [],
+      "note": ""
+    },
+    "cce815625929": {
+      "status": "absent",
+      "marks": [],
+      "note": ""
+    },
+    "e8837b10a7a7": {
+      "status": "ambiguous",
+      "marks": [],
+      "note": ""
+    },
+    "0f4281accb43": {
+      "status": "groove",
+      "marks": [
+        33,
+        53,
+        61,
+        82
+      ],
+      "note": ""
+    },
+    "33d302c7444e": {
+      "status": "groove",
+      "marks": [
+        33,
+        48,
+        69,
+        87
+      ],
+      "note": ""
+    },
+    "d39c20da5910": {
+      "status": "groove",
+      "marks": [
+        29,
+        42,
+        74,
+        83
+      ],
+      "note": ""
+    },
+    "2020ad2b589d": {
+      "status": "ambiguous",
+      "marks": [],
+      "note": ""
+    },
+    "82bf7f1d11f9": {
+      "status": "ambiguous",
+      "marks": [],
+      "note": ""
+    },
+    "7f3aba668e09": {
+      "status": "groove",
+      "marks": [
+        32,
+        44,
+        69,
+        86
+      ],
+      "note": ""
+    },
+    "2c3c48655cbc": {
+      "status": "groove",
+      "marks": [
+        30,
+        48,
+        65,
+        86
+      ],
+      "note": ""
+    },
+    "e5bdc16d790b": {
+      "status": "groove",
+      "marks": [
+        38,
+        47,
+        69,
+        78
+      ],
+      "note": ""
+    },
+    "ba8942890fbb": {
+      "status": "missing",
+      "marks": [],
+      "note": ""
+    },
+    "662081a1168c": {
+      "status": "groove",
+      "marks": [
+        12,
+        50,
+        63,
+        96
+      ],
+      "note": ""
+    },
+    "eccf09af640f": {
+      "status": "groove",
+      "marks": [
+        28,
+        50,
+        67,
+        97
+      ],
+      "note": ""
+    },
+    "fb56bf69f8fa": {
+      "status": "groove",
+      "marks": [
+        42,
+        51,
+        63,
+        72
+      ],
+      "note": ""
+    },
+    "13a4f61f75f2": {
+      "status": "groove",
+      "marks": [
+        39,
+        46,
+        63,
+        72
+      ],
+      "note": ""
+    },
+    "04426d7bb3a1": {
+      "status": "ambiguous",
+      "marks": [],
+      "note": ""
+    },
+    "2f0c5d952290": {
+      "status": "groove",
+      "marks": [
+        43,
+        52,
+        63,
+        71
+      ],
+      "note": ""
+    },
+    "b334e16b5b12": {
+      "status": "groove",
+      "marks": [
+        5,
+        51,
+        72,
+        105
+      ],
+      "note": ""
+    }
+  }
+}

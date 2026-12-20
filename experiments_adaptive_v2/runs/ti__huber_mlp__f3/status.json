@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__huber_mlp__f3",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "huber_mlp",
+    "fold": 3,
+    "seed": 42,
+    "signature": "ee9dd7f84c42eadaaabc1eb3a093b54698dd4d496c9055bae8f510b61038fe11"
+  },
+  "signature": "ee9dd7f84c42eadaaabc1eb3a093b54698dd4d496c9055bae8f510b61038fe11",
+  "status": "DONE",
+  "pid": 834637,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072546.9590125,
+  "nice": 19,
+  "seconds": 1.2169504165649414,
+  "model_fits": 1,
+  "scale_um": 1.130132794380188,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

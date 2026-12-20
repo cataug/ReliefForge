@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReliefForge 4.6 · Сечения канавок Ti6Al4V</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122e39;background:#f3f6f7;font:15px/1.45 system-ui,sans-serif}
+main,header>div{max-width:1260px;margin:auto;padding:20px 28px}header{background:#102e3b;color:white}header>div{display:flex;justify-content:space-between;align-items:center}
+h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.4px}h2{font-size:19px}h3{font-size:15px}p{margin-top:7px}small,.hint{color:#516a76;font-size:13px}header small{color:#bed7df}
+section,.tile{background:white;border:1px solid #d6e1e5;border-radius:12px;padding:18px;margin-bottom:15px}
+.tiles,.toolbar,.two,.legend,.line{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.tiles{gap:14px}.tile{flex:1;min-width:145px;padding:15px}.tile b{font-size:25px;display:block;font-weight:650;font-variant-numeric:tabular-nums}
+.toolbar{background:#e5edf0;padding:14px;border-radius:10px;margin-bottom:14px}label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600}
+select,button{background:white;color:#193b4a;font-size:14px;padding:9px 10px;border:1px solid #b1c6ce;border-radius:6px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#008779}.two{align-items:flex-start}.two section{flex:1;min-width:0}.two section:first-child{flex:2}
+.line{justify-content:space-between}.legend{font-size:12px;margin:6px 0}.legend b{font-weight:600}svg{display:block;width:100%;max-height:405px}svg text{font:13px system-ui;fill:#526c76}
+.scroll{overflow:auto;max-height:360px;margin-top:8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:7px 10px;border-bottom:1px solid #dfebed;text-align:right;font-size:13px}th{position:sticky;top:0;background:#edf3f5}td:first-child,th:first-child{text-align:left}tr.chosen{background:#d9f3ea;color:#075347;font-weight:650}tr.preview{background:#fff1d2}#grid tr[data-i]{cursor:pointer}#grid tr[data-i]:hover{background:#d2e7ee}
+code{font:13px ui-monospace,monospace;overflow-wrap:anywhere}.status{border-radius:5px;font-weight:650;color:#9c4a0f;background:#fff0d9;padding:5px 9px;font-size:13px}.good{color:#066657;background:#daf2ea}.goodText{color:#006d65}.badText{color:#ae3f16}#stat{font-size:13px;margin:9px 0}#detail p{margin:12px 0}
+summary{font-weight:650;cursor:pointer}footer{color:#526a76;margin:20px 0 42px;font-size:13px}
+@media(max-width:850px){.two{display:block}main,header>div{padding:15px}.tiles{gap:5px}.tile{margin-bottom:6px;min-width:44%}.tile b{font-size:20px}section{padding:13px}h1{font-size:19px}.toolbar{margin-top:8px}header small{display:none}}
+</style>
+<header><div><h1>ReliefForge <span style="color:#76d6c6">4.6</span> &nbsp;·&nbsp; Сечения канавок</h1><small>Ti6Al4V &nbsp;/&nbsp; 34 лазерные карты &nbsp;/&nbsp; 17 образцов</small></div></header>
+<main><div class="tiles" id="tiles"></div>
+<div class="toolbar">
+<label>Сечение<select id="part"><option value="full">Целый участок</option><option value="A">Первая половина</option><option value="B">Вторая половина</option></select></label>
+<label>Статус<select id="filter"><option value="">Все</option><option value="ACCEPT">Есть модель</option><option value="NO_FEASIBLE">Нарушение допусков</option><option value="NO_INNER_CV">Мало делений</option><option value="UNRESOLVED">Нет геометрии</option><option value="human">Ручные ориентиры</option></select></label>
+<label>Участок<select id="id"></select></label>
+<div style="padding-top:20px"><button id="prev" title="Предыдущий">←</button> <button id="next" title="Следующий">→</button></div>
+<label>Показать<select id="view"><option value="groove">Глубина от опоры</option><option value="raw">Измеренные высоты</option></select></label>
+</div>
+<div id="none" hidden>Для этого фильтра нет сечений.</div>
+<div id="display">
+<div class="two"><section><div class="line"><h2 id="name"></h2><span id="state" class="status"></span></div>
+<p class="hint" id="sub"></p><svg id="plot" viewBox="0 0 810 350" aria-label="Поперечное сечение"></svg>
+<div id="legend" class="legend"></div>
+<p class="hint">Поперечная координата в мкм относительно оси дорожки. Пропуски прибора оставлены разрывами. Вертикальный и горизонтальный масштабы различаются.</p>
+</section>
+<section><h2>Проверка геометрии</h2><div id="detail"></div></section></div>
+<section id="cands"><div class="line"><h2>54 варианта формы</h2><button id="reset">Сбросить просмотр</button></div>
+<p class="hint">Нажатие строки добавляет кривую для сравнения. Критерии F, G, S измеряют ошибки формы, геометрии и расхождение коэффициентов во внутренних делениях. Меньше лучше. Изменение просмотра не меняет решение.</p>
+<div class="scroll"><table id="grid"></table></div></section></div>
+<section><details open><summary id="match"></summary>
+<p>Приведены только пары, где обе половины прошли строгий отбор. Перенос оценивается по соседней половине. Каждому образцу дан одинаковый вес. Меньше лучше. Нулевой профиль имеет нулевой разброс по построению.</p>
+<div class="scroll"><table id="metrics"></table></div></details></section>
+<section><details><summary>Чувствительность к допускам и отключению условий</summary>
+<div class="scroll"><table id="sweep"></table></div>
+<p class="hint">Значения MAE в одной строке относятся к одним и тем же парам. Между строками выборка меняется. reader_sensitivity использует расхождения экспертов на других семействах режимов.</p></details></section>
+<footer>Допуски относятся к автоматическому опорному сечению. Это исследовательская проверка сохранения геометрии. Для оценки физической точности нужны независимые измерения. Вся страница работает локально.</footer>
+</main>
+<script type="application/json" id="data">@@ATLAS46@@</script>
+<script>
+"use strict";
+const d=JSON.parse(document.getElementById("data").textContent),s=d.summary,$=id=>document.getElementById(id);
+const fmt=(x,n=3)=>x==null?"—":Number(x).toFixed(n).replace(".",",");
+const headers=a=>'<thead><tr>'+a.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead>';
+const cells=a=>a.map(v=>'<td>'+v+'</td>').join('');
+const states={ACCEPT:"Допуски соблюдены",NO_INNER_CV:"Мало внутренних делений",NO_FEASIBLE:"Нет допустимой модели",UNRESOLVED:"Нет исходной геометрии"};
+$("tiles").innerHTML=[[s.n_full+" / 168","Измеримых целых участков с моделью"],[s.n_accept+" / 500","Принято с учётом половин"],[s.n_pairs+" / 142","Пар для сравнения"],[s.eps_pct.join(" / ")+" %","Допуски H, W, A"]].map(x=>'<div class="tile"><b>'+x[0]+'</b><small>'+x[1]+'</small></div>').join("");
+$("match").textContent="Перенос между половинами · "+s.n_pairs+" пар";
+$("metrics").innerHTML=headers(["Метод","MAE, мкм","G","ΔC₅, мкм","|ΔH|, мкм","|ΔW|, мкм","|ΔA|, мкм²"])+d.metrics.filter(x=>x.n_ids).sort((a,b)=>a.mae_fixed_um-b.mae_fixed_um).map(r=>'<tr class="'+(r.method==="mc"?"chosen":"")+'">'+cells([r.method,...["mae_fixed_um","geom_rel","instability_um","abs_depth_um","width_error_um","abs_area_um2"].map(k=>fmt(r[k],4))])+'</tr>').join("");
+$("sweep").innerHTML=headers(["Режим","Профилей","Целых","Пар","MAE, мкм","MAE 4.5, мкм"])+d.sweep.map(r=>'<tr>'+cells([r.method,r.accepted,r.full,r.paired,fmt(r.chosen_mae_fixed_um,4),fmt(r.old_mae_fixed_um,4)])+'</tr>').join("");
+let preview=-1;
+function choose(){
+ const last=$("id").value,part=$("part").value,filter=$("filter").value;
+ const ids=Object.keys(d.items).filter(k=>k.endsWith("|"+part)).filter(k=>filter==="human"?Object.keys(d.items[k.split("|")[0]+"|full"].human||{}).length:!filter||d.items[k].selected.state===filter).map(k=>k.split("|")[0]).sort();
+ $("id").replaceChildren(...ids.map(s=>new Option(s,s)));
+ if(ids.includes(last))$("id").value=last;
+ $("none").hidden=!!ids.length;$("display").hidden=!ids.length;
+ preview=-1;if(ids.length)draw();
+}
+function draw(){
+ const name=$("id").value;if(!name)return;
+ const part=$("part").value,obj=d.items[name+"|"+part],m=obj.selected,grid=obj.grid||[],ok=m.state==="ACCEPT";
+ $("name").textContent=name+" · "+part;$("state").textContent=states[m.state];$("state").className=ok?"status good":"status";
+ $("sub").textContent="Семейство "+m.family+"  ·  ось "+m.axis+"  ·  положение "+fmt(m.axis_um,1)+" мкм  ·  QC 4.3 "+m.qc43;
+ const raw=$("view").value==="raw"||!obj.target;
+ const series=[];
+ function add(label,col,x,y,width=2,dash=""){series.push({label,col,x,y,width,dash});}
+ function trace(label,col,arr,width=2,dash=""){
+  const [l,r,y]=arr;add(label,col,y.map((v,i)=>l+(r-l)*i/(y.length-1)),y,width,dash);
+ }
+ function candidate(q,label,col,width,dash=""){
+  const y=d.basis[q[1]].map(row=>row.reduce((a,t,i)=>a+t*q[2][i],0));
+  trace(label,col,[q[3],q[4],y],width,dash);
+ }
+ if(raw){
+  add("Медианные высоты","#2f4858",obj.x,obj.z);
+  if(ok){
+   const q=grid.find(x=>x[13]),u=d.basis[m.basis].map(a=>a.reduce((s,v,i)=>s+v*m.native[i],0));
+   let x=u.map((_,i)=>q[3]+(q[4]-q[3])*i/100);
+   add("Опора 4.6","#b96c05",obj.x,obj.x.map(t=>m.ref_intercept_um+m.ref_slope*t),2,"6 4");
+   add("Канавка 4.6","#007d70",x,x.map((t,i)=>m.ref_intercept_um+m.ref_slope*t-u[i]),3);
+  }
+ }else{
+  trace("Опорное сечение","#334155",obj.target,2.4);
+  for (const [k,v] of Object.entries(obj.human||{}))trace("Эксперт "+k,k==="A"?"#7957aa":"#b5376a",v,1.8,"3 3");
+  const old=grid.find(q=>q[0]===obj.old);if(old)candidate(old,"MOO 4.5","#cc710b",2.5,"7 3");
+  if(ok)candidate(grid.find(x=>x[13]),"MC 4.6","#007d70",3.3);
+  if(preview>=0)candidate(grid[preview],"Просмотр","#306adc",2.2);
+ }
+ let xx=series.flatMap(a=>a.x),yy=series.flatMap(a=>a.y).filter(x=>x!=null);
+ let lo=Math.min(...xx),hi=Math.max(...xx),l=yy.length?Math.min(...yy):0,h=yy.length?Math.max(...yy):1;
+ if(!raw)l=0;
+ const pad=(hi-lo)*.045;hi+=pad;lo-=pad;h+=Math.max((h-l)*.09,.001);
+ let X=x=>76+(x-lo)*707/(hi-lo),Y=y=>raw?295-256*(y-l)/(h-l):39+256*(y-l)/(h-l);
+ let svg='<text x="12" y="17">'+(raw?"Высота, мкм":"Глубина, мкм ↓")+'</text>';
+ for(let i=0;i<6;i++){
+  const y=l+(h-l)*i/5,x=lo+(hi-lo)*i/5;
+  svg+='<path d="M76 '+Y(y)+' H783 M'+X(x)+' 39 V295" stroke="#d7e3e8" fill="none"/><text x="67" text-anchor="end" y="'+(Y(y)+4)+'">'+fmt(y,h-l<1?3:2)+'</text><text x="'+X(x)+'" y="317" text-anchor="middle">'+fmt(x,1)+'</text>';
+ }
+ if(ok)for(let x of [m.left_um,m.right_um])svg+='<path d="M'+X(x)+' 39 V295" stroke="#007d70" stroke-dasharray="4 4"/>';
+ for (let a of series){
+  let path="",start=true;
+  a.x.forEach((v,i)=>{if(a.y[i]==null){start=true;return;}path+=(start?"M":"L")+X(v).toFixed(2)+" "+Y(a.y[i]).toFixed(2)+" ";start=false;});
+  svg+='<path d="'+path+'" stroke="'+a.col+'" stroke-width="'+a.width+'" stroke-dasharray="'+a.dash+'" fill="none"/>';
+ }
+ $("plot").innerHTML=svg+'<text x="420" y="345" text-anchor="middle">Поперечная координата, мкм</text>';
+ $("legend").innerHTML=series.map(a=>'<b style="color:'+a.col+'">━ '+a.label+'</b>').join("");
+ $("detail").innerHTML=ok?'<p><code>'+m.configuration+'</code></p><div class="scroll"><table>'+headers(["","Опора","Модель","Ошибка"])+[["H",m.H_ref,m.H_cont,m.err_H_pct],["W",m.W_ref,m.W,m.err_W_pct],["A",m.A_ref,m.A_cont,m.err_A_pct]].map(q=>"<tr>"+cells([q[0],fmt(q[1],2),fmt(q[2],2),fmt(q[3],2)+"%"])+"</tr>").join("")+'</table></div><p class="hint">H и W в мкм, A в мкм². Для решения берётся большая ошибка по узлам и непрерывной кривой.</p><p><b>'+m.bootstrap_in+' / '+m.bootstrap_all+'</b> повторных выборок прошли ограничения. Измеримы '+m.bootstrap_valid+'.</p><p class="hint">Фиксированы базис и штраф. Повторно оценены опора, границы и амплитуды.</p><p>Амплитуды модели, мкм</p><code>'+m.native.map(x=>fmt(x)).join(" · ")+'</code>':'<p>'+({NO_FEASIBLE:"Нет подходящего варианта при заданных допусках. Исходная кривая сохраняется.",NO_INNER_CV:"Менее двух пригодных делений для сравнения моделей. Сохраняется измеренный профиль.",UNRESOLVED:"На исходном сечении нет надёжной оценки. Причина — "+m.reason})[m.state]+'</p>';
+ $("cands").hidden=!grid.length;
+ if(grid.length){
+  $("detail").innerHTML+='<p class="hint">Внутренних делений '+m.cv_splits+' из 10. Допущено '+m.n_eligible+' из 54. На фронте Парето '+m.n_front+'.</p>';
+  $("grid").innerHTML=headers(["Модель","ΔH, %","ΔW, %","ΔA, %","F","G","S","Решение"])+grid.map((q,i)=>[q,i]).sort(([a],[b])=>b[13]-a[13]||b[12]-a[12]||b[11]-a[11]).map(([q,i])=>'<tr data-i="'+i+'" class="'+(preview===i?"preview":q[13]?"chosen":"")+'">'+cells([q[0],...q.slice(5,8).map((v,j)=>'<span class="'+(v>s.eps_pct[j]+1e-10?"badText":"goodText")+'">'+fmt(v,2)+'</span>'),...q.slice(8,11).map(v=>fmt(v,4)),q[13]?"Выбрана":q[12]?"Парето":q[11]?"Допуск":"Отказ"])+'</tr>').join("");
+ }
+}
+$("grid").onclick=e=>{let r=e.target.closest("tr[data-i]");if(r){preview=+r.dataset.i;$("view").value="groove";draw();}};
+$("filter").onchange=$("part").onchange=choose;
+$("id").onchange=$("reset").onclick=()=>{preview=-1;draw();};
+$("view").onchange=draw;
+for(const [id,delta] of [["next",1],["prev",-1]])$(id).onclick=()=>{let e=$("id");if(e.length){e.selectedIndex=(e.selectedIndex+delta+e.length)%e.length;preview=-1;draw();}};
+choose();
+</script></html>

@@ -1,0 +1,10 @@
+{
+  "version": "4.8.0",
+  "files": 8,
+  "accepted_grooves": 39,
+  "files_with_grooves": 8,
+  "failed": 0,
+  "elapsed_sec": 2.8094252408482134,
+  "horizontal_calibration_um": null,
+  "output": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units"
+}

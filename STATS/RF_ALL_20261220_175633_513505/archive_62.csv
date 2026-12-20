@@ -1,0 +1,3 @@
+reader,method,rows,units,interval_iou,edge_mae_um,width_ae_um
+A,mask,6,3,0.0,,
+B,mask,6,3,0.0,,

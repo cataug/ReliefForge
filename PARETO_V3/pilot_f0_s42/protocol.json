@@ -1,0 +1,50 @@
+{
+  "signature": "f1cfb2b338d16d2c698c30bfd03434a75d5b7e70cad232751f992ba4f77a5f54",
+  "scientific": {
+    "version": "ReliefForge-Pareto-3.0.0",
+    "parameters": {
+      "root": "/home/tahiti/ReliefForge",
+      "work": null,
+      "tasks": [
+        "micro",
+        "vision"
+      ],
+      "models": [
+        "dinov3",
+        "dinov3_famo",
+        "dinov3_cagrad",
+        "dinov2",
+        "unet",
+        "reference"
+      ],
+      "fold": 0,
+      "seed": 42,
+      "patch": 256,
+      "stride": 192,
+      "context": 128,
+      "width": 12,
+      "micro_steps": 600,
+      "vision_steps": 1000,
+      "sanity_steps": 250,
+      "allow_sanity_failure": false,
+      "lr": 0.0005,
+      "eval_every": 200,
+      "save_every": 50,
+      "log_every": 20,
+      "cagrad_alpha": 0.5,
+      "min_recall": 0.5,
+      "max_empty_fp": 0.2,
+      "min_micro_corr": 0.1,
+      "min_sq_ratio": 0.25,
+      "max_sq_ratio": 4.0,
+      "continue_on_error": false
+    },
+    "script": "1f52d1fa932551ac4b186391fb5aafb80e4f47f0de8d1203871bd191675b7d7e",
+    "index": "5e2ff0c66026f7aa9059afd3c51cf028134fcd94b5897fdbff33c0da90cff681",
+    "splits": "822ea6f3ca8f6bd121285c76fb129562d267c0ab415f598123893d336c1e74e7",
+    "config": "958e3fba63aa04d8548c6742c138be8914dfa8d0aae63cad184561d26de458a1"
+  },
+  "started": "2026-11-08T21:36:39.982767+03:00",
+  "selection": "validation only",
+  "annotation_version": "original VISION burr/scratch; not DS-VISION"
+}

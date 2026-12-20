@@ -1,0 +1,13 @@
+{
+  "H": 0.2042325860597991,
+  "W": 143.0,
+  "A": 8.441172969643223,
+  "centroid": 341.7826399011917,
+  "left": 289.0,
+  "right": 432.0,
+  "width_threshold": 0.010211629302989956,
+  "n_points": 144,
+  "block_length": 8,
+  "source": "/home/tahiti/ReliefForge/AUTO_V48/full/sample_units/PROFILES/f56cf70ef6728233.npz",
+  "profile_id": "4bfd504a3f42923a"
+}

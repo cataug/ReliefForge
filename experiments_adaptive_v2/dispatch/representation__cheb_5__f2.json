@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "representation__cheb_5__f2",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "cheb:5",
+    "fold": 2,
+    "seed": 42,
+    "signature": "f38cab2e4fe58d4ac17ee347221f985f5d808091ddac5a63ea705f3b76060ad4"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

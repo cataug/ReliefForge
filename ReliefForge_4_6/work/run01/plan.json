@@ -1,0 +1,19 @@
+{
+  "version": "4.6.0",
+  "source_manifest": "fbe7f6af939584c578e911c21ba1e17793d6071576f150629deb0bca3cb7d978",
+  "eps_pct": [
+    5.0,
+    5.0,
+    5.0
+  ],
+  "system": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "system": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+    "blas_threads": 1
+  },
+  "data": "/home/tahiti/ReliefForge",
+  "base": "/home/tahiti/ReliefForge/ReliefForge_4_5/work/run01/results",
+  "mode": "cached"
+}

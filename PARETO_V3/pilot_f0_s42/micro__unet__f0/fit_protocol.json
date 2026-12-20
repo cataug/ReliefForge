@@ -1,0 +1,19 @@
+{
+  "task": "micro",
+  "variant": "unet",
+  "optimizer": "fixed",
+  "fixed_initial_objective_scales": [
+    2.296912908554077,
+    0.9717068672180176,
+    0.493861585855484
+  ],
+  "trainable_parameters": 166829,
+  "total_parameters": 166829,
+  "initial_seed": 42,
+  "pretrained_encoder_frozen": false,
+  "reference": "pretrained frozen encoder + native trainable adapter",
+  "cagrad_rescaling": "1/(1+alpha)",
+  "famo_update": "same minibatch before/after model step",
+  "native_patch": 256,
+  "split_fingerprint": "f1cfb2b338d16d2c698c30bfd03434a75d5b7e70cad232751f992ba4f77a5f54"
+}

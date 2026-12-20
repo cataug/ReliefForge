@@ -1,0 +1,3 @@
+block,train_observations,train_groups,val_observations,val_groups
+micro,133,47,35,13
+vision,53,53,14,14

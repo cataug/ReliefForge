@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "ti__mlp__f3",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "mlp",
+    "fold": 3,
+    "seed": 42,
+    "signature": "b61e8c5ed89cd2855e33ca68d8a1349b3179e8e1f34da4ecd37e709f506d4e76"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

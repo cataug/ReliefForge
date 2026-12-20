@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__xgb__f3",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "xgb",
+    "fold": 3,
+    "seed": 42,
+    "signature": "d30460be0eaec5052181c3996f1d66e7616cf56d636117d73c2e0b046d9d25a8"
+  },
+  "signature": "d30460be0eaec5052181c3996f1d66e7616cf56d636117d73c2e0b046d9d25a8",
+  "status": "DONE",
+  "pid": 834665,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072582.2408679,
+  "nice": 19,
+  "seconds": 0.37970829010009766,
+  "model_fits": 2,
+  "scale_um": 1.130132794380188,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

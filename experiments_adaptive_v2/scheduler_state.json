@@ -1,0 +1,23 @@
+{
+  "cpu_percent": 93.0,
+  "effective_cores": 32.0,
+  "minimum_cpu_workers": 1,
+  "available_ram_gib": 55.26,
+  "gpu": {
+    "uuid": "GPU-7ddcc24c-6ea2-5945-9957-bbf003c13d94",
+    "total_mib": 40960.0,
+    "free_mib": 3147.0,
+    "util": 0.89
+  },
+  "pending": 23,
+  "active": [
+    {
+      "job": "micro__da2__f1",
+      "pid": 947457,
+      "device": "cpu",
+      "threads": 1,
+      "paused": false,
+      "handoff": null
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+partition,label,positive_images,images,positive_pixels,prevalence
+train,burr,24,53,10635,0.00015309171856574293
+train,scratch,31,53,39943,0.0005749828410598467
+val,burr,12,14,5402,0.0002943856375558036
+val,scratch,2,14,1185,6.457737513950892e-05

@@ -1,0 +1,5 @@
+task,partition,observations,groups
+micro,train,133,47
+micro,val,35,13
+vision,train,53,53
+vision,val,14,14

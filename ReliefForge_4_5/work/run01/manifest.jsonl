@@ -1,0 +1,68 @@
+{"unit": "LA-04_ii", "status": "done", "estimates": 396, "admitted": 9, "map_id": "LA-04_ii", "seconds": 3.8542587580159307, "peak_MiB": 88.53, "all_control_point_s": 0.23262355849146843, "joint_moo_and_ablations_s": 0.5894147893413901, "resampling_s": 2.872331427410245}
+{"unit": "LA-09_ii", "status": "done", "estimates": 523, "admitted": 12, "map_id": "LA-09_ii", "seconds": 5.455301162786782, "peak_MiB": 98.09, "all_control_point_s": 0.29542993335053325, "joint_moo_and_ablations_s": 0.9154525897465646, "resampling_s": 4.067321298178285}
+{"unit": "LA-11_ii", "status": "done", "estimates": 528, "admitted": 12, "map_id": "LA-11_ii", "seconds": 5.430604652967304, "peak_MiB": 98.12, "all_control_point_s": 0.2983367354609072, "joint_moo_and_ablations_s": 0.932003085501492, "resampling_s": 4.030359841417521}
+{"unit": "LA-01_ii", "status": "done", "estimates": 660, "admitted": 15, "map_id": "LA-01_ii", "seconds": 6.729040551930666, "peak_MiB": 102.63, "all_control_point_s": 0.39527133852243423, "joint_moo_and_ablations_s": 1.090881235897541, "resampling_s": 4.997297163121402}
+{"unit": "LA-01_i", "status": "done", "estimates": 1237, "admitted": 28, "map_id": "LA-01_i", "seconds": 12.748667357955128, "peak_MiB": 117.19, "all_control_point_s": 0.7410724922083318, "joint_moo_and_ablations_s": 2.0840500532649457, "resampling_s": 9.537213213276118}
+{"unit": "LA-02_i", "status": "done", "estimates": 1105, "admitted": 25, "map_id": "LA-02_i", "seconds": 11.34871183289215, "peak_MiB": 114.68, "all_control_point_s": 0.6412223381921649, "joint_moo_and_ablations_s": 1.7959618624299765, "resampling_s": 8.534260069020092}
+{"unit": "LA-02_ii", "status": "done", "estimates": 528, "admitted": 12, "map_id": "LA-02_ii", "seconds": 5.641074845567346, "peak_MiB": 117.19, "all_control_point_s": 0.3172981608659029, "joint_moo_and_ablations_s": 0.9214874552562833, "resampling_s": 4.230787504464388}
+{"unit": "LA-03_ii", "status": "done", "estimates": 264, "admitted": 6, "map_id": "LA-03_ii", "seconds": 2.559903010725975, "peak_MiB": 117.19, "all_control_point_s": 0.14742211997509003, "joint_moo_and_ablations_s": 0.345882514026016, "resampling_s": 1.8525288687087595}
+{"unit": "LA-03_i", "status": "done", "estimates": 616, "admitted": 14, "map_id": "LA-03_i", "seconds": 5.858180006965995, "peak_MiB": 114.68, "all_control_point_s": 0.37979099806398153, "joint_moo_and_ablations_s": 0.8755233641713858, "resampling_s": 4.370856033172458}
+{"unit": "LA-04_i", "status": "done", "estimates": 914, "admitted": 21, "map_id": "LA-04_i", "seconds": 8.760893711820245, "peak_MiB": 117.19, "all_control_point_s": 0.5515011618845165, "joint_moo_and_ablations_s": 1.2163692326284945, "resampling_s": 6.609260722063482}
+{"unit": "LA-05_i", "status": "done", "estimates": 973, "admitted": 22, "map_id": "LA-05_i", "seconds": 9.318458247929811, "peak_MiB": 114.68, "all_control_point_s": 0.6314852484501898, "joint_moo_and_ablations_s": 1.381946241017431, "resampling_s": 6.959018405061215}
+{"unit": "LA-05_ii", "status": "done", "estimates": 489, "admitted": 11, "map_id": "LA-05_ii", "seconds": 5.059880079701543, "peak_MiB": 117.19, "all_control_point_s": 0.3011846402660012, "joint_moo_and_ablations_s": 0.8595047788694501, "resampling_s": 3.731694706249982}
+{"unit": "LA-06_ii", "status": "done", "estimates": 489, "admitted": 11, "map_id": "LA-06_ii", "seconds": 4.7735818908549845, "peak_MiB": 117.19, "all_control_point_s": 0.28539699828252196, "joint_moo_and_ablations_s": 0.7359679779037833, "resampling_s": 3.530944732017815}
+{"unit": "LA-06_i", "status": "done", "estimates": 1037, "admitted": 23, "map_id": "LA-06_i", "seconds": 9.540548932738602, "peak_MiB": 114.68, "all_control_point_s": 0.6172638209536672, "joint_moo_and_ablations_s": 1.349080930929631, "resampling_s": 7.205212771892548}
+{"unit": "LA-07_ii", "status": "done", "estimates": 528, "admitted": 12, "map_id": "LA-07_ii", "seconds": 5.479195911902934, "peak_MiB": 114.68, "all_control_point_s": 0.3265733518637717, "joint_moo_and_ablations_s": 0.8834141497500241, "resampling_s": 4.101386049296707}
+{"unit": "LA-07_i", "status": "done", "estimates": 1144, "admitted": 26, "map_id": "LA-07_i", "seconds": 11.530174085870385, "peak_MiB": 118.34, "all_control_point_s": 0.6993639767169952, "joint_moo_and_ablations_s": 1.7818642193451524, "resampling_s": 8.66724350862205}
+{"unit": "LA-08_ii", "status": "done", "estimates": 528, "admitted": 12, "map_id": "LA-08_ii", "seconds": 5.492231959011406, "peak_MiB": 118.34, "all_control_point_s": 0.30919779371470213, "joint_moo_and_ablations_s": 0.90434630215168, "resampling_s": 4.104933456983417}
+{"unit": "LA-08_i", "status": "done", "estimates": 1584, "admitted": 36, "map_id": "LA-08_i", "seconds": 16.36304665589705, "peak_MiB": 132.9, "all_control_point_s": 0.9015240576118231, "joint_moo_and_ablations_s": 2.7095916410908103, "resampling_s": 12.289421941619366}
+{"unit": "LA-10_i", "status": "done", "estimates": 0, "admitted": 0, "map_id": "LA-10_i", "seconds": 0.08126618526875973, "peak_MiB": 132.9, "all_control_point_s": 2.1259766072034836e-05, "joint_moo_and_ablations_s": 0.0, "resampling_s": 4.92902472615242e-06}
+{"unit": "LA-10_ii", "status": "done", "estimates": 0, "admitted": 0, "map_id": "LA-10_ii", "seconds": 0.0815262421965599, "peak_MiB": 132.9, "all_control_point_s": 1.8829945474863052e-05, "joint_moo_and_ablations_s": 0.0, "resampling_s": 4.509463906288147e-06}
+{"unit": "LA-09_i", "status": "done", "estimates": 1056, "admitted": 24, "map_id": "LA-09_i", "seconds": 10.901902087032795, "peak_MiB": 118.34, "all_control_point_s": 0.6000101617537439, "joint_moo_and_ablations_s": 1.8419107547961175, "resampling_s": 8.115571271628141}
+{"unit": "LA-12_i", "status": "done", "estimates": 914, "admitted": 21, "map_id": "LA-12_i", "seconds": 8.608614557888359, "peak_MiB": 118.34, "all_control_point_s": 0.5305753676220775, "joint_moo_and_ablations_s": 1.2298355479724705, "resampling_s": 6.463653416372836}
+{"unit": "LA-12_ii", "status": "done", "estimates": 220, "admitted": 5, "map_id": "LA-12_ii", "seconds": 1.9547216878272593, "peak_MiB": 118.34, "all_control_point_s": 0.12060721917077899, "joint_moo_and_ablations_s": 0.24853562889620662, "resampling_s": 1.4553803596645594}
+{"unit": "LA-11_i", "status": "done", "estimates": 1584, "admitted": 36, "map_id": "LA-11_i", "seconds": 16.065287713892758, "peak_MiB": 134.14, "all_control_point_s": 0.8881572703830898, "joint_moo_and_ablations_s": 2.6011434197425842, "resampling_s": 12.128529445268214}
+{"unit": "LA-13_i", "status": "done", "estimates": 1056, "admitted": 24, "map_id": "LA-13_i", "seconds": 10.851802363060415, "peak_MiB": 119.33, "all_control_point_s": 0.6332781459204853, "joint_moo_and_ablations_s": 1.6938281217589974, "resampling_s": 8.162465556524694}
+{"unit": "LA-13_ii", "status": "done", "estimates": 792, "admitted": 18, "map_id": "LA-13_ii", "seconds": 8.125652718357742, "peak_MiB": 134.14, "all_control_point_s": 0.46417830418795347, "joint_moo_and_ablations_s": 1.236578390467912, "resampling_s": 6.167264868039638}
+{"unit": "LA-14_ii", "status": "done", "estimates": 528, "admitted": 12, "map_id": "LA-14_ii", "seconds": 5.386714851018041, "peak_MiB": 134.14, "all_control_point_s": 0.29598538763821125, "joint_moo_and_ablations_s": 0.8139692437835038, "resampling_s": 4.101654525846243}
+{"unit": "LA-15_i", "status": "done", "estimates": 0, "admitted": 0, "map_id": "LA-15_i", "seconds": 0.16577038913965225, "peak_MiB": 134.14, "all_control_point_s": 5.629938095808029e-05, "joint_moo_and_ablations_s": 0.0, "resampling_s": 1.308973878622055e-05}
+{"unit": "LA-15_ii", "status": "done", "estimates": 0, "admitted": 0, "map_id": "LA-15_ii", "seconds": 0.08485186100006104, "peak_MiB": 134.14, "all_control_point_s": 2.0680949091911316e-05, "joint_moo_and_ablations_s": 0.0, "resampling_s": 4.32971864938736e-06}
+{"unit": "LA-16_i", "status": "done", "estimates": 235, "admitted": 5, "map_id": "LA-16_i", "seconds": 2.271910209208727, "peak_MiB": 134.14, "all_control_point_s": 0.13924106489866972, "joint_moo_and_ablations_s": 0.28681650245562196, "resampling_s": 1.5772780571132898}
+{"unit": "LA-16_ii", "status": "done", "estimates": 132, "admitted": 3, "map_id": "LA-16_ii", "seconds": 1.3307656492106616, "peak_MiB": 134.14, "all_control_point_s": 0.07926229247823358, "joint_moo_and_ablations_s": 0.1513318233191967, "resampling_s": 0.8840340203605592}
+{"unit": "LA-17_i", "status": "done", "estimates": 166, "admitted": 4, "map_id": "LA-17_i", "seconds": 1.3853707700036466, "peak_MiB": 134.14, "all_control_point_s": 0.10786273470148444, "joint_moo_and_ablations_s": 0.1085291225463152, "resampling_s": 0.9266202733851969}
+{"unit": "LA-17_ii", "status": "done", "estimates": 210, "admitted": 5, "map_id": "LA-17_ii", "seconds": 1.970481411088258, "peak_MiB": 134.14, "all_control_point_s": 0.12555108359083533, "joint_moo_and_ablations_s": 0.23011628072708845, "resampling_s": 1.4873243407346308}
+{"unit": "LA-14_i", "status": "done", "estimates": 1584, "admitted": 36, "map_id": "LA-14_i", "seconds": 16.290361842140555, "peak_MiB": 132.78, "all_control_point_s": 0.8827900113537908, "joint_moo_and_ablations_s": 2.6532425060868263, "resampling_s": 12.276294028852135}
+{"unit": "LA-04_ii", "status": "skip", "peak_MiB": 46.76}
+{"unit": "LA-09_ii", "status": "skip", "peak_MiB": 46.76}
+{"unit": "LA-11_ii", "status": "skip", "peak_MiB": 47.01}
+{"unit": "LA-01_ii", "status": "skip", "peak_MiB": 58.73}
+{"unit": "LA-02_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-01_i", "status": "skip", "peak_MiB": 58.73}
+{"unit": "LA-02_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-03_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-03_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-04_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-05_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-05_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-06_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-06_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-07_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-07_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-08_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-08_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-10_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-10_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-09_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-12_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-12_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-11_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-13_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-13_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-14_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-15_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-15_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-16_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-16_ii", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-17_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-14_i", "status": "skip", "peak_MiB": 58.98}
+{"unit": "LA-17_ii", "status": "skip", "peak_MiB": 58.98}

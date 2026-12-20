@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "status": "PASS",
+    "methods": 44,
+    "pareto_choices": 485,
+    "fallback": 15,
+    "n_directional": 12481,
+    "paired_scores": 6233,
+    "transfer_summaries": 122,
+    "common": 139,
+    "calibrated_boxes": 2556,
+    "atol": 1e-07,
+    "rtol": 1e-07
+  },
+  "files_sha256": "94d76277a8f119c57dc0d70dade297f61c9c4776068e3c95023d86bc56fa1911",
+  "engine_environment": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "system": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+    "blas_threads": 1
+  },
+  "prior_evaluation_sha": "758b901be1bdd63cc8caa271485e3f46c07aaa045b267ba36a35fa6e6320c4a5",
+  "engine_drift": null
+}

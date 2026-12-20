@@ -1,0 +1,7 @@
+{
+  "state": "BLOCKED_MODEL",
+  "updated": "2026-11-08T21:44:24.309570+03:00",
+  "task": "micro",
+  "model": "reference",
+  "reason": "reference: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/depth-anything/Depth-Anything-V2-Small-hf (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 647eed15-59d2-4028-9248-dbf4600a8204)')"
+}

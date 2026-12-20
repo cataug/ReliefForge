@@ -1,0 +1,13 @@
+id,group,reader,status,method,present,left_um,right_um,interval_iou,edge_mae_um,width_ae_um,fold
+LA-04_i_V3s2,LA-04,A,groove,mask,0,,,0.0,,,
+LA-04_i_V3s2,LA-04,B,groove,mask,0,,,0.0,,,
+LA-04_ii_H2s1,LA-04,A,groove,mask,0,,,0.0,,,
+LA-04_ii_H2s1,LA-04,B,groove,mask,0,,,0.0,,,
+LA-12_i_H3s2,LA-12,A,groove,mask,0,,,0.0,,,
+LA-12_i_H3s2,LA-12,B,groove,mask,0,,,0.0,,,
+LA-12_ii_V2s1,LA-12,A,groove,mask,0,,,0.0,,,
+LA-12_ii_V2s1,LA-12,B,groove,mask,0,,,0.0,,,
+LA-17_i_H2s2,LA-17,A,groove,mask,0,,,0.0,,,
+LA-17_i_H2s2,LA-17,B,groove,mask,0,,,0.0,,,
+LA-17_ii_V1s1,LA-17,A,groove,mask,0,,,0.0,,,
+LA-17_ii_V1s1,LA-17,B,groove,mask,0,,,0.0,,,

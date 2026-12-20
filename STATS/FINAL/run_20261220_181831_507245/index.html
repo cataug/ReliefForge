@@ -1,0 +1,2696 @@
+<meta charset=utf-8><title>ReliefForge FINAL</title><style>body{background:#faf8f2;font:16px system-ui;margin:3%}details{overflow:auto;background:white;margin:10px;padding:12px}summary{cursor:pointer;color:#147973;font-weight:bold}td,th{padding:5px;border:0;border-bottom:1px solid #ddd}</style><h1>ReliefForge · FINAL</h1><p>Описательная сводка. Каждая таблица и версия сохранены отдельно. ALL_METRICS содержит статистики по распознанным числовым метрикам. Для specimen/group сначала взято среднее внутри группы, иначе единица — строка. Для исходных сводок это статистика опубликованных значений. Не складывать таблицы и фрагменты, повторные экспорты и одинаковые хеши. Дубликаты помечены в FILES. PARSED означает, что найдены метрики, и не гарантирует завершение всех задач. NO_METRICS требует проверки. SUMMARY — выборка отчётов и групп из STATS, results и sections. Сырые наборы данных, веса, изображения и архивы не разбираются. Текстовые логи читаются только в формате ключ=число. Подробный анализ RF6 находится отдельно. Предпросмотр показывает первые 24 строки на папку.</p><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>version</th>
+      <th>files</th>
+      <th>scored_sources</th>
+      <th>metric_rows</th>
+      <th>errors</th>
+      <th>duplicates</th>
+      <th>other</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AUTO_V48</td>
+      <td>1893</td>
+      <td>1402</td>
+      <td>59843</td>
+      <td>0</td>
+      <td>300</td>
+      <td>221</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3</td>
+      <td>269</td>
+      <td>26</td>
+      <td>536</td>
+      <td>0</td>
+      <td>0</td>
+      <td>319</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>PILOT</td>
+      <td>54</td>
+      <td>38</td>
+      <td>203</td>
+      <td>0</td>
+      <td>4</td>
+      <td>24</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE</td>
+      <td>4</td>
+      <td>1</td>
+      <td>30</td>
+      <td>0</td>
+      <td>0</td>
+      <td>14</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>RESCUE</td>
+      <td>94</td>
+      <td>72</td>
+      <td>515</td>
+      <td>0</td>
+      <td>17</td>
+      <td>39</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>RFSeg2</td>
+      <td>3</td>
+      <td>2</td>
+      <td>182</td>
+      <td>0</td>
+      <td>0</td>
+      <td>5</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>ReliefForgeBench_v2_5313536702</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>22</td>
+      <td>NO_METRICS</td>
+    </tr>
+    <tr>
+      <td>ReliefForgeBench_v2_a248341f43</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>2</td>
+      <td>22</td>
+      <td>NO_METRICS</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5</td>
+      <td>164</td>
+      <td>73</td>
+      <td>90006</td>
+      <td>0</td>
+      <td>38</td>
+      <td>73</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6</td>
+      <td>151</td>
+      <td>55</td>
+      <td>28266</td>
+      <td>0</td>
+      <td>65</td>
+      <td>89</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0</td>
+      <td>30</td>
+      <td>27</td>
+      <td>45467</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0</td>
+      <td>47</td>
+      <td>34</td>
+      <td>22334</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1071</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg</td>
+      <td>192</td>
+      <td>57</td>
+      <td>1740</td>
+      <td>0</td>
+      <td>21</td>
+      <td>149</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>STATS</td>
+      <td>123</td>
+      <td>74</td>
+      <td>6229</td>
+      <td>0</td>
+      <td>2</td>
+      <td>146</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>TEST_V47</td>
+      <td>45</td>
+      <td>35</td>
+      <td>1112</td>
+      <td>0</td>
+      <td>5</td>
+      <td>0</td>
+      <td>PARSED</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2</td>
+      <td>1149</td>
+      <td>592</td>
+      <td>1772</td>
+      <td>0</td>
+      <td>49</td>
+      <td>139</td>
+      <td>PARSED</td>
+    </tr>
+  </tbody>
+</table><a href="SUMMARY.csv">SUMMARY.csv</a> &nbsp; <a href="ALL_METRICS.csv">ALL_METRICS.csv</a> &nbsp; <a href="FILES.csv">FILES.csv</a> &nbsp; <a href="ERRORS.csv">ERRORS.csv</a> &nbsp; <a href="RF6/index.html">RF6/index.html</a> &nbsp; <details><summary>AUTO_V48</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/manifest.json</td>
+      <td>{}</td>
+      <td>config.width_threshold</td>
+      <td>182</td>
+      <td>0.050000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/protocol.json</td>
+      <td>{"mode": "full", "seed": "42"}</td>
+      <td>width_threshold</td>
+      <td>1</td>
+      <td>0.050000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/DONE.json</td>
+      <td>{"status": "DONE"}</td>
+      <td>n_feasible</td>
+      <td>1</td>
+      <td>101.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/DONE.json</td>
+      <td>{"status": "DONE"}</td>
+      <td>n_robust_feasible</td>
+      <td>1</td>
+      <td>74.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>shape_error</td>
+      <td>10</td>
+      <td>0.176577</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>geometry_error</td>
+      <td>10</td>
+      <td>0.097797</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>MAE</td>
+      <td>10</td>
+      <td>3.955454</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>RMSE</td>
+      <td>10</td>
+      <td>4.895840</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>compression_ratio</td>
+      <td>10</td>
+      <td>30.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>feasible</td>
+      <td>10</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>robust_feasible</td>
+      <td>10</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>shape_error</td>
+      <td>10</td>
+      <td>0.165241</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>geometry_error</td>
+      <td>10</td>
+      <td>0.093243</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>MAE</td>
+      <td>10</td>
+      <td>3.706743</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>RMSE</td>
+      <td>10</td>
+      <td>4.581524</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>compression_ratio</td>
+      <td>10</td>
+      <td>22.500000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>feasible</td>
+      <td>10</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "4"}</td>
+      <td>robust_feasible</td>
+      <td>10</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>shape_error</td>
+      <td>10</td>
+      <td>0.147329</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>geometry_error</td>
+      <td>10</td>
+      <td>0.090188</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>MAE</td>
+      <td>10</td>
+      <td>3.211673</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>RMSE</td>
+      <td>10</td>
+      <td>4.084895</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>compression_ratio</td>
+      <td>10</td>
+      <td>18.000000</td>
+    </tr>
+    <tr>
+      <td>AUTO_V48/full/sample_units/METROLOGY_V47/f94f67d11d3b/RUNS/005bb48728cadaef/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>feasible</td>
+      <td>10</td>
+      <td>0.000000</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>PARETO_V3</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/protocol.json</td>
+      <td>{"selection": "validation only"}</td>
+      <td>scientific.parameters.width</td>
+      <td>1</td>
+      <td>12.0</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/protocol.json</td>
+      <td>{"selection": "validation only"}</td>
+      <td>scientific.parameters.min_recall</td>
+      <td>1</td>
+      <td>0.5</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/protocol.json</td>
+      <td>{"selection": "validation only"}</td>
+      <td>scientific.parameters.min_micro_corr</td>
+      <td>1</td>
+      <td>0.1</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/protocol.json</td>
+      <td>{"selection": "validation only"}</td>
+      <td>scientific.parameters.min_sq_ratio</td>
+      <td>1</td>
+      <td>0.25</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/protocol.json</td>
+      <td>{"selection": "validation only"}</td>
+      <td>scientific.parameters.max_sq_ratio</td>
+      <td>1</td>
+      <td>4.0</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/protocol.json</td>
+      <td>{"selection": "validation only"}</td>
+      <td>scientific.parameters.continue_on_error</td>
+      <td>1</td>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>mae_um</td>
+      <td>1</td>
+      <td>4.762828</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>mse_um2</td>
+      <td>1</td>
+      <td>171.40187</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>zero_mae_um</td>
+      <td>1</td>
+      <td>4.71028</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>corr</td>
+      <td>1</td>
+      <td>0.012493</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>sq_ratio</td>
+      <td>1</td>
+      <td>0.383444</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>profile_mae_um</td>
+      <td>1</td>
+      <td>4.539699</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>profile_zero_mae_um</td>
+      <td>1</td>
+      <td>4.43784</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>profile_corr</td>
+      <td>1</td>
+      <td>0.020568</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>rmse_um</td>
+      <td>1</td>
+      <td>13.092054</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>skill0_pct</td>
+      <td>1</td>
+      <td>-1.115588</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>profile_skill0_pct</td>
+      <td>1</td>
+      <td>-2.29523</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>flat_pct</td>
+      <td>1</td>
+      <td>15.384615</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>balanced_relative_mae</td>
+      <td>1</td>
+      <td>1.072272</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>balanced_skill0_pct</td>
+      <td>1</td>
+      <td>-7.22721</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>median_group_sq_ratio</td>
+      <td>1</td>
+      <td>0.324439</td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>burr_dice_positive_05</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>burr_dice_positive_tuned</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PARETO_V3/pilot_f0_s42/summary.csv</td>
+      <td>{"task": "micro", "model": "unet"}</td>
+      <td>burr_precision</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table></details><details><summary>PILOT</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>val_mae_um</td>
+      <td>2</td>
+      <td>4.446324</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>val_rmse_um</td>
+      <td>2</td>
+      <td>12.129787</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>skill0_pct</td>
+      <td>2</td>
+      <td>-0.191177</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>corr</td>
+      <td>1</td>
+      <td>0.014915</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>rq_ratio</td>
+      <td>2</td>
+      <td>0.101634</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>seconds</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>val_dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>dice_positive_burr</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "nan"}</td>
+      <td>dice_positive_scratch</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>val_mae_um</td>
+      <td>2</td>
+      <td>4.427886</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>val_rmse_um</td>
+      <td>2</td>
+      <td>12.12192</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>skill0_pct</td>
+      <td>2</td>
+      <td>0.224306</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>corr</td>
+      <td>2</td>
+      <td>0.123312</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>rq_ratio</td>
+      <td>2</td>
+      <td>0.088098</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>seconds</td>
+      <td>3</td>
+      <td>58.979204</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>val_dice</td>
+      <td>1</td>
+      <td>0.025099</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>dice_positive_burr</td>
+      <td>1</td>
+      <td>0.048956</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/completion.json</td>
+      <td>{"status": "STEP_BUDGET"}</td>
+      <td>dice_positive_scratch</td>
+      <td>1</td>
+      <td>0.057649</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/micro_train_mean.csv</td>
+      <td>{}</td>
+      <td>mae_um</td>
+      <td>13</td>
+      <td>4.454808</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/micro_train_mean.csv</td>
+      <td>{}</td>
+      <td>mse_um2</td>
+      <td>13</td>
+      <td>147.281608</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/micro_train_mean.csv</td>
+      <td>{}</td>
+      <td>zero_mae_um</td>
+      <td>13</td>
+      <td>4.43784</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/micro_train_mean.csv</td>
+      <td>{}</td>
+      <td>corr</td>
+      <td>13</td>
+      <td>0.014915</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/micro_train_mean.csv</td>
+      <td>{}</td>
+      <td>rq_ratio</td>
+      <td>13</td>
+      <td>0.203268</td>
+    </tr>
+    <tr>
+      <td>PILOT/validation_f0_20261108_194628_213195/micro_zero.csv</td>
+      <td>{}</td>
+      <td>mae_um</td>
+      <td>13</td>
+      <td>4.43784</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>QUALITATIVE</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "ensemble", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>2.79047</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "ensemble", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>2.952452</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "ensemble", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "unet", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>2.75418</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "unet", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>2.918877</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "unet", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "da3", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>2.784693</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "da3", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>2.949166</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "da3", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "da2", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>2.786697</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "da2", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>2.950567</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "micro", "model": "da2", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "gpr", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>3.26367</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "gpr", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>3.26367</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "gpr", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "svr", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>3.262001</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "svr", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>3.262001</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "svr", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "xgb", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>3.264074</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "xgb", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>3.264074</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "xgb", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "mlp", "fold": "0"}</td>
+      <td>selected_path_mae_um</td>
+      <td>2</td>
+      <td>3.119424</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "mlp", "fold": "0"}</td>
+      <td>all_paths_mae_um</td>
+      <td>2</td>
+      <td>3.119424</td>
+    </tr>
+    <tr>
+      <td>QUALITATIVE/run_20261108_180233_362186/sample_metrics.csv</td>
+      <td>{"block": "ti", "model": "mlp", "fold": "0"}</td>
+      <td>dice</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table></details><details><summary>RESCUE</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/bandwidth_audit.csv</td>
+      <td>{}</td>
+      <td>sampling_gap_mae_um</td>
+      <td>8</td>
+      <td>0.552571</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/bandwidth_audit.csv</td>
+      <td>{}</td>
+      <td>sampling_gap_rmse_um</td>
+      <td>8</td>
+      <td>0.883237</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "9"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>1.347460</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "9"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>2.840713</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "13"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>1.114826</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "13"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>2.235737</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "32"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>0.761715</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "32"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>1.476554</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "64"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>0.586866</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "micro", "rank": "64"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>1.108997</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "9"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>2.589301</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "9"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>5.528363</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "13"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>2.496259</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "13"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>5.293169</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "32"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>1.297960</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "32"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>2.525572</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "64"}</td>
+      <td>mae_um</td>
+      <td>2</td>
+      <td>0.338500</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/basis_train_val.csv</td>
+      <td>{"dataset": "ti", "rank": "64"}</td>
+      <td>rmse_um</td>
+      <td>2</td>
+      <td>0.585980</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/completion.json</td>
+      <td>{"rank": "9", "status": "LIMIT_REACHED"}</td>
+      <td>seconds</td>
+      <td>1</td>
+      <td>3.881771</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/completion.json</td>
+      <td>{"rank": "9", "status": "LIMIT_REACHED"}</td>
+      <td>normalized_rmse</td>
+      <td>1</td>
+      <td>0.590737</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/completion.json</td>
+      <td>{"rank": "9", "status": "LIMIT_REACHED"}</td>
+      <td>normalized_projection_rmse</td>
+      <td>1</td>
+      <td>0.437701</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/completion.json</td>
+      <td>{"rank": "9", "status": "LIMIT_REACHED"}</td>
+      <td>mae_normalized</td>
+      <td>1</td>
+      <td>1.167509</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/completion.json</td>
+      <td>{"rank": "9", "status": "LIMIT_REACHED"}</td>
+      <td>score</td>
+      <td>1</td>
+      <td>0.437701</td>
+    </tr>
+    <tr>
+      <td>RESCUE/sanity_20261108_184042_001893/completion.json</td>
+      <td>{"rank": "9", "status": "LIMIT_REACHED"}</td>
+      <td>initial_normalized_rmse</td>
+      <td>1</td>
+      <td>1.004492</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>RFSeg2</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "15_60_500"}</td>
+      <td>foreground</td>
+      <td>3</td>
+      <td>45306.666667</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "15_60_500"}</td>
+      <td>seconds</td>
+      <td>3</td>
+      <td>1.267233</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "15_30_20"}</td>
+      <td>foreground</td>
+      <td>2</td>
+      <td>25875.750000</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "15_30_20"}</td>
+      <td>seconds</td>
+      <td>2</td>
+      <td>1.243768</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "15_60_250"}</td>
+      <td>foreground</td>
+      <td>2</td>
+      <td>62415.500000</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "15_60_250"}</td>
+      <td>seconds</td>
+      <td>2</td>
+      <td>1.265632</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "21_50_750"}</td>
+      <td>foreground</td>
+      <td>3</td>
+      <td>32533.833333</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "21_50_750"}</td>
+      <td>seconds</td>
+      <td>3</td>
+      <td>1.181373</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "21_30_250"}</td>
+      <td>foreground</td>
+      <td>2</td>
+      <td>41256.000000</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "21_30_250"}</td>
+      <td>seconds</td>
+      <td>2</td>
+      <td>1.259952</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "30_30_1000"}</td>
+      <td>foreground</td>
+      <td>3</td>
+      <td>50777.500000</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "30_30_1000"}</td>
+      <td>seconds</td>
+      <td>3</td>
+      <td>1.201633</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "30_30_30"}</td>
+      <td>foreground</td>
+      <td>2</td>
+      <td>55212.500000</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/records.json</td>
+      <td>{"domain": "ti", "family": "30_30_30"}</td>
+      <td>seconds</td>
+      <td>2</td>
+      <td>1.215415</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>12</td>
+      <td>0.656117</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>9</td>
+      <td>2.786832</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>9</td>
+      <td>4.294461</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "otsu", "reader": "A", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>12</td>
+      <td>0.707715</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "otsu", "reader": "A", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>12</td>
+      <td>8.429102</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "otsu", "reader": "A", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>12</td>
+      <td>16.378483</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "adaptive", "reader": "A", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>12</td>
+      <td>0.553469</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "adaptive", "reader": "A", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>12</td>
+      <td>7.812338</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "adaptive", "reader": "A", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>12</td>
+      <td>15.213520</td>
+    </tr>
+    <tr>
+      <td>RFSeg2/input/sections_1d.csv</td>
+      <td>{"method": "watershed", "reader": "A", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>12</td>
+      <td>0.492363</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>ReliefForge_4_5</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.left_um.median_abs</td>
+      <td>1</td>
+      <td>1.644597</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.left_um.p90_abs</td>
+      <td>1</td>
+      <td>3.289519</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.left_um.balanced_MAE</td>
+      <td>1</td>
+      <td>1.850321</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.right_um.median_abs</td>
+      <td>1</td>
+      <td>1.644598</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.right_um.p90_abs</td>
+      <td>1</td>
+      <td>6.578390</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.right_um.balanced_MAE</td>
+      <td>1</td>
+      <td>1.918792</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.width_um.median_abs</td>
+      <td>1</td>
+      <td>3.289195</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.width_um.p90_abs</td>
+      <td>1</td>
+      <td>6.578390</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.width_um.balanced_MAE</td>
+      <td>1</td>
+      <td>3.632062</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.depth_um.median_abs</td>
+      <td>1</td>
+      <td>0.152229</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.depth_um.p90_abs</td>
+      <td>1</td>
+      <td>0.521087</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.depth_um.balanced_MAE</td>
+      <td>1</td>
+      <td>0.359663</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.area_um2.median_abs</td>
+      <td>1</td>
+      <td>4.898393</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.area_um2.p90_abs</td>
+      <td>1</td>
+      <td>17.763942</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.area_um2.balanced_MAE</td>
+      <td>1</td>
+      <td>9.300132</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_intercept_um.median_abs</td>
+      <td>1</td>
+      <td>0.155681</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_intercept_um.p90_abs</td>
+      <td>1</td>
+      <td>0.582988</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_intercept_um.balanced_MAE</td>
+      <td>1</td>
+      <td>0.388949</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_slope.median_abs</td>
+      <td>1</td>
+      <td>0.002334</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_slope.p90_abs</td>
+      <td>1</td>
+      <td>0.009580</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_slope.balanced_MAE</td>
+      <td>1</td>
+      <td>0.003899</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.cmae_um.median_abs</td>
+      <td>1</td>
+      <td>0.406182</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.cmae_um.p90_abs</td>
+      <td>1</td>
+      <td>3.967910</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_5/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.cmae_um.balanced_MAE</td>
+      <td>1</td>
+      <td>1.316826</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>ReliefForge_4_6</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.left_um.median_abs</td>
+      <td>1</td>
+      <td>1.644597</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.left_um.p90_abs</td>
+      <td>1</td>
+      <td>3.289519</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.left_um.balanced_MAE</td>
+      <td>1</td>
+      <td>1.850321</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.right_um.median_abs</td>
+      <td>1</td>
+      <td>1.644598</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.right_um.p90_abs</td>
+      <td>1</td>
+      <td>6.578390</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.right_um.balanced_MAE</td>
+      <td>1</td>
+      <td>1.918792</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.width_um.median_abs</td>
+      <td>1</td>
+      <td>3.289195</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.width_um.p90_abs</td>
+      <td>1</td>
+      <td>6.578390</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.width_um.balanced_MAE</td>
+      <td>1</td>
+      <td>3.632062</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.depth_um.median_abs</td>
+      <td>1</td>
+      <td>0.152229</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.depth_um.p90_abs</td>
+      <td>1</td>
+      <td>0.521087</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.depth_um.balanced_MAE</td>
+      <td>1</td>
+      <td>0.359663</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.area_um2.median_abs</td>
+      <td>1</td>
+      <td>4.898393</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.area_um2.p90_abs</td>
+      <td>1</td>
+      <td>17.763942</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.area_um2.balanced_MAE</td>
+      <td>1</td>
+      <td>9.300132</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_intercept_um.median_abs</td>
+      <td>1</td>
+      <td>0.155681</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_intercept_um.p90_abs</td>
+      <td>1</td>
+      <td>0.582988</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_intercept_um.balanced_MAE</td>
+      <td>1</td>
+      <td>0.388949</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_slope.median_abs</td>
+      <td>1</td>
+      <td>0.002334</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_slope.p90_abs</td>
+      <td>1</td>
+      <td>0.009580</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.ref_slope.balanced_MAE</td>
+      <td>1</td>
+      <td>0.003899</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.cmae_um.median_abs</td>
+      <td>1</td>
+      <td>0.406182</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.cmae_um.p90_abs</td>
+      <td>1</td>
+      <td>3.967910</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_4_6/engine45/reference/agreement.json</td>
+      <td>{"dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a", "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth."}</td>
+      <td>A-B.geometry.cmae_um.balanced_MAE</td>
+      <td>1</td>
+      <td>1.316826</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>ReliefForge_5_0</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ReliefForge_5_0/DATA/099576fe8879f22e3e9b.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>12</td>
+      <td>0.623340</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/099576fe8879f22e3e9b.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>0.027598</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/1997963fe423d67a651e.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>19</td>
+      <td>13.008531</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/1997963fe423d67a651e.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>-0.565734</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/29ded40843357e6e1473.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>16</td>
+      <td>2.835311</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/29ded40843357e6e1473.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>114</td>
+      <td>-1.579599</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/2f869c52f528ab57601e.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>22</td>
+      <td>3.340786</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/2f869c52f528ab57601e.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>-0.076698</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/318b016939c628bd0825.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>13</td>
+      <td>0.496153</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/318b016939c628bd0825.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>-0.035339</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/368cf3991349c8c2c123.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>18</td>
+      <td>0.400148</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/368cf3991349c8c2c123.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>-0.145824</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/44a422e68bd3da45e837.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>13</td>
+      <td>0.888057</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/44a422e68bd3da45e837.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>117</td>
+      <td>-10.430897</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/4ec9df688208ec134c98.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>26</td>
+      <td>29.813653</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/4ec9df688208ec134c98.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>111</td>
+      <td>0.842278</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/6438e7ba265d0d015e99.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>22</td>
+      <td>1.963028</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/6438e7ba265d0d015e99.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>117</td>
+      <td>-1.137884</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/696e9e100c2cb4499dcf.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>13</td>
+      <td>1.242372</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/696e9e100c2cb4499dcf.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>-0.032978</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/7866d688269bd0a1f293.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>22</td>
+      <td>10.305925</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/7866d688269bd0a1f293.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>-0.389503</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/9bb78078f43c8e76df21.npz</td>
+      <td>{}</td>
+      <td>depth_um</td>
+      <td>33</td>
+      <td>8.952511</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_5_0/DATA/9bb78078f43c8e76df21.npz</td>
+      <td>{}</td>
+      <td>signed_depth_um</td>
+      <td>116</td>
+      <td>0.493955</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>ReliefForge_6_0</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ReliefForge_6_0/work/full/CONSENSUS_AUDIT/paired_consensus.csv</td>
+      <td>{}</td>
+      <td>losses</td>
+      <td>64</td>
+      <td>2.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>interval_iou</td>
+      <td>1</td>
+      <td>0.553469</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>within5</td>
+      <td>1</td>
+      <td>0.416667</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>edge_mae_um</td>
+      <td>1</td>
+      <td>7.812338</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>width_ae_um</td>
+      <td>1</td>
+      <td>15.213520</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>recall</td>
+      <td>1</td>
+      <td>0.904762</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>recall_hits</td>
+      <td>1</td>
+      <td>19.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>recall_n</td>
+      <td>1</td>
+      <td>21.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>FPR</td>
+      <td>1</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>FPR_hits</td>
+      <td>1</td>
+      <td>4.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "A"}</td>
+      <td>FPR_n</td>
+      <td>1</td>
+      <td>4.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>interval_iou</td>
+      <td>1</td>
+      <td>0.556925</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>within5</td>
+      <td>1</td>
+      <td>0.416667</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>edge_mae_um</td>
+      <td>1</td>
+      <td>6.989972</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>width_ae_um</td>
+      <td>1</td>
+      <td>13.157597</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>recall</td>
+      <td>1</td>
+      <td>0.904762</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>recall_hits</td>
+      <td>1</td>
+      <td>19.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>recall_n</td>
+      <td>1</td>
+      <td>21.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>FPR</td>
+      <td>1</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>FPR_hits</td>
+      <td>1</td>
+      <td>4.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "adaptive", "reader": "B"}</td>
+      <td>FPR_n</td>
+      <td>1</td>
+      <td>4.000000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "consensus", "reader": "A"}</td>
+      <td>interval_iou</td>
+      <td>1</td>
+      <td>0.861797</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "consensus", "reader": "A"}</td>
+      <td>within5</td>
+      <td>1</td>
+      <td>0.875000</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_6_0/work/full/SECTIONS/readers.csv</td>
+      <td>{"method": "consensus", "reader": "A"}</td>
+      <td>edge_mae_um</td>
+      <td>1</td>
+      <td>2.912453</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>ReliefForge_Seg</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "15_60_500"}</td>
+      <td>author_width_um</td>
+      <td>3</td>
+      <td>46.6</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "15_30_20"}</td>
+      <td>author_width_um</td>
+      <td>2</td>
+      <td>80.95</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "15_60_250"}</td>
+      <td>author_width_um</td>
+      <td>2</td>
+      <td>43.05</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "21_50_750"}</td>
+      <td>author_width_um</td>
+      <td>3</td>
+      <td>64.333333</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "21_30_250"}</td>
+      <td>author_width_um</td>
+      <td>2</td>
+      <td>83.65</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "30_30_1000"}</td>
+      <td>author_width_um</td>
+      <td>3</td>
+      <td>96.2</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/reference/settings.csv</td>
+      <td>{"family": "30_30_30"}</td>
+      <td>author_width_um</td>
+      <td>2</td>
+      <td>123.85</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "15_60_500"}</td>
+      <td>foreground</td>
+      <td>6</td>
+      <td>45306.666667</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "15_60_500"}</td>
+      <td>seconds</td>
+      <td>6</td>
+      <td>1.286455</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "15_30_20"}</td>
+      <td>foreground</td>
+      <td>4</td>
+      <td>25875.75</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "15_30_20"}</td>
+      <td>seconds</td>
+      <td>4</td>
+      <td>1.256655</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "15_60_250"}</td>
+      <td>foreground</td>
+      <td>4</td>
+      <td>62415.5</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "15_60_250"}</td>
+      <td>seconds</td>
+      <td>4</td>
+      <td>1.254998</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "21_50_750"}</td>
+      <td>foreground</td>
+      <td>6</td>
+      <td>32533.833333</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "21_50_750"}</td>
+      <td>seconds</td>
+      <td>6</td>
+      <td>1.206052</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "21_30_250"}</td>
+      <td>foreground</td>
+      <td>4</td>
+      <td>41256.0</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "21_30_250"}</td>
+      <td>seconds</td>
+      <td>4</td>
+      <td>1.285092</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "30_30_1000"}</td>
+      <td>foreground</td>
+      <td>6</td>
+      <td>50777.5</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "30_30_1000"}</td>
+      <td>seconds</td>
+      <td>6</td>
+      <td>1.211957</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "30_30_30"}</td>
+      <td>foreground</td>
+      <td>4</td>
+      <td>55212.5</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "ti", "split": "nan", "family": "30_30_30"}</td>
+      <td>seconds</td>
+      <td>4</td>
+      <td>1.225202</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "micro", "split": "nan", "family": "nan"}</td>
+      <td>foreground</td>
+      <td>304</td>
+      <td>94223.414474</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "micro", "split": "nan", "family": "nan"}</td>
+      <td>seconds</td>
+      <td>304</td>
+      <td>3.96545</td>
+    </tr>
+    <tr>
+      <td>ReliefForge_Seg/work/all01/manifest.csv</td>
+      <td>{"domain": "vision", "split": "train", "family": "nan"}</td>
+      <td>foreground</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table></details><details><summary>STATS</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>9</td>
+      <td>0.874823</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>9</td>
+      <td>2.786832</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>9</td>
+      <td>4.294461</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>9</td>
+      <td>0.871596</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>9</td>
+      <td>2.649796</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>9</td>
+      <td>4.93409</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "missing"}</td>
+      <td>interval_iou</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "missing"}</td>
+      <td>edge_mae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "missing"}</td>
+      <td>width_ae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "missing"}</td>
+      <td>interval_iou</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "missing"}</td>
+      <td>edge_mae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "missing"}</td>
+      <td>width_ae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "otsu", "reader": "A", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>3</td>
+      <td>0.492819</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "otsu", "reader": "A", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>3</td>
+      <td>21.107113</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "otsu", "reader": "A", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>3</td>
+      <td>40.843593</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "otsu", "reader": "B", "status": "groove"}</td>
+      <td>interval_iou</td>
+      <td>3</td>
+      <td>0.350952</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "otsu", "reader": "B", "status": "groove"}</td>
+      <td>edge_mae_um</td>
+      <td>3</td>
+      <td>24.259447</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "otsu", "reader": "B", "status": "groove"}</td>
+      <td>width_ae_um</td>
+      <td>3</td>
+      <td>48.518894</td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "ambiguous"}</td>
+      <td>interval_iou</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "ambiguous"}</td>
+      <td>edge_mae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "A", "status": "ambiguous"}</td>
+      <td>width_ae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "absent"}</td>
+      <td>interval_iou</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "absent"}</td>
+      <td>edge_mae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>STATS/RFSEG2_20261220_094449_848287/fallback_sections.csv</td>
+      <td>{"method": "mask", "reader": "B", "status": "absent"}</td>
+      <td>width_ae_um</td>
+      <td>0</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table></details><details><summary>TEST_V47</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/manifest.json</td>
+      <td>{}</td>
+      <td>config.width_threshold</td>
+      <td>4</td>
+      <td>0.050000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/protocol.json</td>
+      <td>{"mode": "smoke", "seed": "42"}</td>
+      <td>width_threshold</td>
+      <td>1</td>
+      <td>0.050000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/DONE.json</td>
+      <td>{"status": "DONE"}</td>
+      <td>n_feasible</td>
+      <td>1</td>
+      <td>24.000000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/DONE.json</td>
+      <td>{"status": "DONE"}</td>
+      <td>n_robust_feasible</td>
+      <td>1</td>
+      <td>16.000000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>shape_error</td>
+      <td>3</td>
+      <td>0.074461</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>geometry_error</td>
+      <td>3</td>
+      <td>0.047174</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>MAE</td>
+      <td>3</td>
+      <td>0.789824</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>RMSE</td>
+      <td>3</td>
+      <td>0.929892</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>compression_ratio</td>
+      <td>3</td>
+      <td>50.333333</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>feasible</td>
+      <td>3</td>
+      <td>0.666667</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "3"}</td>
+      <td>robust_feasible</td>
+      <td>3</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>shape_error</td>
+      <td>3</td>
+      <td>0.039978</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>geometry_error</td>
+      <td>3</td>
+      <td>0.030385</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>MAE</td>
+      <td>3</td>
+      <td>0.402899</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>RMSE</td>
+      <td>3</td>
+      <td>0.499262</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>compression_ratio</td>
+      <td>3</td>
+      <td>30.200000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>feasible</td>
+      <td>3</td>
+      <td>0.666667</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "5"}</td>
+      <td>robust_feasible</td>
+      <td>3</td>
+      <td>0.666667</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "8"}</td>
+      <td>shape_error</td>
+      <td>3</td>
+      <td>0.039363</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "8"}</td>
+      <td>geometry_error</td>
+      <td>3</td>
+      <td>0.029407</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "8"}</td>
+      <td>MAE</td>
+      <td>3</td>
+      <td>0.396506</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "8"}</td>
+      <td>RMSE</td>
+      <td>3</td>
+      <td>0.491580</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "8"}</td>
+      <td>compression_ratio</td>
+      <td>3</td>
+      <td>18.875000</td>
+    </tr>
+    <tr>
+      <td>TEST_V47/METROLOGY_V47/f431c39a4370/RUNS/1491a663ec8aa386/candidates.csv</td>
+      <td>{"basis": "polynomial", "rank": "8"}</td>
+      <td>feasible</td>
+      <td>3</td>
+      <td>0.666667</td>
+    </tr>
+  </tbody>
+</table></details><details><summary>experiments_adaptive_v2</summary><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Source</th>
+      <th>Group</th>
+      <th>Metric</th>
+      <th>N</th>
+      <th>Mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>experiments_adaptive_v2/config.json</td>
+      <td>{"rank": "9", "seed": "42"}</td>
+      <td>corruptions</td>
+      <td>1</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/config.json</td>
+      <td>{"rank": "9", "seed": "42"}</td>
+      <td>holdout_ratio</td>
+      <td>1</td>
+      <td>0.200000</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/index.json</td>
+      <td>{}</td>
+      <td>vision_audit.usable_unique_images</td>
+      <td>1</td>
+      <td>99.000000</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/plan.json</td>
+      <td>{}</td>
+      <td>config.corruptions</td>
+      <td>1</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/plan.json</td>
+      <td>{}</td>
+      <td>config.holdout_ratio</td>
+      <td>1</td>
+      <td>0.200000</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/cal.npz</td>
+      <td>{}</td>
+      <td>indices</td>
+      <td>33</td>
+      <td>136.424242</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>mae_um</td>
+      <td>36</td>
+      <td>2.050420</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>rmse_um</td>
+      <td>36</td>
+      <td>2.655569</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>ra_error_um</td>
+      <td>36</td>
+      <td>1.890324</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>rq_error_um</td>
+      <td>36</td>
+      <td>2.407997</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>amplitude_error_um</td>
+      <td>36</td>
+      <td>13.517512</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>gradient_mae</td>
+      <td>36</td>
+      <td>0.277156</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.csv</td>
+      <td>{}</td>
+      <td>log_psd_mae</td>
+      <td>36</td>
+      <td>5.379046</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_1.npz</td>
+      <td>{}</td>
+      <td>indices</td>
+      <td>103</td>
+      <td>154.359223</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>mae_um</td>
+      <td>36</td>
+      <td>2.050662</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>rmse_um</td>
+      <td>36</td>
+      <td>2.655798</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>ra_error_um</td>
+      <td>36</td>
+      <td>1.889838</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>rq_error_um</td>
+      <td>36</td>
+      <td>2.407329</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>amplitude_error_um</td>
+      <td>36</td>
+      <td>13.514003</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>gradient_mae</td>
+      <td>36</td>
+      <td>0.277157</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.csv</td>
+      <td>{}</td>
+      <td>log_psd_mae</td>
+      <td>36</td>
+      <td>5.375779</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_2.npz</td>
+      <td>{}</td>
+      <td>indices</td>
+      <td>103</td>
+      <td>154.359223</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_3.csv</td>
+      <td>{}</td>
+      <td>mae_um</td>
+      <td>36</td>
+      <td>2.050886</td>
+    </tr>
+    <tr>
+      <td>experiments_adaptive_v2/runs/micro__da2__f0/corrupt_blur_3.csv</td>
+      <td>{}</td>
+      <td>rmse_um</td>
+      <td>36</td>
+      <td>2.656039</td>
+    </tr>
+  </tbody>
+</table></details>

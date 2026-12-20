@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__ridge__f4",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "ridge",
+    "fold": 4,
+    "seed": 42,
+    "signature": "c3d1271f51fc24cc40d07c514be2bd496e373968a3ee0d9fb2d4f397a43b5391"
+  },
+  "signature": "c3d1271f51fc24cc40d07c514be2bd496e373968a3ee0d9fb2d4f397a43b5391",
+  "status": "DONE",
+  "pid": 834714,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072617.473575,
+  "nice": 19,
+  "seconds": 0.039363861083984375,
+  "model_fits": 3,
+  "scale_um": 4.607232093811035,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

@@ -1,0 +1,21 @@
+{
+  "job": {
+    "id": "representation__cheb_5__f0",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "cheb:5",
+    "fold": 0,
+    "seed": 42,
+    "signature": "dbb5c790bd151d695708da7b53e9fc8954d9430265f168fa5dae35b67ea5f878"
+  },
+  "signature": "dbb5c790bd151d695708da7b53e9fc8954d9430265f168fa5dae35b67ea5f878",
+  "status": "DONE",
+  "pid": 746773,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072272.1464968,
+  "nice": 19,
+  "model_fits": 1,
+  "smoothing": 0.0,
+  "task": "measured_profile_reconstruction_not_prediction"
+}

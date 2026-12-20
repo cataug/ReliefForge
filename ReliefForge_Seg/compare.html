@@ -1,0 +1,78 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReliefForge · Сравнение масок</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e8f4fa;background:#0d141a;font:15px/1.5 system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:20px 30px 60px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:6px 0}h1{font-size:clamp(22px,2.1vw,30px);letter-spacing:-.03em}h2{font-size:22px}
+header{margin-bottom:18px;border-bottom:1px solid #334550;padding-bottom:14px}
+small,.dim{color:#afc2d0}b{color:#66dccc}strong{color:#febc70}
+button,select{font:inherit;background:#182630;color:inherit;border:1px solid #3c525f;border-radius:6px;padding:8px 11px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#72dfd7}input{accent-color:#66dccc}
+.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:12px}section{min-width:0}
+canvas{display:block;width:100%;background:#070b0e;cursor:zoom-in;margin:8px 0;border-radius:3px}
+summary{cursor:pointer}dialog{border:none;background:#111b23;color:inherit;max-width:95vw}
+dialog canvas{width:min(80vh,86vw);image-rendering:pixelated;cursor:zoom-out}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #273c49;padding:9px 12px}th{font-size:13px;font-weight:600;color:#afc2d0}th:first-child,td:first-child{text-align:left}
+tr.active{background:#163334}tr.chosen{background:#35291d}tbody tr{cursor:pointer}
+#desc{margin:16px 0 24px;padding-top:10px;border-top:1px solid #293943}#foot{margin-top:12px}
+@media(max-width:740px){main{padding:10px}.panels{grid-template-columns:1fr}}
+</style>
+<main><header><div><b>RELIEFFORGE</b>　<small>Ti6Al4V　/　Лазерная обработка</small><h1>Сравнение сегментации канавок</h1></div>
+<div><button id="prev">←</button> <select id="sel"></select> <button id="next">→</button></div></header>
+<div class="row"><span id="info"></span><span>Заливка <input type="range" min="0" max="90" value="32" id="alpha"> <label><input id="line" type="checkbox" checked> Граница</label></span></div>
+<div class="panels"><section><button id="raw">Исходный рельеф</button><canvas id="c0"></canvas><div id="a0"></div></section>
+<section><select id="s1"></select><canvas id="c1"></canvas><div id="a1"></div></section>
+<section><select id="s2"></select><canvas id="c2"></canvas><div id="a2"></div></section></div>
+<p class="dim" id="desc">Высота показана после вычитания плоскости и ограничения контраста. Розовый цвет обозначает пропуски измерения. Проценты отражают долю выделенных пикселей среди измеренных. Щелчок по карте увеличивает изображение. Стрелки переключают карты.</p>
+<div class="row"><h2>Проверка по одномерным сечениям</h2><select id="reader"><option value="A">Разметчик A</option><option value="B">Разметчик B</option></select></div>
+<div class="scroll"><table><thead><tr><th>Метод</th><th>Найдено</th><th>Ложные</th><th>IoU интервала ↑</th><th>MAE края, мкм ↓</th><th>MAE ширины, мкм ↓</th></tr></thead><tbody id="results"></tbody></table></div>
+<p class="dim" id="foot"></p>
+<p class="dim">Пропуски положительных сечений дают нулевой IoU. Ошибки краёв и ширины рассчитаны только на обнаруженных отрезках. Усреднение сначала внутри образца. В таблице нет независимой пиксельной оценки. Выберите строку, чтобы увидеть метод на центральной карте.</p>
+</main><dialog id="dlg"><button id="close">Закрыть</button><canvas id="zoom"></canvas></dialog>
+<script>
+const D=/*DATA*/{},E=k=>document.getElementById(k),fmt=v=>v==null?'—':Number(v).toFixed(3);
+let i=0,seq=0;
+D.images.forEach((v,j)=>E('sel').add(new Option(v.key,j)));
+for(let id of ['s1','s2'])for(let [k,v] of Object.entries(D.title))E(id).add(new Option(v,k));
+E('s2').value=D.title.geo?'geo':'otsu';
+async function decode(v){
+ let im=new Image();im.src='data:image/png;base64,'+v;await im.decode();
+ const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const k=c.getContext('2d');k.drawImage(im,0,0);return k.getImageData(0,0,c.width,c.height)
+}
+async function show(){
+ const token=++seq,t=D.images[i],left=E('s1').value,right=E('s2').value;
+ const [raw,v,a,b]=await Promise.all([t.img,t.valid,t.layers[left][0],t.layers[right][0]].map(decode));
+ if(token!==seq)return;
+ E('sel').value=i;E('info').textContent=(i+1)+' / '+D.images.length+'　·　'+t.key+'　·　'+raw.width+' × '+raw.height+'　·　шаг X '+t.dx.toFixed(3)+' мкм';
+ const w=raw.width,h=raw.height;
+ for(let j=0;j<3;j++){
+  const c=E('c'+j);c.width=w;c.height=h;const ctx=c.getContext('2d'),im=ctx.createImageData(w,h);im.data.set(raw.data);
+  if(j>0){
+   const m=(j===1?a:b).data,col=j===1?[43,240,201]:[255,164,45],key=j===1?left:right;
+   for(let p=0;p<m.length;p+=4)if(v.data[p]&&m[p]){
+    let edge=false;for(let off of [-4,4,-4*w,4*w])if(v.data[p+off]&&!m[p+off])edge=true;
+    const alpha=edge&&E('line').checked?1:E('alpha').value/100;
+    for(let k=0;k<3;k++)im.data[p+k]=(1-alpha)*im.data[p+k]+alpha*col[k];
+   }
+   E('a'+j).innerHTML='<'+(j===1?'b':'strong')+'>'+(100*t.layers[key][1]/t.n).toFixed(2)+' %</'+(j===1?'b':'strong')+'>　·　'+t.layers[key][1]+' пикселей'
+  }else E('a0').textContent='Пропуски '+(100*(1-t.n/w/h)).toFixed(2)+' %　·　Сечений '+t.count;
+  ctx.putImageData(im,0,0);
+ }
+ const tb=E('results');tb.replaceChildren();
+ for(const k of Object.keys(D.title)){
+  let r=D.rows.find(v=>v.method===k&&v.reader===E('reader').value);if(!r)continue;
+  const tr=tb.insertRow();tr.className=k===left?'active':k===right?'chosen':'';
+  [D.title[k],r.detected+' / '+r.positive,r.fp_absent+' / '+r.absent,fmt(r.interval_iou),fmt(r.edge_mae_um),fmt(r.width_ae_um)].forEach(z=>tr.insertCell().textContent=z);
+  tr.onclick=()=>{E('s1').value=k;show()};
+  E('foot').textContent='Исключено из проверки по этому разметчику '+r.excluded+' неоднозначных или неизмеримых сечений.'
+ }
+}
+for(let j of [0,1,2])E('c'+j).onclick=()=>{let c=E('c'+j),z=E('zoom');z.width=c.width;z.height=c.height;z.getContext('2d').drawImage(c,0,0);E('dlg').showModal()};
+E('zoom').onclick=E('close').onclick=()=>E('dlg').close();
+function move(k){i=(i+k+D.images.length)%D.images.length;show()}
+E('prev').onclick=()=>move(-1);E('next').onclick=()=>move(1);E('sel').onchange=()=>{i=+E('sel').value;show()};
+E('raw').onclick=()=>E('c0').click();
+for(let k of ['alpha','line','s1','s2','reader'])E(k).oninput=show;
+window.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&e.target.tagName!=='INPUT'&&!E('dlg').open){if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)}};show()
+</script></html>

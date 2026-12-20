@@ -1,0 +1,52 @@
+{
+  "version": "4.5.0",
+  "windows": 284,
+  "maps": 34,
+  "specimens": 17,
+  "admitted": 168,
+  "refused": 116,
+  "status43": {
+    "STABLE": 113,
+    "UNRESOLVED": 116,
+    "REVIEW": 55
+  },
+  "weak_full": 18,
+  "edge_changed": 39,
+  "at_grid_limit": 11,
+  "estimated_profiles": 500,
+  "reps": 128,
+  "draws": 64000,
+  "valid_moo_draws": 60323,
+  "primary_moo": {
+    "mae_fixed_um": 1.031767157054123,
+    "geom_rel": 0.2581066582961553,
+    "instability_um": 2.4366603142815957
+  },
+  "protocol_satisfied": false,
+  "candidate_count": 27000,
+  "n_selections": 500,
+  "n_fallback": 15,
+  "n_old": 29,
+  "n_verified_intervals": 500,
+  "rated": 34,
+  "manual_positive": 42,
+  "common_positive": 19,
+  "primary_controls": 33,
+  "methods": 44,
+  "frozen_controls": {
+    "controls44.csv": 8221,
+    "controls42.csv": 4520,
+    "controls43.csv": 4245,
+    "controls41.csv": 1008,
+    "manual43.csv": 42,
+    "qc43.csv": 284
+  },
+  "primary_pairs": 142,
+  "common_pairs": 139,
+  "best_primary": "fixed_spl5",
+  "best_mae_um": 1.028302771192733,
+  "joint_mae_um": 1.0457432828868953,
+  "max_joint_kkt": 8.526512829121202e-14,
+  "transfer_families": 6,
+  "transfer_specimens": 13
+}

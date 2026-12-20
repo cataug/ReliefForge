@@ -1,0 +1,1 @@
+basis,rank,lambda,shape_error,geometry_error,coefficient_uncertainty,raw_coefficient_uncertainty,delta_H,delta_W,delta_A,q95_H,q95_W,q95_A,H,W,A,centroid,MAE,RMSE,negative_fraction,condition_number,compression_ratio,coefficients,covariance,is_quartic_baseline,pareto_unconstrained,feasible,pareto,constraint_violation,robust_feasible,robust_pareto

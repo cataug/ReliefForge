@@ -1,0 +1,67 @@
+
+# ReliefForge generated exclusions
+
+# Python environments
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+.netrc
+
+# Raw datasets
+/MicroTopo/
+/Ti6Al4V/
+/VISION/
+/ZnSe/
+/datasets/
+/raw_data/
+
+# Models
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.joblib
+*.pkl
+
+# Raw arrays
+*.npy
+*.npz
+*.sur
+*.h5
+*.hdf5
+*.mat
+*.parquet
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Temporary content
+CACHE/
+cache/
+tmp/
+*.tmp
+*.partial
+*.bak
+
+# Editors
+.vscode/
+.idea/
+.DS_Store

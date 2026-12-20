@@ -1,0 +1,10 @@
+ReliefForge Seg | full-resolution inputs
+total = 34
+counts = {'ti': 34, 'micro': 0, 'znse': 0, 'vision': 0}
+ti_specimens = 17
+ti_profiles = 2700
+independent_groove_masks = 0
+ti_empty = 0
+ti_unobserved = 488185
+No independent 2D groove scores without pixel labels. Section results are 1D only.
+Draft mask: foreground 1, background 0, unobserved 255.

@@ -1,0 +1,22 @@
+{
+  "total": 34,
+  "counts": {
+    "ti": 34,
+    "micro": 0,
+    "znse": 0,
+    "vision": 0
+  },
+  "ti_specimens": 17,
+  "ti_profiles": 2700,
+  "independent_groove_masks": 0,
+  "ti_empty": 0,
+  "ti_unobserved": 488185,
+  "notes": [],
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "pillow": "11.3.0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "vision__segformer__f0",
+    "block": "vision",
+    "dataset": "vision",
+    "model": "segformer",
+    "fold": 0,
+    "seed": 42,
+    "signature": "69fc7068b9c52b25725fc7606c3e91a3025ee762b4d250219947e6a183e6860a"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

@@ -1,0 +1,21 @@
+{
+  "version": "RF42-W1-1.0",
+  "status": "PASS",
+  "scope": "Technical validation of the first series. No human assessments.",
+  "source_4_2": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a",
+  "n_cases": 34,
+  "maps": 34,
+  "specimens": 17,
+  "orders_identical_positions": 1,
+  "median_coordinates": 3783,
+  "native_pixels": 383497,
+  "missing_medians": 137,
+  "cases_missing": 6,
+  "cases_frame_inside_120": 6,
+  "near_half_frame": 2,
+  "files": {
+    "RF42_A_34.html": "1b0c8400995eeaf957f00d270c57b4e6d9ee2cffa217fc3092a4ef944093152f",
+    "RF42_B_34.html": "9972f0f30b865d0286b538aa5cbac33fdd7f5b8f2572f80134eee24a9d9eb308",
+    "RF42_Lead_34.html": "9127d8b03d863957bb203c2a00bedde0de2d5dac3a70b964b4f58e0fbfcbb6ca"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "task": "micro",
+  "passed": true,
+  "train_only": true,
+  "patches": 1,
+  "relative_mae_to_zero": 0.1824783980846405,
+  "positive_patch_dice_05": null,
+  "initial_loss": 2.5262820720672607,
+  "final_loss": 0.11470109224319458,
+  "criterion": "TRAIN patch MAE/zero <0.35",
+  "note": "engineering sanity gate; no validation or test performance claim"
+}

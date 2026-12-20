@@ -1,0 +1,193 @@
+{
+  "status": "PASS",
+  "maps": [
+    "LA-09_ii",
+    "LA-04_ii",
+    "LA-11_ii"
+  ],
+  "matched": {
+    "mc": {
+      "mc": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6357208877546967,
+        "geom_rel": 0.14363032516340887,
+        "instability_um": 6.115042851435613
+      },
+      "moo": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6227953021379988,
+        "geom_rel": 0.13893575985754483,
+        "instability_um": 3.619565658409204
+      },
+      "bs5_positive": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6703583411592706,
+        "geom_rel": 0.14373404074036644,
+        "instability_um": 7.671456666385164
+      }
+    },
+    "mc_F": {
+      "mc_F": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6387379323587368,
+        "geom_rel": 0.14290653312945398,
+        "instability_um": 6.604751947983707
+      },
+      "moo": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6227953021379988,
+        "geom_rel": 0.13893575985754483,
+        "instability_um": 3.619565658409204
+      },
+      "bs5_positive": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6703583411592706,
+        "geom_rel": 0.14373404074036644,
+        "instability_um": 7.671456666385164
+      }
+    },
+    "mc_FG": {
+      "mc_FG": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6320821825901823,
+        "geom_rel": 0.14135925041442607,
+        "instability_um": 6.677994246911048
+      },
+      "moo": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6227953021379988,
+        "geom_rel": 0.13893575985754483,
+        "instability_um": 3.619565658409204
+      },
+      "bs5_positive": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6703583411592706,
+        "geom_rel": 0.14373404074036644,
+        "instability_um": 7.671456666385164
+      }
+    },
+    "minus_H": {
+      "minus_H": {
+        "n_ids": 10,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.7118224952251966,
+        "geom_rel": 0.1986090657169017,
+        "instability_um": 5.036747396175962
+      },
+      "moo": {
+        "n_ids": 10,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.7059616916227525,
+        "geom_rel": 0.19711815385705458,
+        "instability_um": 4.435355765925688
+      },
+      "bs5_positive": {
+        "n_ids": 10,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.776914379028252,
+        "geom_rel": 0.2034423702253597,
+        "instability_um": 8.228004286356962
+      }
+    },
+    "minus_W": {
+      "minus_W": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.634185524951996,
+        "geom_rel": 0.14386002518026636,
+        "instability_um": 6.096994953756121
+      },
+      "moo": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6227953021379988,
+        "geom_rel": 0.13893575985754483,
+        "instability_um": 3.619565658409204
+      },
+      "bs5_positive": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6703583411592706,
+        "geom_rel": 0.14373404074036644,
+        "instability_um": 7.671456666385164
+      }
+    },
+    "minus_A": {
+      "minus_A": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.630110606384835,
+        "geom_rel": 0.1431340191137763,
+        "instability_um": 5.812625229055222
+      },
+      "moo": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6227953021379988,
+        "geom_rel": 0.13893575985754483,
+        "instability_um": 3.619565658409204
+      },
+      "bs5_positive": {
+        "n_ids": 8,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.6703583411592706,
+        "geom_rel": 0.14373404074036644,
+        "instability_um": 7.671456666385164
+      }
+    },
+    "mc_or_trace": {
+      "mc_or_trace": {
+        "n_ids": 10,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.7501823582170706,
+        "geom_rel": 0.20855368359025347,
+        "instability_um": 6.824496861272905
+      },
+      "moo": {
+        "n_ids": 10,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.7059616916227525,
+        "geom_rel": 0.19711815385705458,
+        "instability_um": 4.435355765925688
+      },
+      "bs5_positive": {
+        "n_ids": 10,
+        "n_specimens": 3,
+        "n_families": 3,
+        "mae_fixed_um": 1.776914379028252,
+        "geom_rel": 0.2034423702253597,
+        "instability_um": 8.228004286356962
+      }
+    }
+  },
+  "note": "Feasibility test only. Technical success does not imply scientific superiority."
+}

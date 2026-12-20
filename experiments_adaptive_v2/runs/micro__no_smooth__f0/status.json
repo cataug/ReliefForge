@@ -1,0 +1,34 @@
+{
+  "job": {
+    "id": "micro__no_smooth__f0",
+    "block": "micro",
+    "dataset": "micro",
+    "model": "no_smooth",
+    "fold": 0,
+    "seed": 42,
+    "signature": "a9a911252ab89fd914459cccf17a5112172fd55b5dc81d34e4882285f0ef9b31"
+  },
+  "signature": "a9a911252ab89fd914459cccf17a5112172fd55b5dc81d34e4882285f0ef9b31",
+  "status": "DONE",
+  "pid": 839961,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794092599.9411488,
+  "nice": 19,
+  "parameters": 488722,
+  "trainable": 488722,
+  "seconds": 4347.033407211304,
+  "latency_ms": 570.5666448702686,
+  "peak_gpu_mib": 0.0,
+  "model_fits": 1,
+  "scale_um": 1.522680401802063,
+  "best_val": 4.434373459754846,
+  "device_history": [
+    {
+      "device": "cpu",
+      "start_epoch": 0,
+      "cpu_threads": 1,
+      "amp": false
+    }
+  ]
+}

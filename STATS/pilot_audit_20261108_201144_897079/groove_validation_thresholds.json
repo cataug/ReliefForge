@@ -1,0 +1,12 @@
+{
+  "default_macro_dice": 0.02509884788231987,
+  "best": {
+    "threshold_burr": 0.7430905103683471,
+    "threshold_scratch": 1.0,
+    "macro_dice": 0.05835260246430342,
+    "false_positive_pixels": 28241,
+    "a": 9,
+    "b": 22
+  },
+  "note": "Selected on validation; not an independent performance estimate. No test data was scored."
+}

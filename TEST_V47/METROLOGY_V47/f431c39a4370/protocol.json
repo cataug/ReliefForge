@@ -1,0 +1,38 @@
+{
+  "version": "4.7.0",
+  "mode": "smoke",
+  "bases": [
+    "polynomial",
+    "chebyshev",
+    "bernstein",
+    "bspline"
+  ],
+  "ranks": [
+    3,
+    5,
+    8
+  ],
+  "lambdas": [
+    0.0,
+    1e-06,
+    0.001
+  ],
+  "bootstrap": 16,
+  "tolerances": [
+    0.05,
+    0.05,
+    0.05
+  ],
+  "sensitivity": [
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ],
+  "width_threshold": 0.05,
+  "negative_limit": 0.01,
+  "block_fraction": 0.05,
+  "polarity": "valley",
+  "nonnegative": false,
+  "seed": 42
+}

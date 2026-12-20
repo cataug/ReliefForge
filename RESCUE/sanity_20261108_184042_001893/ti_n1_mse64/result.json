@@ -1,0 +1,21 @@
+{
+  "name": "ti_n1_mse64",
+  "kind": "ti",
+  "samples": 1,
+  "status": "PASSED",
+  "steps": 60,
+  "seconds": 0.08593029499752447,
+  "device": "cpu",
+  "rank": 64,
+  "normalized_rmse": 0.22994055716275033,
+  "normalized_projection_rmse": 0.08458113426085931,
+  "mae_normalized": 0.14108523726463318,
+  "representation_floor": 0.21458825279047877,
+  "score": 0.08458113426085931,
+  "initial_normalized_rmse": 0.9818468722372212,
+  "initial_normalized_projection_rmse": 0.9809621476950934,
+  "initial_mae_normalized": 0.5827211737632751,
+  "initial_representation_floor": 0.21458825279047877,
+  "initial_score": 0.9809621476950934,
+  "mae_um": 0.5751688093842233
+}

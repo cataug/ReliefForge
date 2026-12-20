@@ -1,0 +1,8 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/tahiti/ReliefForge/.venv_rfbench/bin/python",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "threads": 1,
+  "gpu": "NVIDIA A100-PCIE-40GB"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "profiles": 852,
+  "grid": 27000,
+  "decisions": 7000,
+  "strict_accepted": 452,
+  "bootstrap": [
+    57856,
+    55373,
+    34686
+  ],
+  "matched_summaries": 515,
+  "transfer_pairs": 122
+}

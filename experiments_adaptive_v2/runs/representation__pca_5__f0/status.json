@@ -1,0 +1,21 @@
+{
+  "job": {
+    "id": "representation__pca_5__f0",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "pca:5",
+    "fold": 0,
+    "seed": 42,
+    "signature": "f1a2375981d699b37603bfcd3f6e05356c423f7d34ebf9827a555037ae28e364"
+  },
+  "signature": "f1a2375981d699b37603bfcd3f6e05356c423f7d34ebf9827a555037ae28e364",
+  "status": "DONE",
+  "pid": 749369,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072277.5458364,
+  "nice": 19,
+  "model_fits": 1,
+  "smoothing": 0.0,
+  "task": "measured_profile_reconstruction_not_prediction"
+}

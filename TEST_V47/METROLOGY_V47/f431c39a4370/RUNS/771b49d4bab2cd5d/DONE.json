@@ -1,0 +1,14 @@
+{
+  "status": "DONE",
+  "profile": "quartic.csv",
+  "profile_id": "771b49d4bab2cd5d",
+  "n_candidates": 36,
+  "n_failures": 0,
+  "n_feasible": 16,
+  "n_pareto": 11,
+  "n_robust_feasible": 16,
+  "selected": 15,
+  "compact": 21,
+  "least_violation_index": 3,
+  "elapsed_sec": 0.11491156183183193
+}

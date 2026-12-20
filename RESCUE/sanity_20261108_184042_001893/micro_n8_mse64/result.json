@@ -1,0 +1,21 @@
+{
+  "name": "micro_n8_mse64",
+  "kind": "micro",
+  "samples": 8,
+  "status": "TIME_LIMIT",
+  "steps": 70,
+  "seconds": 186.23907868703827,
+  "device": "cpu",
+  "rank": 64,
+  "normalized_rmse": 0.9573280860826043,
+  "normalized_projection_rmse": 0.9536284937082661,
+  "mae_normalized": 1.2461926937103271,
+  "representation_floor": 0.27935162827410664,
+  "score": 0.9536284937082661,
+  "initial_normalized_rmse": 1.0009285970743735,
+  "initial_normalized_projection_rmse": 1.0010072255414042,
+  "initial_mae_normalized": 1.3627300262451172,
+  "initial_representation_floor": 0.27935162827410664,
+  "initial_score": 1.0010072255414042,
+  "mae_um": 1.8975531915816362
+}

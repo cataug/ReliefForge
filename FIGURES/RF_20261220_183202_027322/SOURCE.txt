@@ -1,0 +1,2 @@
+/home/tahiti/ReliefForge/STATS/FINAL/run_20261220_181831_507245/RF6
+Namespace(root=PosixPath('/home/tahiti/ReliefForge'), log=None, dpi=300, svg=True, only=None)

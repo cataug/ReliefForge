@@ -1,0 +1,39 @@
+[20:11:44] ReliefForge — saved pilot audit; NO TRAINING
+[20:11:44] Pilot: /home/tahiti/ReliefForge/PILOT/validation_f0_20261108_194628_213195
+Output: /home/tahiti/ReliefForge/STATS/pilot_audit_20261108_201144_897079
+[20:11:44] All threshold tuning below uses validation only; it is not an independent test result.
+[20:11:44] micro_mse64/VAL: MAE=4.4340, skill0=0.09%, corr=0.079
+[20:11:44] Largest validation-group errors (descriptive; groups are not removed):
+[20:11:44]   SMT-Funkenerosion-Ra25 [Nickel-plated-steel]: MAE=34.767, zero=34.763, skill0=-0.0%
+[20:11:44]   WX-PVC-Schleifen-HR [PVC]: MAE=10.076, zero=10.090, skill0=0.1%
+[20:11:44]   SEH-Alu-Schleifen [Aluminum]: MAE=2.391, zero=2.376, skill0=-0.6%
+[20:11:44]   Al2O3-Disk-12 [Al2O3]: MAE=1.873, zero=1.906, skill0=1.7%
+[20:11:44]   WX-Alu-Fraesen-HR [Aluminum]: MAE=1.836, zero=1.864, skill0=1.5%
+[20:11:46] Existing environment: torch=2.6.0+cu124; CPU threads=1; batch size=1 for images
+[20:11:47] GPU admission after context: free=3.07 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[20:11:48]   micro_mse64: TRAIN inference 40/133 on cuda
+[20:11:48]   micro_mse64: TRAIN inference 80/133 on cuda
+[20:11:48]   micro_mse64: TRAIN inference 120/133 on cuda
+[20:11:48] micro_mse64/TRAIN: MAE=1.6419, skill0=0.12%, corr=0.059
+[20:11:48] micro_relative_mse64/VAL: MAE=4.4218, skill0=0.36%, corr=0.167
+[20:11:48] Largest validation-group errors (descriptive; groups are not removed):
+[20:11:48]   SMT-Funkenerosion-Ra25 [Nickel-plated-steel]: MAE=34.783, zero=34.763, skill0=-0.1%
+[20:11:48]   WX-PVC-Schleifen-HR [PVC]: MAE=10.036, zero=10.090, skill0=0.5%
+[20:11:48]   SEH-Alu-Schleifen [Aluminum]: MAE=2.393, zero=2.376, skill0=-0.7%
+[20:11:48]   Al2O3-Disk-12 [Al2O3]: MAE=1.884, zero=1.906, skill0=1.1%
+[20:11:48]   WX-Alu-Fraesen-HR [Aluminum]: MAE=1.796, zero=1.864, skill0=3.6%
+[20:11:49] GPU admission after context: free=2.56 GiB, cap=1.00 GiB, reserve=1.5 GiB
+[20:11:49]   micro_relative_mse64: TRAIN inference 40/133 on cuda
+[20:11:49]   micro_relative_mse64: TRAIN inference 80/133 on cuda
+[20:11:49]   micro_relative_mse64: TRAIN inference 120/133 on cuda
+[20:11:50] micro_relative_mse64/TRAIN: MAE=1.6253, skill0=1.13%, corr=0.187
+[20:11:51] [PR] burr: exact pixel ranking across 14 validation images
+[20:11:56]   burr: AP=0.015403, constant AP=0.000294, lift=52.3x
+[20:11:57] [PR] scratch: exact pixel ranking across 14 validation images
+[20:12:02]   scratch: AP=0.019339, constant AP=0.000065, lift=299.5x
+[20:12:05] Groove full-image macro Dice at 0.5: 0.0251
+[20:12:05] Best diagnostic VALIDATION grid: Dice=0.0584, burr t=0.743091, scratch t=1.000000
+[20:12:05]   tuned burr: precision=0.029, recall=0.156, empty-image FP=1.000
+[20:12:05]   tuned scratch: precision=0.000, recall=0.000, empty-image FP=0.000
+[20:12:05] Errors: 0
+OUTPUT: /home/tahiti/ReliefForge/STATS/pilot_audit_20261108_201144_897079

@@ -1,0 +1,12 @@
+Ti6Al4V source measurements
+Victor Moreira, Artur de Vito, Fabrizio Leonardi, Sergio Delijaicov and Rodrigo Magnabosco (2024).
+Surface Roughness and Profile Dataset of Ti6Al4V Textured by Laser Ablation and Spark Erosion
+Mendeley Data, V1. https://doi.org/10.17632/8df2swps9b.1
+Original source https://data.mendeley.com/datasets/8df2swps9b/1
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+Licence https://creativecommons.org/licenses/by/4.0/
+The result images, profiles and masks are derived from the 34 LA maps. The code
+uses the previous ReliefForge track phase detector and physical metadata. Review
+coordinates in reference/sections.csv are private research materials. No public
+licence to redistribute the two human reviews is assumed. The package does not
+redistribute VISION, ZnSe, Micro-Topo, external model weights or Python wheels.

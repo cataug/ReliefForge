@@ -1,0 +1,5 @@
+epsilon,n_feasible,n_pareto,feasible_fraction,minimum_violation,available,basis,rank,lambda,shape_error,geometry_error,coefficient_uncertainty,delta_H,delta_W,delta_A
+0.01,0,0,0.0,5.4557033187760124,False,,,,,,,,,
+0.02,0,0,0.0,2.0525720724481338,False,,,,,,,,,
+0.05,0,0,0.0,0.22102882897925347,False,,,,,,,,,
+0.1,18,8,0.5,0.0,True,polynomial,8.0,0.0,0.06112890180647968,0.04125145437286556,0.02131950824430318,0.07057180152899561,0.011137227901754575,0.0007940070819952267

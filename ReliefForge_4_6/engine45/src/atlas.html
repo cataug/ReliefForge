@@ -1,0 +1,182 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>ReliefForge · Адаптивный выбор базиса</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#17364a;font:15px/1.45 system-ui,Arial,sans-serif}
+main{width:min(1200px,97%);margin:18px auto}h1,h2,p{margin:0}h1{font-size:clamp(21px,3vw,30px);letter-spacing:-.7px}h2{font-size:18px}
+header,nav,.top,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin-bottom:14px}.k{font-size:12px;color:#0c736a;letter-spacing:1.55px;font-weight:700}
+small,.small{font-size:13px;color:#4f6979}nav{background:#17364a;color:white;padding:13px 15px;border-radius:12px;gap:8px}button,select{font:inherit;border:0;border-radius:5px;padding:8px 11px;background:white;color:#193e50;cursor:pointer}select{max-width:100%}#jump{flex:1}
+button:hover{background:#c9e8e1}.panel{margin-top:12px;background:white;padding:18px 22px;border:1px solid #dfe8eb;border-radius:12px}
+#badge{font-size:13px;border-radius:6px;padding:5px 12px;font-weight:bold;background:#e8f4ef;color:#006953}#badge.REVIEW{background:#fff1df;color:#90460b}#badge.UNRESOLVED{color:#5d5a78;background:#efeef6}
+#details,#note{margin-top:6px}#note{color:#91421e;font-weight:550}#note:empty{display:none}
+.grid{display:grid;grid-template-columns:29% 1fr;gap:20px;align-items:center;margin-top:12px}
+#img{width:100%;image-rendering:pixelated;display:block;margin:10px auto 4px;max-height:194px;object-fit:contain}
+svg{width:100%;display:block;overflow:visible}svg text{font:13px system-ui,Arial,sans-serif;fill:#3b596c}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin:5px 0;font-size:13px}.key b:before{content:"";width:20px;height:3px;display:inline-block;background:currentColor;vertical-align:middle;margin-right:5px}
+table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{padding:9px 10px;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}tr{border-bottom:1px solid #e8eff0}th{font-size:12px;color:#526c79;background:#f2f6f7}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}#quality{margin-top:14px;font-size:14px}
+#more{margin-top:8px}.info{margin-top:15px;color:#516777;font-size:13px}.bad{color:#a63634}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.panel{padding:12px}.k{letter-spacing:.8px}#img{max-width:320px}#jump,#filter{width:100%;flex:auto}}
+#compare{background:#e8f2f2;color:#11565c;font-weight:600}#badge.weak{background:#fff1df;color:#90460b}
+#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(161px,1fr));gap:10px;margin-top:12px}
+#stats div{padding:9px 13px;background:#f2f7f7;border-radius:8px}#stats strong{font-size:20px;display:block}
+#stats small{font-size:12px}#stats span{color:#426473;font-size:13px}
+#coeff td:first-child{font-weight:bold}#model{padding-bottom:14px}
+.legend{color:#147b72;display:inline-block;font-weight:600} 
+@media(max-width:620px){#stats{grid-template-columns:1fr 1fr}.row{align-items:flex-start}}
+.pv{display:grid;grid-template-columns:58% 1fr;gap:14px;align-items:center;margin-top:12px}
+#front circle[data-c]{cursor:pointer}#front circle[data-c]:hover{stroke:#172e47;stroke-width:2}
+#axes,#candidate{background:#e8f2f2;color:#17515b;font-weight:600}#candidate{display:block;width:100%;margin:4px 0}
+#fo{font:13px/1.6 monospace;color:#ab4f20;margin:6px 0;overflow-wrap:anywhere}
+#winner{color:#006953;font-weight:700}#pfacts{margin:6px 0 12px}
+@media(max-width:800px){.pv{grid-template-columns:minmax(0,1fr)}.pv svg text{font-size:15px}#compare{max-width:95%}.row label{min-width:0}}
+</style>
+<main><header><div><div class="k">RELIEFFORGE &nbsp; / &nbsp; 4.5 &nbsp; · &nbsp; Ti6Al4V</div><h1>Форма канавки и выбор базиса</h1></div><div class="small">Локальный анализ · измеренные профили и ответы A / B</div></header>
+<nav><select id="filter" aria-label="Группа"></select><button id="prev" title="Назад" aria-label="Назад">←</button><select id="jump" aria-label="Участок"></select><button id="next" title="Вперёд" aria-label="Вперёд">→</button><span id="counter"></span></nav>
+<section class="panel"><div class="top"><h2 id="title"></h2><span id="badge"></span></div>
+<p class="small" id="details"></p><div id="stats"></div><div id="note"></div>
+<div class="grid"><div><strong>Фрагмент карты высот</strong><img alt="Локальные высоты" id="img"><div id="scale" class="small"></div></div>
+<div><div class="key"><b style="color:#244458">Исходная медиана</b><b style="color:#08796f">MOO</b><b style="color:#a75319">Сравнение</b></div>
+<svg id="chart" viewBox="0 0 760 244" role="img" aria-label="Исходная медиана, прямые и края"></svg>
+<p class="small">Сплошные прямые показывают уровень опоры. Пунктир отмечает границы. Пропуски выделены розовым.</p></div></div>
+</section>
+<section class="panel" id="pareto"><div class="row"><h2>Выбор по трём критериям</h2>
+<select id="axes" aria-label="Критерии на графике"><option value="FS">Форма и устойчивость</option><option value="FG">Форма и геометрия</option><option value="GS">Геометрия и устойчивость</option></select></div>
+<div class="pv"><div><svg id="front" viewBox="0 0 640 284" role="img" aria-label="Кандидаты и фронт Парето"></svg>
+<div class="key"><b style="color:#873b82">Выбор MOO</b><b style="color:#00786a">Фронт Парето</b><b style="color:#92a4b0">Доминируемые</b><b style="color:#b85418">Для сравнения</b></div></div>
+<div><div id="winner"></div><p id="pfacts" class="small"></p>
+<label class="small" for="candidate">Сравнить с вариантом из 54</label>
+<select id="candidate"></select><div id="fo"></div>
+<p class="small">Нажмите точку или выберите комбинацию. Оранжевый профиль появится на графике глубины. По обеим осям меньшее значение лучше. Принадлежность к фронту учитывает все три критерия.</p></div></div></section>
+<section class="panel" id="model"><div class="row"><h2>Глубина и разброс повторных построений</h2><label>Сравнить с &nbsp;<select id="compare"></select></label></div>
+<div class="key"><b style="color:#08796f">MOO</b><b style="color:#a75319" id="label"></b><b style="color:#65b5ab">5–95-й процентили</b></div>
+<svg id="curve" role="img" viewBox="0 0 760 213" aria-label="Глубина в мкм" style="max-width:925px;margin:auto"></svg>
+<div id="caption" class="small"></div>
+<div style="overflow:auto;margin-top:12px"><table><thead><tr><th>Источник</th><th>Ширина</th><th>Глубина</th><th>Площадь</th><th>c₁</th><th>c₂</th><th>c₃</th><th>c₄</th><th>c₅</th></tr></thead><tbody id="coeff"></tbody></table></div>
+<p class="small" style="padding-top:10px">Линейные величины и коэффициенты в мкм, площадь в мкм². Для методов в другом базисе показана проекция на один неотрицательный сплайн. Сравнение за пределами собственной впадины использует нулевую глубину.</p>
+<div id="quality"></div></section>
+<div class="info">Внутренний просмотр для организатора. Оценки A и B есть только в первой серии. Повторные построения отражают разброс вдоль измеренного участка при известной оси. Они не подтверждают абсолютную точность глубины или объём снятого металла. Карты Ti6Al4V V1 — Moreira et al., 2024, DOI 10.17632/8df2swps9b.1, CC BY 4.0. Фрагменты ориентированы вдоль дорожки и окрашены для просмотра.</div></main>
+<script>
+"use strict";
+const rows=/*RECORDS*/;
+const $=id=>document.getElementById(id);
+const fmt=(v,n=2)=>v==null?"—":Number(v).toFixed(n).replace(".",",");
+const words={absent:"нет впадины",ambiguous:"неоднозначно",missing:"нехватка данных",groove:"измеримо",ok:"измеримо",central_dropout:"Пропуски в центре",missing_shoulders:"Недостаточно опор",no_resolved_depression:"Недостаточная глубина",no_two_edges:"Нет двух краёв",too_narrow:"Ширина менее 9 мкм",off_axis:"В стороне от оси",missing_inside:"Пропуски внутри"};
+const groups=[["Все участки",r=>true],["Измеримые",r=>r.curves],["Сдвиг границ",r=>r.s.left_shift||r.s.right_shift],["Край диапазона поиска",r=>r.s.edge_limit],["Успешность ниже 80%",r=>r.s.weak],["С ручной разметкой",r=>r.wave],["Без измерения",r=>!r.curves],["Резервный метод",r=>r.s.fallback],["Без штрафа",r=>r.s.penalty===0&&!r.s.fallback]];
+let list=[],index=0,selection="bern6_positive";
+function plot(node, low, high, xmin,xmax,height,depth){
+ const y0=27, y1=height-34, x=v=>65+(v-xmin)/(xmax-xmin)*670, y=v=>depth?y0+(v-low)/(high-low)*(y1-y0):y1-(v-low)/(high-low)*(y1-y0);
+ let svg='';
+ const seg=(x1,y1,x2,y2,c,w=1,dash='')=>svg+='<line x1="'+x1+'" x2="'+x2+'" y1="'+y1+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+dash+'"/>';
+ const str=(xx,yy,s,align='middle')=>svg+='<text x="'+xx+'" y="'+yy+'" text-anchor="'+align+'">'+s+'</text>';
+ for(let k=0;k<=4;k++){let v=low+(high-low)*k/4;seg(65,y(v),735,y(v),'#dbe6e8');str(58,y(v)+4,fmt(v,high-low>40?0:1),'end')}
+ let t=depth?Array.from({length:5},(_,i)=>xmin+(xmax-xmin)*i/4):[-120,-80,-40,0,40,80,120];
+ t.forEach(v=>{seg(x(v),y0,x(v),y1,(!v?'#b8cbd1':'#edf1f3'));str(x(v),y1+16,fmt(v,depth?1:0))});
+ str(4,14,depth?"Глубина, мкм":"Высота, мкм",'start');str(400,height-1,"Расстояние от оси, мкм");
+ const trace=(xx,yy,c,w)=>{let path='',pen=false;
+ xx.forEach((v,i)=>{if(yy[i]==null){pen=false;seg(x(v),y0,x(v),y1,"#fde1e7",5);return}
+ path+=(pen?'L':'M')+x(v)+','+y(yy[i])+' ';pen=true});
+ svg+='<path d="'+path+'" fill="none" stroke="'+c+'" stroke-width="'+w+'"/>'};
+ const mark=(v,c,position)=>{let p=position===0?v.anchor_left_um:v.anchor_right_um;let f=t=>v.ref_intercept_um+v.ref_slope*t;
+ if(position===0)seg(x(v.anchor_left_um),y(f(v.anchor_left_um)),x(v.anchor_right_um),y(f(v.anchor_right_um)),c,1.9);
+ if(v.anchor_left_um!=null)svg+='<circle cx="'+x(p)+'" cy="'+y(f(p))+'" r="3.7" fill="'+c+'"/>'};
+ const edge=(v,c)=>{if(v.left_um!=null)[v.left_um,v.right_um].forEach(t=>seg(x(t),y0,x(t),y1,c,1.6,"4 3"))};
+ const band=(xx,lo,hi)=>{let p=xx.map((t,i)=>x(t)+','+y(hi[i])).concat(xx.map((t,i)=>x(t)+','+y(lo[i])).reverse()).join(' ');svg+='<polygon points="'+p+'" fill="#8ed0c8" opacity=".6"/>'};
+ return {trace, mark, edge, band, auto:(v,c)=>{if(v.ref_intercept_um!=null)seg(x(-126),y(v.ref_intercept_um-v.ref_slope*126),x(126),y(v.ref_intercept_um+v.ref_slope*126),c,1.6)},finish:()=>$(node).innerHTML=svg};
+}
+const titles={F:"Форма",G:"Геометрия",S:"Расхождение коэффициентов"};
+const geomTitle={base:"исходные границы и опора",mid:"средние границы и опора",joint:"совместная оценка"};
+function basisSummary(q){
+  return (q.basis.startsWith('ber')?'Бернштейн':'B-сплайн')+' · '+q.basis.slice(-1)+' ампл. · λ = '+fmt(q.penalty,1);
+}
+function scatter(r){
+ const s=r.s, q=r.candidates, axes=$('axes').value, A=axes[0],B=axes[1];
+ const data=q.filter(d=>d.eligible);
+ const selected=q.find(d=>d.selected);
+ $('winner').textContent=(s.fallback?'Резерв · ':'MOO · ')+basisSummary(s);
+ $('pfacts').textContent=geomTitle[s.geometry]+'  /  делений '+s.cv_splits+' из 10  /  '+s.front_size+' на фронте из '+s.n_valid_configs+' допустимых. '+(s.fallback?'Мало внутренних данных.':'Гиперобъём '+fmt(s.hypervolume,4)+'.');
+ const test=q.find(d=>d.configuration===selection);
+ const inspect=test||selected;
+ $('candidate').replaceChildren(new Option('Обычное сравнение с методом',''),...q.map(t=>new Option((t.selected?'★ ':t.front?'• ':t.eligible?'':'× ')+t.configuration,t.configuration)));
+ $('candidate').value=test?test.configuration:'';
+ $('fo').textContent=inspect.configuration+' · '+(inspect.eligible?'F '+fmt(inspect.F,5)+'    G '+fmt(inspect.G,5)+'    S '+fmt(inspect.S,5):'вне отбора');
+ if(!data.length){$('front').innerHTML='<text x="50" y="135">Резервная оценка. Фронт не рассчитывался.</text>';return}
+ const range=k=>{let v=data.map(d=>d[k]),l=Math.min(...v),u=Math.max(...v),h=Math.max(0.000005,(u-l)*.06);return [Math.max(0,l-h),u+h]};
+ const [a,b]=range(A),[d,e]=range(B);
+ const x=t=>80+520*(t-a)/(b-a), y=t=>231-192*(t-d)/(e-d);
+ let svg='<text x="25" y="16">'+titles[B]+'</text><text x="340" y="281" text-anchor="middle">'+titles[A]+'</text>';
+ for(let v=0;v<=4;v++){
+    let xx=a+(b-a)*v/4, yy=d+(e-d)*v/4;
+    svg+='<path d="M'+x(xx)+' 39 V231 M80 '+y(yy)+' H600" stroke="#dfebef" fill="none"/>';
+    svg+='<text x="'+x(xx)+'" y="253" text-anchor="middle">'+fmt(xx,5)+'</text>';
+    svg+='<text x="71" y="'+(y(yy)+4)+'" text-anchor="end">'+fmt(yy,5)+'</text>';
+ }
+ for(let t of data.sort((a,b)=>(a.front+a.selected)-(b.front+b.selected))){
+    svg+='<circle data-c="'+t.configuration+'" cx="'+x(t[A])+'" cy="'+y(t[B])+'" r="'+(t.selected?7:t.front?5:3.9)+'" stroke="white" fill="'+(t.selected?'#873b82':t.front?'#00786a':'#a3b4be')+'"><title>'+t.configuration+' · F '+fmt(t.F,6)+' · G '+fmt(t.G,6)+' · S '+fmt(t.S,6)+'</title></circle>';
+ }
+ if(test&&test.eligible)svg+='<circle cx="'+x(test[A])+'" cy="'+y(test[B])+'" r="9" stroke="#b85418" stroke-width="2.3" fill="none" pointer-events="none"/>';
+ $('front').innerHTML=svg;
+}
+$('axes').onchange=()=>scatter(list[index]);
+$('candidate').onchange=e=>{selection=e.target.value||'bern6_positive';draw()};
+$('front').onclick=e=>{if(e.target.dataset.c){selection=e.target.dataset.c;draw()}};
+
+function draw(){
+ const r=list[index],s=r.s;
+ $('jump').selectedIndex=index;$('counter').textContent=(index+1)+' / '+list.length;
+ $('title').textContent=r.id;$('badge').textContent=r.curves?s.n_valid+' из '+s.draws+' повторов приняты':words[s.reason];
+ $('badge').className=!r.curves?'UNRESOLVED':s.weak?'weak':'';
+ $('details').textContent='Карта '+s.map_id+' · '+(s.axis=='V'?'вертикальная':'горизонтальная')+' дорожка · ось '+fmt(s.axis_um)+' мкм · сечений для медианы '+s.n_transects+' · контроль 4.3 — '+s.qc43;
+ $('img').src='data:image/png;base64,'+r.img.png;
+ $('scale').textContent='Синий → жёлтый от '+fmt(r.img.lo,1)+' до '+fmt(r.img.hi,1)+' мкм (2–98-й процентили). Пропуски розовые. Ось x от '+fmt(r.img.extent[0],0)+' до '+fmt(r.img.extent[1],0)+' мкм.';
+ $('model').hidden=$('pareto').hidden=!r.curves;
+ let zz=r.z.filter(v=>v!=null);
+ let msg=[];
+ if(r.wave)msg.push('A — '+words[r.wave.A]+', B — '+words[r.wave.B]);
+ if(r.manual.some(m=>m.derived_status==='DEGENERATE'))msg.push('Нулевая расчётная глубина в ручной разметке');
+ if(s.weak)msg.push('Менее 80% повторных построений дали оценку');
+ if(s.fallback)msg.push('Резервный полином Бернштейна. Недостаточно внутренних делений');
+ if(s.edge_limit)msg.push('Выбрана крайняя позиция поиска');
+ $('note').textContent=msg.join('  ·  ');
+ let names={left_um:'Левый край',right_um:'Правый край',ref_intercept_um:'Опора при x = 0',width_um:'Ширина',depth_um:'Глубина',area_um2:'Площадь'};
+ $('stats').innerHTML=r.curves?Object.entries(names).map(([k,name])=>'<div><small>'+name+(k=='area_um2'?', мкм²':', мкм')+'</small><strong>'+fmt(s[k])+'</strong><span>['+fmt(s['lo_'+k])+' … '+fmt(s['hi_'+k])+']</span></div>').join(''):'';
+ let pred,alt,selectedGrid;
+ if(r.curves){
+ scatter(r);
+ const items=Object.keys(r.curves).filter(x=>x!=='moo');
+ selectedGrid=r.candidates.find(d=>d.configuration===selection);
+ if(selectedGrid)items.push(selection);
+ $('compare').replaceChildren(...items.map(k=>new Option(k,k)));
+ $('compare').value=items.includes(selection)?selection:'bern6_positive';
+ pred=r.curves.moo;alt=selectedGrid?selectedGrid.profile:r.curves[$('compare').value];
+ [pred,alt].forEach(v=>zz.push(v.ref_intercept_um+126*v.ref_slope,v.ref_intercept_um-126*v.ref_slope));
+ }
+ if(!zz.length)zz=[0,1];
+ let u=Math.min(...zz),v=Math.max(...zz),pad=Math.max(.1,(v-u)*.1);
+ let ch=plot('chart',u-pad,v+pad,-128,128,244,false);
+ ch.trace(r.x,r.z,'#244458',1.8);
+ if(r.curves){
+ ch.auto(alt,'#a75319');ch.edge(alt,'#a75319');ch.auto(pred,'#08796f');ch.edge(pred,'#08796f');
+ const lab=$('compare').value;$('label').textContent=lab;
+ let lo=Math.min(0,...alt.y),hi=Math.max(.05,...r.hi,...pred.y,...alt.y);
+ let cc=plot('curve',lo,hi*1.04,-87,87,213,true);
+ const xx=r.hi.map((v,i)=>-87+.5*i);
+ cc.band(xx,r.lo,r.hi);cc.trace(selectedGrid?[ -87,...alt.y.map((v,i)=>alt.left_um+alt.width_um*i/100),87 ]:xx,selectedGrid?[0,...alt.y,0]:alt.y,'#a75319',1.9);cc.trace(xx,pred.y,'#08796f',2.4);cc.finish();
+ $('caption').textContent='Интервалы 5–95% условны по выбранной конфигурации. В повторах переоцениваются края, опора и амплитуды. Коэффициенты таблицы приведены к одному базису.';
+ const fields=['width_um','depth_um','area_um2','c1_um','c2_um','c3_um','c4_um','c5_um'];
+ function row(label,d,prefix,color){return '<tr><td style="color:'+color+'">'+label+'</td>'+fields.map(k=>'<td>'+fmt(d[prefix+k])+'</td>').join('')+'</tr>'}
+ $('coeff').innerHTML=row('MOO',s,'','#08796f')+row('5-й процентиль',s,'lo_','#52777a')+row('95-й процентиль',s,'hi_','#52777a')+row(lab,alt,'','#a75319')+r.manual.map(o=>row('Разметка '+o.reviewer,o,'','#634c84')).join('');
+ $('quality').textContent='Сдвиг левого и правого края в шагах сетки  ·  '+s.left_shift+' и '+s.right_shift+'   |   Наклон опоры '+fmt(s.ref_slope,5)+'   |   Собственные амплитуды, мкм  ·  '+s.native.map(v=>fmt(v)).join('  ·  ');
+ }
+ ch.finish();
+}
+function group(){list=rows.filter(groups[$('filter').selectedIndex][1]);index=0;$('jump').replaceChildren(...list.map(r=>new Option(r.id+'  ·  '+(r.curves?'есть оценка':'без оценки'),r.id)));draw()}
+groups.forEach(([a,b])=>$('filter').add(new Option(a+' ('+rows.filter(b).length+')',a)));
+$('filter').onchange=group;$('jump').onchange=()=>{index=$('jump').selectedIndex;draw()};
+$('compare').onchange=()=>{selection=$('compare').value;draw()};
+function move(n){index=(list.length+index+n)%list.length;draw()}
+$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);
+document.addEventListener('keydown',e=>{if(e.target.tagName!=='SELECT'&&['ArrowRight','ArrowLeft'].includes(e.key))move(e.key==='ArrowRight'?1:-1)});
+group();
+</script></html>

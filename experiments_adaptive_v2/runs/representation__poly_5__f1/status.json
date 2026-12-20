@@ -1,0 +1,21 @@
+{
+  "job": {
+    "id": "representation__poly_5__f1",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "poly:5",
+    "fold": 1,
+    "seed": 42,
+    "signature": "834bc04e875ad45d494b8967a57bca79be66f545896f28a68f8e1c3a09c72b03"
+  },
+  "signature": "834bc04e875ad45d494b8967a57bca79be66f545896f28a68f8e1c3a09c72b03",
+  "status": "DONE",
+  "pid": 798941,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072395.0705793,
+  "nice": 19,
+  "model_fits": 1,
+  "smoothing": 0.0,
+  "task": "measured_profile_reconstruction_not_prediction"
+}

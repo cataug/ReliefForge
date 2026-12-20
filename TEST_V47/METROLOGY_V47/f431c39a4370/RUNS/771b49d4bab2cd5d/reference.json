@@ -1,0 +1,13 @@
+{
+  "H": 12.00622471500886,
+  "W": 53.355708653387644,
+  "A": 384.34905953541454,
+  "centroid": -0.022171292595782283,
+  "left": -26.85014688380297,
+  "right": 26.505561769584673,
+  "width_threshold": 0.6003112357504431,
+  "n_points": 151,
+  "block_length": 8,
+  "source": "/home/tahiti/ReliefForge/TEST_V47/PROFILES/quartic.csv",
+  "profile_id": "771b49d4bab2cd5d"
+}

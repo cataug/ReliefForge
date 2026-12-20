@@ -1,0 +1,26 @@
+{
+  "total": 60,
+  "done": 22,
+  "failed": [
+    "synthetic_DeepLabV3Plus_0",
+    "vision_DeepLabV3Plus_0",
+    "synthetic_dinov2_0",
+    "vision_dinov2_0",
+    "synthetic_dinov3_0",
+    "vision_dinov3_0",
+    "synthetic_DeepLabV3Plus_1",
+    "vision_DeepLabV3Plus_1"
+  ],
+  "active": {
+    "synthetic_UnetPlusPlus_1": 3501149,
+    "vision_UnetPlusPlus_1": 3501183,
+    "synthetic_segformer2_1": 3501609,
+    "vision_segformer2_1": 3501644,
+    "synthetic_convnext_1": 3501981,
+    "vision_convnext_1": 3502212
+  },
+  "queued": 24,
+  "cpu_percent": 86.7,
+  "ram_available_gib": 47.58,
+  "elapsed_min": 112.74
+}

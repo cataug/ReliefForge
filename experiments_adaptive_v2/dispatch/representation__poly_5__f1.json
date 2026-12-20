@@ -1,0 +1,17 @@
+{
+  "work": "/home/tahiti/ReliefForge/experiments_adaptive_v2",
+  "job": {
+    "id": "representation__poly_5__f1",
+    "block": "representation",
+    "dataset": "micro",
+    "model": "poly:5",
+    "fold": 1,
+    "seed": 42,
+    "signature": "834bc04e875ad45d494b8967a57bca79be66f545896f28a68f8e1c3a09c72b03"
+  },
+  "device": "cpu",
+  "threads": 1,
+  "gpu_start_mib": 8192.0,
+  "gpu_reserve_mib": 4096.0,
+  "gpu_limit_mib": 12288.0
+}

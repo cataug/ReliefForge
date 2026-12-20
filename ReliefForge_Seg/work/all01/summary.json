@@ -1,0 +1,26 @@
+{
+  "total": 437,
+  "counts": {
+    "ti": 34,
+    "micro": 304,
+    "znse": 0,
+    "vision": 99
+  },
+  "ti_specimens": 17,
+  "ti_profiles": 2700,
+  "independent_groove_masks": 0,
+  "ti_empty": 0,
+  "ti_unobserved": 488185,
+  "notes": [
+    "Micro: filenames and equal dimensions are not registration or group evidence. Supply seg_inputs.csv to enable training.",
+    "VISION: 99 COCO images, classes s_burr/s_scratch, inference never scored",
+    "VISION duplicate image hashes spanning splits: 0. Overlap train/val will block training."
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "pillow": "11.3.0"
+  }
+}

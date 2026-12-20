@@ -1,0 +1,20 @@
+34 maps / 17 specimens / 9 methods / all 54 reader metrics verified
+                 interval_iou  edge_mae_um  width_ae_um  recall    FPR
+method                                                                
+otsu                   0.6883       8.8060      17.2694  0.9524  1.000
+mask                   0.6549       2.7183       4.6143  0.7143  0.750
+no_longitudinal        0.5946       4.8655       9.0001  0.7143  0.750
+unet                   0.5883       9.9300      19.2021  0.8571  1.000
+geo                    0.5764      11.4513      22.3269  0.8571  1.000
+adaptive               0.5552       7.4012      14.1856  0.9048  1.000
+watershed              0.4968       6.2589      11.0103  0.7619  0.750
+frangi                 0.4716       9.0833      17.9422  0.9048  1.000
+no_grid                0.3984       9.6798      18.9484  0.8571  0.875
+Status agreement 0.9118, Cohen kappa 0.8452
+control       metric  sections  specimens      RF  baseline     diff       lo      hi       p  holm24
+   otsu interval_iou        21         12 0.65491   0.68829 -0.03339 -0.19175 0.12036 0.69482     1.0
+   otsu  edge_mae_um        14          9 2.74116   4.18026 -1.43910 -3.17516 0.18280 0.16016     1.0
+   otsu  width_ae_um        14          9 4.65996   8.13207 -3.47211 -7.21823 0.18262 0.12109     1.0
+Holm < .05: []
+Quartic sensitivity skipped: need aligned raw profiles and reference edges via --profiles.
+Exploratory paired two-sided exact sign flips of specimen differences, Holm across 24 tests. Percentile cluster bootstrap 50000, seed 42. IoU includes misses. Edge/width require joint detection. No 2D reference masks.

@@ -1,0 +1,5 @@
+epsilon,n_feasible,n_pareto,feasible_fraction,minimum_violation,available
+0.01,0,0,0.0,5.151058086269314,False
+0.02,0,0,0.0,2.5661837953808346,False
+0.05,0,0,0.0,1.6418829592402377,False
+0.1,0,0,0.0,1.4928861955365171,False

@@ -1,0 +1,31 @@
+{
+  "selftest": {
+    "status": "PASS",
+    "nnls_cases": 256,
+    "MOO": {
+      "status": "PASS",
+      "basis_nnls": 234,
+      "max_nnls_error": 5.357381205328693e-13,
+      "splits_checked": 40,
+      "analytic_volume": 0.16666666666666669,
+      "pareto_conflict": true
+    },
+    "max_solver_difference": 1.1102230246251565e-16,
+    "synthetic_cmae_um": 0.017072012349378295,
+    "synthetic_width_um": 60.0,
+    "synthetic_datum_um": 7.997140886853201,
+    "flat_rejected": true,
+    "dropout_rejected": true,
+    "vertical_translation": true
+  },
+  "preflight": {
+    "status": "PASS",
+    "id": "LA-09_ii_V1s1",
+    "boot": 128,
+    "joint_accepted": 128,
+    "selection": "base_ber5_3",
+    "cv_splits": 10,
+    "seconds": 0.513674043584615,
+    "peak_MiB": 105.83
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "cfg": {
+    "version": "1.0",
+    "models": [
+      "unet",
+      "geo"
+    ],
+    "scheme": "group",
+    "domains": [
+      "ti"
+    ],
+    "held": null,
+    "mode": "height",
+    "steps": 50,
+    "lr": 0.0006,
+    "batch": 2,
+    "tile": 128,
+    "weak": true,
+    "seed": 46,
+    "device": "cuda",
+    "torch": "2.6.0+cu124",
+    "environment": {
+      "python": "3.12.3",
+      "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+      "numpy": "1.26.4",
+      "scipy": "1.14.1",
+      "pillow": "11.3.0"
+    },
+    "n": 1,
+    "tasks": [
+      "groove"
+    ],
+    "code": "18e9b16c082d35db26d26ed9e26175378fac06457487e9ce07e759409f63644c",
+    "input": "5aa0a664c64cb8f20aa7e07432c049f5c05d908cf3b88ee297a58a656b8e808c",
+    "labels": null,
+    "folds": 5,
+    "which": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": "geo",
+    "fold": 4
+  },
+  "splits": {
+    "train": [
+      "LA-04_i",
+      "LA-04_ii",
+      "LA-05_i",
+      "LA-05_ii",
+      "LA-06_i",
+      "LA-06_ii",
+      "LA-07_i",
+      "LA-07_ii",
+      "LA-08_i",
+      "LA-08_ii",
+      "LA-09_i",
+      "LA-09_ii",
+      "LA-10_i",
+      "LA-10_ii",
+      "LA-11_i",
+      "LA-11_ii",
+      "LA-13_i",
+      "LA-13_ii",
+      "LA-16_i",
+      "LA-16_ii"
+    ],
+    "val": [
+      "LA-02_i",
+      "LA-02_ii",
+      "LA-12_i",
+      "LA-12_ii",
+      "LA-15_i",
+      "LA-15_ii",
+      "LA-17_i",
+      "LA-17_ii"
+    ],
+    "test": [
+      "LA-01_i",
+      "LA-01_ii",
+      "LA-03_i",
+      "LA-03_ii",
+      "LA-14_i",
+      "LA-14_ii"
+    ]
+  }
+}

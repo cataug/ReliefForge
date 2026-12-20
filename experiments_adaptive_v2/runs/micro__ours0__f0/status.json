@@ -1,0 +1,40 @@
+{
+  "job": {
+    "id": "micro__ours0__f0",
+    "block": "micro",
+    "dataset": "micro",
+    "model": "ours0",
+    "fold": 0,
+    "seed": 42,
+    "signature": "2b5b19b9f04cb6a0b486825590fda4fc6653d4274536817d189080a12749b8b7"
+  },
+  "signature": "2b5b19b9f04cb6a0b486825590fda4fc6653d4274536817d189080a12749b8b7",
+  "status": "DONE",
+  "pid": 939346,
+  "device": "cuda",
+  "runtime_threads": 2,
+  "started": 1794115189.6013815,
+  "nice": 19,
+  "parameters": 488722,
+  "trainable": 488722,
+  "seconds": 6337.5722987651825,
+  "latency_ms": 1.1437897410360165,
+  "peak_gpu_mib": 357.18994140625,
+  "model_fits": 1,
+  "scale_um": 1.522680401802063,
+  "best_val": 4.433998754391304,
+  "device_history": [
+    {
+      "device": "cpu",
+      "start_epoch": 0,
+      "cpu_threads": 1,
+      "amp": false
+    },
+    {
+      "device": "cuda",
+      "start_epoch": 23,
+      "cpu_threads": 2,
+      "amp": true
+    }
+  ]
+}

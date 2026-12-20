@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__gpr__f2",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "gpr",
+    "fold": 2,
+    "seed": 42,
+    "signature": "064da1280c497c5364c928f4287b6207d1da251ef603178e5e86d8fc99c0fb2f"
+  },
+  "signature": "064da1280c497c5364c928f4287b6207d1da251ef603178e5e86d8fc99c0fb2f",
+  "status": "DONE",
+  "pid": 834596,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072496.6091454,
+  "nice": 19,
+  "seconds": 0.06154775619506836,
+  "model_fits": 1,
+  "scale_um": 4.836913108825684,
+  "training_groups": 9,
+  "uncertainty_type": "GPR_plus_training_residual"
+}

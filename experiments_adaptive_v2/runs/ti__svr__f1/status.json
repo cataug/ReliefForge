@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__svr__f1",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "svr",
+    "fold": 1,
+    "seed": 42,
+    "signature": "ea9ea33caf63123e2f0dbbda1b1dc5270e167953d414e106611484485cd2fd00"
+  },
+  "signature": "ea9ea33caf63123e2f0dbbda1b1dc5270e167953d414e106611484485cd2fd00",
+  "status": "DONE",
+  "pid": 823481,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072451.0696642,
+  "nice": 19,
+  "seconds": 0.07124781608581543,
+  "model_fits": 3,
+  "scale_um": 8.837528228759766,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

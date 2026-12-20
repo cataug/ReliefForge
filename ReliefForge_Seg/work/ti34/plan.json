@@ -1,0 +1,358 @@
+{
+  "version": "1.0",
+  "records": [
+    {
+      "domain": "ti",
+      "id": "LA-01_i",
+      "group": "LA-01",
+      "family": "15_60_500",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-01_i.sur"
+      ],
+      "source_sha": "d5a3fadf6c215cba646ee510e6cabd33f1dc59a4aca607411bd203d276b08006"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-01_ii",
+      "group": "LA-01",
+      "family": "15_60_500",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-01_ii.sur"
+      ],
+      "source_sha": "df8db020d89e1a69d324a5c83a4d7294f02954020c4c51e831b00d0a70fa3e97"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-02_i",
+      "group": "LA-02",
+      "family": "15_60_500",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-02_i.sur"
+      ],
+      "source_sha": "32c2dd11131424ac4e7daa05973c85d8b82c1be929bedea7120ec82074d6497c"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-02_ii",
+      "group": "LA-02",
+      "family": "15_60_500",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-02_ii.sur"
+      ],
+      "source_sha": "3ae3ba6e04200de998bf763da8fb129c6ee0dd9c724b9623cbb4b951adea662a"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-03_i",
+      "group": "LA-03",
+      "family": "15_60_500",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-03_i.sur"
+      ],
+      "source_sha": "d3cfec781cce9377580c1cf88d7541792a53ad4400e23a2a6c4ffd7c2180cafe"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-03_ii",
+      "group": "LA-03",
+      "family": "15_60_500",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-03_ii.sur"
+      ],
+      "source_sha": "f89f5b9f5bef3e077f5e5597db48176273dc8d1c42a2e327d12d9309d15a1f5c"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-04_i",
+      "group": "LA-04",
+      "family": "15_30_20",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-04_i.sur"
+      ],
+      "source_sha": "cea9530679af4cd46ba64f006e22dfeab7e2c636fae3b53bd990aec8a5caed6f"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-04_ii",
+      "group": "LA-04",
+      "family": "15_30_20",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-04_ii.sur"
+      ],
+      "source_sha": "e65a7eb3bd8c97b7f861794d7934e249249ca4d216260274792fbb83222d0b24"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-05_i",
+      "group": "LA-05",
+      "family": "15_30_20",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-05_i.sur"
+      ],
+      "source_sha": "4170a967dad09752879aaf6ae4aba3e922c67d4e3d5ff44ab79a16530e522141"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-05_ii",
+      "group": "LA-05",
+      "family": "15_30_20",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-05_ii.sur"
+      ],
+      "source_sha": "5af504bd407f57a2d6501f01cd01c970ec881eb337fc45f352fda9a2a5032e53"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-06_i",
+      "group": "LA-06",
+      "family": "15_60_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-06_i.sur"
+      ],
+      "source_sha": "150d99da9ae5f55cf8518f6d3fe0be4bbb7cd0e2943a13b5fbcdea631dc3981c"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-06_ii",
+      "group": "LA-06",
+      "family": "15_60_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-06_ii.sur"
+      ],
+      "source_sha": "df7d579925fddb26a4a05affa8de2a7195505e42957c0dbcc1e5ac9228fa078c"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-07_i",
+      "group": "LA-07",
+      "family": "15_60_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-07_i.sur"
+      ],
+      "source_sha": "3a72cd7841f2c40de267dc95eda064784dfb876266c92176a9c69495e20201b4"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-07_ii",
+      "group": "LA-07",
+      "family": "15_60_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-07_ii.sur"
+      ],
+      "source_sha": "e9425289d9ef6e344f155067a749fe515d8161be2e9930a793a56140435d3b86"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-08_i",
+      "group": "LA-08",
+      "family": "21_50_750",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-08_i.sur"
+      ],
+      "source_sha": "79a95645814e0c013d50a82a0641bb3eab4dc8e8c5dc716fda4254413d0ff5ef"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-08_ii",
+      "group": "LA-08",
+      "family": "21_50_750",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-08_ii.sur"
+      ],
+      "source_sha": "10bb7c5521f582173fe1948542ab91709340cde6be71bf66ebc38a3e635648c9"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-09_i",
+      "group": "LA-09",
+      "family": "21_50_750",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-09_i.sur"
+      ],
+      "source_sha": "3735ca73bed8243ab843e9e525575de51904312e6031ed0e642778957e9667c6"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-09_ii",
+      "group": "LA-09",
+      "family": "21_50_750",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-09_ii.sur"
+      ],
+      "source_sha": "1d2fedf09f646992d0f6f0433f65fc0050b2161aec04de7ffb9529bd761b04e1"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-10_i",
+      "group": "LA-10",
+      "family": "21_50_750",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-10_i.sur"
+      ],
+      "source_sha": "d6a6220c372495f7d8202e9ae849d487f13f4537bbe2f2c5f8754eb1f6b701e6"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-10_ii",
+      "group": "LA-10",
+      "family": "21_50_750",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-10_ii.sur"
+      ],
+      "source_sha": "3de24c92aa6e642e76205a12380e0da8ea7dbded82c06c53a3ab59b2d770dbcb"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-11_i",
+      "group": "LA-11",
+      "family": "21_30_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-11_i.sur"
+      ],
+      "source_sha": "82d83c243b145350e646bf492d2457f72bb394aa29b891ed3087e211086bcb62"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-11_ii",
+      "group": "LA-11",
+      "family": "21_30_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-11_ii.sur"
+      ],
+      "source_sha": "15017d2bf66371184e460faa2662bb6d1d3f7e44616fbe3e66911412d2235e33"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-12_i",
+      "group": "LA-12",
+      "family": "21_30_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-12_i.sur"
+      ],
+      "source_sha": "12fcf10a3f0626cafded119f45b8adf2b6f72718f2960c0b09977c70de75b2e9"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-12_ii",
+      "group": "LA-12",
+      "family": "21_30_250",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-12_ii.sur"
+      ],
+      "source_sha": "74bd3b575dd85e643b49c403af1a8307af4d83f22436db6742df2717c9478f0e"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-13_i",
+      "group": "LA-13",
+      "family": "30_30_1000",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-13_i.sur"
+      ],
+      "source_sha": "fd390de9f96538bbc76e1d6dfa71234ad3593a2186ac5000c10da1968488095c"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-13_ii",
+      "group": "LA-13",
+      "family": "30_30_1000",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-13_ii.sur"
+      ],
+      "source_sha": "01c027c66ae0eed0ed0da4e47c60f3a74ffe9263de047c562c21f863d5d1eddc"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-14_i",
+      "group": "LA-14",
+      "family": "30_30_1000",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-14_i.sur"
+      ],
+      "source_sha": "acbfc3ba2f0c18d952c68ad754d09771e20020ec3779241636943bc0da890999"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-14_ii",
+      "group": "LA-14",
+      "family": "30_30_1000",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-14_ii.sur"
+      ],
+      "source_sha": "05abe88e60ccd71980ce63a1e54f6916fb8ca5022fe47172496de4efb2f2ab5b"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-15_i",
+      "group": "LA-15",
+      "family": "30_30_1000",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-15_i.sur"
+      ],
+      "source_sha": "1b50a6a01d94a220710c834ada275541a7287a07b747afd0c04d6161ad52e264"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-15_ii",
+      "group": "LA-15",
+      "family": "30_30_1000",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-15_ii.sur"
+      ],
+      "source_sha": "7aa1d095d31c9e6ca2b9e3318653cca02cf2184ae73c9c507d6b44c1d91fc64a"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-16_i",
+      "group": "LA-16",
+      "family": "30_30_30",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-16_i.sur"
+      ],
+      "source_sha": "e311dfb2d62cad7d913eee328d561e7f0cac50931b9a48a44ce92146451bbad2"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-16_ii",
+      "group": "LA-16",
+      "family": "30_30_30",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-16_ii.sur"
+      ],
+      "source_sha": "f10b0faf01f2d2da555bffd5efacc072ca7a4c4eff3ceb272e4a4ca9f4275236"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-17_i",
+      "group": "LA-17",
+      "family": "30_30_30",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-17_i.sur"
+      ],
+      "source_sha": "04d78129bc478c43ca7484944c692d362b403f3322bbc96d555f8ee2cb11b9bd"
+    },
+    {
+      "domain": "ti",
+      "id": "LA-17_ii",
+      "group": "LA-17",
+      "family": "30_30_30",
+      "sur": [
+        "/home/tahiti/ReliefForge/Ti6Al4V/Surfaces/sur/LA-17_ii.sur"
+      ],
+      "source_sha": "9140f93e3f4951cb517b1d17d8ded39c88d87f108610fa8228e0f160df53745f"
+    }
+  ],
+  "vision": null,
+  "vision_sha": null,
+  "limit": 0,
+  "include_inference": false,
+  "labels": null,
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "pillow": "11.3.0"
+  },
+  "source": "18e9b16c082d35db26d26ed9e26175378fac06457487e9ce07e759409f63644c"
+}

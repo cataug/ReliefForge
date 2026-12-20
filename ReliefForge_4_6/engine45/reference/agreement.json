@@ -1,0 +1,227 @@
+{
+  "human_4class": {
+    "n": 34,
+    "observed": 0.9117647058823529,
+    "kappa": 0.8452200303490136,
+    "rows_first_columns_second": {
+      "groove": {
+        "groove": 21,
+        "absent": 0,
+        "missing": 0,
+        "ambiguous": 0
+      },
+      "absent": {
+        "groove": 0,
+        "absent": 3,
+        "missing": 0,
+        "ambiguous": 1
+      },
+      "missing": {
+        "groove": 0,
+        "absent": 0,
+        "missing": 4,
+        "ambiguous": 0
+      },
+      "ambiguous": {
+        "groove": 0,
+        "absent": 1,
+        "missing": 1,
+        "ambiguous": 3
+      }
+    }
+  },
+  "A-B": {
+    "admission": {
+      "n": 34,
+      "observed": 1.0,
+      "kappa": 1.0,
+      "rows_first_columns_second": {
+        "0": {
+          "0": 13,
+          "1": 0
+        },
+        "1": {
+          "0": 0,
+          "1": 21
+        }
+      }
+    },
+    "both_measured": 21,
+    "specimens": 12,
+    "geometry": {
+      "left_um": {
+        "median_abs": 1.644597000000001,
+        "p90_abs": 3.2895189999999985,
+        "balanced_MAE": 1.850320708333333
+      },
+      "right_um": {
+        "median_abs": 1.6445980000000002,
+        "p90_abs": 6.578389999999999,
+        "balanced_MAE": 1.9187915833333327
+      },
+      "width_um": {
+        "median_abs": 3.2891950000000065,
+        "p90_abs": 6.578390000000002,
+        "balanced_MAE": 3.632062458333334
+      },
+      "depth_um": {
+        "median_abs": 0.15222882863149856,
+        "p90_abs": 0.5210872967471118,
+        "balanced_MAE": 0.3596634526995688
+      },
+      "area_um2": {
+        "median_abs": 4.898392508963866,
+        "p90_abs": 17.763941904557043,
+        "balanced_MAE": 9.300131977534079
+      },
+      "ref_intercept_um": {
+        "median_abs": 0.15568066011237747,
+        "p90_abs": 0.5829875003462348,
+        "balanced_MAE": 0.3889487262391314
+      },
+      "ref_slope": {
+        "median_abs": 0.002333824189963277,
+        "p90_abs": 0.009579770501345395,
+        "balanced_MAE": 0.003899008554377108
+      },
+      "cmae_um": {
+        "median_abs": 0.4061824541135751,
+        "p90_abs": 3.967910295851729,
+        "balanced_MAE": 1.316825631192169
+      }
+    }
+  },
+  "A-auto": {
+    "admission": {
+      "n": 34,
+      "observed": 0.8823529411764706,
+      "kappa": 0.7509157509157509,
+      "rows_first_columns_second": {
+        "0": {
+          "0": 11,
+          "1": 2
+        },
+        "1": {
+          "0": 2,
+          "1": 19
+        }
+      }
+    },
+    "both_measured": 19,
+    "specimens": 12,
+    "geometry": {
+      "left_um": {
+        "median_abs": 1.3453022888194166,
+        "p90_abs": 4.528289373086416,
+        "balanced_MAE": 2.7663365133150557
+      },
+      "right_um": {
+        "median_abs": 1.2767550202776565,
+        "p90_abs": 4.321073590917264,
+        "balanced_MAE": 2.1814733446173546
+      },
+      "width_um": {
+        "median_abs": 2.401680803358758,
+        "p90_abs": 8.001662350071497,
+        "balanced_MAE": 4.365838054756331
+      },
+      "depth_um": {
+        "median_abs": 0.399071051518465,
+        "p90_abs": 2.717707287258804,
+        "balanced_MAE": 1.0066133289627923
+      },
+      "area_um2": {
+        "median_abs": 17.882696038461688,
+        "p90_abs": 77.26629309651732,
+        "balanced_MAE": 28.92550885510744
+      },
+      "ref_intercept_um": {
+        "median_abs": 0.38883035657520537,
+        "p90_abs": 2.731401305034957,
+        "balanced_MAE": 1.0300130217373045
+      },
+      "ref_slope": {
+        "median_abs": 0.005217972932436412,
+        "p90_abs": 0.015953235649594465,
+        "balanced_MAE": 0.006650416636652299
+      },
+      "cmae_um": {
+        "median_abs": 0.5600229309499473,
+        "p90_abs": 3.4007775995863483,
+        "balanced_MAE": 1.5349016215464102
+      }
+    }
+  },
+  "B-auto": {
+    "admission": {
+      "n": 34,
+      "observed": 0.8823529411764706,
+      "kappa": 0.7509157509157509,
+      "rows_first_columns_second": {
+        "0": {
+          "0": 11,
+          "1": 2
+        },
+        "1": {
+          "0": 2,
+          "1": 19
+        }
+      }
+    },
+    "both_measured": 19,
+    "specimens": 12,
+    "geometry": {
+      "left_um": {
+        "median_abs": 1.667930308684813,
+        "p90_abs": 4.448283359562381,
+        "balanced_MAE": 2.6850851122217634
+      },
+      "right_um": {
+        "median_abs": 1.150839260158925,
+        "p90_abs": 3.693428404858359,
+        "balanced_MAE": 1.6413351967353484
+      },
+      "width_um": {
+        "median_abs": 1.9337488413585167,
+        "p90_abs": 7.7638741139056995,
+        "balanced_MAE": 3.471764009657272
+      },
+      "depth_um": {
+        "median_abs": 0.5390074456437706,
+        "p90_abs": 2.7280602677592567,
+        "balanced_MAE": 0.9124641237267218
+      },
+      "area_um2": {
+        "median_abs": 18.214622163074722,
+        "p90_abs": 78.42288250626117,
+        "balanced_MAE": 32.167941044304904
+      },
+      "ref_intercept_um": {
+        "median_abs": 0.5363196435289126,
+        "p90_abs": 2.731401305034957,
+        "balanced_MAE": 0.9209346837802023
+      },
+      "ref_slope": {
+        "median_abs": 0.0052822346883383935,
+        "p90_abs": 0.01791768315582033,
+        "balanced_MAE": 0.007410373962496397
+      },
+      "cmae_um": {
+        "median_abs": 0.673895012640955,
+        "p90_abs": 2.853106681636457,
+        "balanced_MAE": 1.4189813055073561
+      }
+    }
+  },
+  "scope": "first",
+  "method": "Agreement only. Human shoulders and edges. Same numerical smoothing for derived coefficients. No consensus or ground truth.",
+  "dataset": "c304e19533a21c564798fd151dcb12deb2549e2265a1cef4608d47341ca9189a",
+  "source_sha256": [
+    "96518603615bc2a46a84648a450829675948fe4e308546eae64742f111ff099f",
+    "bf0d76d2a657fe9d2d614bb5d1b3c896ed06500a7fe521372c3a87f0b07c9d31"
+  ],
+  "reviewer_codes": [
+    "R01",
+    "R02"
+  ]
+}

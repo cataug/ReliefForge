@@ -1,0 +1,197 @@
+{
+  "results": [
+    {
+      "task": "micro",
+      "model": "unet",
+      "fold": 0,
+      "finished": true,
+      "selected_step": 600,
+      "completed_steps": 600,
+      "seconds": 89.89494809904136,
+      "validation": {
+        "mae_um": 4.762827516304609,
+        "mse_um2": 171.40187043671497,
+        "zero_mae_um": 4.710280194021306,
+        "corr": 0.01249331746583365,
+        "sq_ratio": 0.38344419572213806,
+        "profile_mae_um": 4.539698793337895,
+        "profile_zero_mae_um": 4.437840145367843,
+        "profile_corr": 0.020567660801739215,
+        "rmse_um": 13.092053713482654,
+        "skill0_pct": -1.1155880355058656,
+        "profile_skill0_pct": -2.295230216355848,
+        "flat_pct": 15.384615384615385,
+        "balanced_relative_mae": 1.072272097159986,
+        "balanced_skill0_pct": -7.227209715998595,
+        "median_group_sq_ratio": 0.3244389584612568,
+        "groups": 13,
+        "step": 600
+      },
+      "train_probe": {
+        "mae_um": 1.0050479504474488,
+        "mse_um2": 2.2749631072816205,
+        "zero_mae_um": 0.9323402765925517,
+        "corr": 0.0007518776152778146,
+        "sq_ratio": 0.5180074872144025,
+        "profile_mae_um": 1.0345893800258636,
+        "profile_zero_mae_um": 0.9005068689584732,
+        "profile_corr": -0.007732519957813595,
+        "rmse_um": 1.5082980830331982,
+        "skill0_pct": -7.798405333364311,
+        "profile_skill0_pct": -14.889671105171054,
+        "flat_pct": 0.0,
+        "balanced_relative_mae": 1.0932352592186554,
+        "balanced_skill0_pct": -9.323525921865539,
+        "median_group_sq_ratio": 0.5433021777228864,
+        "groups": 4,
+        "step": 600
+      },
+      "source_signature": "f1cfb2b338d16d2c698c30bfd03434a75d5b7e70cad232751f992ba4f77a5f54",
+      "independent_test_evaluated": false,
+      "acceptable_pilot_validation": false,
+      "warning": "MicroTopo pilot feasibility screen NOT passed; inspect skill/correlation/amplitude, not just MAE"
+    },
+    {
+      "task": "vision",
+      "model": "unet",
+      "fold": 0,
+      "finished": true,
+      "selected_step": 1000,
+      "completed_steps": 1000,
+      "seconds": 150.52274466503877,
+      "validation": {
+        "burr_ap_binned": 0.08431599824512932,
+        "burr_prevalence": 0.0002943856375558036,
+        "burr_dice_positive_05": 0.0,
+        "burr_dice_positive_tuned": 0.1711376175955074,
+        "burr_precision": 0.07406089146862337,
+        "burr_recall": 0.5007404664938911,
+        "burr_image_detection_recall": 0.8333333333333334,
+        "burr_empty_fp": 1.0,
+        "burr_threshold": 0.07121887448942936,
+        "burr_feasible": false,
+        "burr_positive_images": 12,
+        "burr_empty_images": 2,
+        "scratch_ap_binned": 0.028051935872019696,
+        "scratch_prevalence": 6.457737513950892e-05,
+        "scratch_dice_positive_05": 0.0,
+        "scratch_dice_positive_tuned": 0.21725694444444446,
+        "scratch_precision": 0.03494025171520741,
+        "scratch_recall": 0.6489451476793249,
+        "scratch_image_detection_recall": 1.0,
+        "scratch_empty_fp": 0.9166666666666666,
+        "scratch_threshold": 0.21739982067994562,
+        "scratch_feasible": false,
+        "scratch_positive_images": 2,
+        "scratch_empty_images": 12,
+        "mean_ap_binned": 0.05618396705857451,
+        "worst_class_ap_binned": 0.028051935872019696,
+        "mean_positive_dice_tuned": 0.19419728101997594,
+        "worst_class_positive_dice_tuned": 0.1711376175955074,
+        "feasible_empirical_validation": false,
+        "ap_definition": "full-pixel logit histogram, 65536 bins [-24,16]",
+        "threshold_selection_partition": "validation; exploratory, not an independent test",
+        "step": 1000
+      },
+      "train_probe": {
+        "burr_ap_binned": 0.03023754181641138,
+        "burr_prevalence": 0.00024471282958984377,
+        "burr_dice_positive_05": 0.0,
+        "burr_dice_positive_tuned": 0.19885344785191,
+        "burr_precision": 0.03871990653815663,
+        "burr_recall": 0.7233047544816835,
+        "burr_image_detection_recall": 1.0,
+        "burr_empty_fp": 1.0,
+        "burr_threshold": 0.05872255385491195,
+        "burr_feasible": false,
+        "burr_positive_images": 2,
+        "burr_empty_images": 2,
+        "scratch_ap_binned": 0.07931875933898772,
+        "scratch_prevalence": 0.00042743682861328124,
+        "scratch_dice_positive_05": 0.0,
+        "scratch_dice_positive_tuned": 0.1455844155844156,
+        "scratch_precision": 0.06476399560922064,
+        "scratch_recall": 0.500223114680946,
+        "scratch_image_detection_recall": 0.5,
+        "scratch_empty_fp": 1.0,
+        "scratch_threshold": 0.18251657322188963,
+        "scratch_feasible": false,
+        "scratch_positive_images": 2,
+        "scratch_empty_images": 2,
+        "mean_ap_binned": 0.054778150577699546,
+        "worst_class_ap_binned": 0.03023754181641138,
+        "mean_positive_dice_tuned": 0.1722189317181628,
+        "worst_class_positive_dice_tuned": 0.1455844155844156,
+        "feasible_empirical_validation": false,
+        "ap_definition": "full-pixel logit histogram, 65536 bins [-24,16]",
+        "threshold_selection_partition": "validation; exploratory, not an independent test",
+        "step": 1000
+      },
+      "source_signature": "f1cfb2b338d16d2c698c30bfd03434a75d5b7e70cad232751f992ba4f77a5f54",
+      "independent_test_evaluated": false,
+      "warning": "NO FEASIBLE validation operating point; saved thresholds are diagnostic"
+    }
+  ],
+  "errors": [
+    {
+      "task": "micro",
+      "model": "dinov3",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: af5d106b-83d5-4436-a483-621e4915d0e2)')"
+    },
+    {
+      "task": "vision",
+      "model": "dinov3",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: e23d50b2-c0fe-412a-a7c5-5845ec5ed7fd)')"
+    },
+    {
+      "task": "micro",
+      "model": "dinov3_famo",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 407d5506-7984-4571-be45-6dc5f96b437c)')"
+    },
+    {
+      "task": "vision",
+      "model": "dinov3_famo",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 482a47fe-eb21-448c-a4b5-447989926b7a)')"
+    },
+    {
+      "task": "micro",
+      "model": "dinov3_cagrad",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 6bdeda06-bd0e-4e25-98df-ca80d0977766)')"
+    },
+    {
+      "task": "vision",
+      "model": "dinov3_cagrad",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov3: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/timm/convnext_tiny.dinov3_lvd1689m (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: ec9b2f96-15f3-4a12-a4a3-1bb0553bc4cf)')"
+    },
+    {
+      "task": "micro",
+      "model": "dinov2",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov2: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/facebook/dinov2-small (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 3391216e-6c01-4e0e-b32c-89e6a300e1c0)')"
+    },
+    {
+      "task": "vision",
+      "model": "dinov2",
+      "state": "BLOCKED_MODEL",
+      "error": "dinov2: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/facebook/dinov2-small (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 7ac21ddb-e47c-49d1-a039-1cd8f8053af0)')"
+    },
+    {
+      "task": "micro",
+      "model": "reference",
+      "state": "BLOCKED_MODEL",
+      "error": "reference: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/depth-anything/Depth-Anything-V2-Small-hf (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: 647eed15-59d2-4028-9248-dbf4600a8204)')"
+    },
+    {
+      "task": "vision",
+      "model": "reference",
+      "state": "BLOCKED_MODEL",
+      "error": "reference: ConnectionError: (MaxRetryError('HTTPSConnectionPool(host=\\'huggingface.co\\', port=443): Max retries exceeded with url: /api/models/nvidia/segformer-b0-finetuned-ade-512-512 (Caused by NameResolutionError(\"HTTPSConnection(host=\\'huggingface.co\\', port=443): Failed to resolve \\'huggingface.co\\' ([Errno -3] Temporary failure in name resolution)\"))'), '(Request ID: c43553bb-90db-4524-b59c-794cff9acc2d)')"
+    }
+  ]
+}

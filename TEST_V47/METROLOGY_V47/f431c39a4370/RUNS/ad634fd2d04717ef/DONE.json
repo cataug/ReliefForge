@@ -1,0 +1,14 @@
+{
+  "status": "DONE",
+  "profile": "flat_bottom.csv",
+  "profile_id": "ad634fd2d04717ef",
+  "n_candidates": 36,
+  "n_failures": 0,
+  "n_feasible": 28,
+  "n_pareto": 8,
+  "n_robust_feasible": 16,
+  "selected": 33,
+  "compact": 6,
+  "least_violation_index": 2,
+  "elapsed_sec": 0.11551239620894194
+}

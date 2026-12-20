@@ -1,0 +1,9 @@
+reader,status,id
+A,absent,4
+A,ambiguous,5
+A,groove,21
+A,missing,4
+B,absent,4
+B,ambiguous,4
+B,groove,21
+B,missing,5

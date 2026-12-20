@@ -1,0 +1,15 @@
+{
+  "job": {
+    "id": "ti__pgnn__f0",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "pgnn",
+    "fold": 0,
+    "seed": 42,
+    "blocked": "No physics.json: physical units and beam calibration are unconfirmed",
+    "signature": "b53b5a499e9e819c2d7ba80c5bb3ac441bda5dc9e7d4d4144b6d23c550001288"
+  },
+  "signature": "b53b5a499e9e819c2d7ba80c5bb3ac441bda5dc9e7d4d4144b6d23c550001288",
+  "status": "BLOCKED",
+  "reason": "No physics.json: physical units and beam calibration are unconfirmed"
+}

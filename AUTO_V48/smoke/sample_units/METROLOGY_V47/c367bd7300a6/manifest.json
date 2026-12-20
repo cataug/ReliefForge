@@ -1,0 +1,1034 @@
+[
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/004c04b87938194d.npz",
+    "profile_id": "4ab7875ce2bd83bb",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/4ab7875ce2bd83bb",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/031495f0df87a5f8.npz",
+    "profile_id": "3d8e15aa49b7ef16",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/3d8e15aa49b7ef16",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/057c6488c6bf187b.npz",
+    "profile_id": "9e73b4f23224f33c",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/9e73b4f23224f33c",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/05e0d6484dea4741.npz",
+    "profile_id": "80a0da1411bb94cc",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/80a0da1411bb94cc",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/0a1bb8002119bf57.npz",
+    "profile_id": "d21248a61329acac",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/d21248a61329acac",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/0a9bf702961def9c.npz",
+    "profile_id": "81c40964c8517e1d",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/81c40964c8517e1d",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/0fa5301cb26a77e9.npz",
+    "profile_id": "da185e5da7e3df09",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/da185e5da7e3df09",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/3947923d2afcf063.npz",
+    "profile_id": "5e0d8d81b71013e0",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/5e0d8d81b71013e0",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/3c70af577a0a01f2.npz",
+    "profile_id": "9adaf6f888b06523",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/9adaf6f888b06523",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/3d186c767d81901f.npz",
+    "profile_id": "43fcb5c8095c89a4",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/43fcb5c8095c89a4",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/4337668806fc7cf5.npz",
+    "profile_id": "59c98295b7305cd2",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/59c98295b7305cd2",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/4452f521703087bf.npz",
+    "profile_id": "6e56cde3adde72ec",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/6e56cde3adde72ec",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/488069b216844f82.npz",
+    "profile_id": "315c7b90a597dd5d",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/315c7b90a597dd5d",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/4cd4ce3fc9ff0a3f.npz",
+    "profile_id": "13407a3d1c5a87b8",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/13407a3d1c5a87b8",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/515ab6cb1cc1ca02.npz",
+    "profile_id": "a0644601dc752d80",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/a0644601dc752d80",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/5610d6f2498b3cf9.npz",
+    "profile_id": "3b08b6ba1d9b4602",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/3b08b6ba1d9b4602",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/564202391d43ad65.npz",
+    "profile_id": "ae2c53084980d598",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/ae2c53084980d598",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/57ffc55ec40e714c.npz",
+    "profile_id": "a8ed1b5bda6f97fe",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/a8ed1b5bda6f97fe",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/5945efb35a3379cf.npz",
+    "profile_id": "22177a051e8ad38a",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/22177a051e8ad38a",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/5ed9ff12fbd99603.npz",
+    "profile_id": "3c22e3b25598b58f",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/3c22e3b25598b58f",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/65b79524b7d33c19.npz",
+    "profile_id": "4361579a15e5ec33",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/4361579a15e5ec33",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/67ca637c5bd40e8e.npz",
+    "profile_id": "0a684788a4ccf8ca",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/0a684788a4ccf8ca",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/73014f6a8afd9c8b.npz",
+    "profile_id": "89fb11ff8373a779",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/89fb11ff8373a779",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  },
+  {
+    "path": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/PROFILES/7a842cc48abdd09e.npz",
+    "profile_id": "27a8f19236a274ee",
+    "out": "/home/tahiti/ReliefForge/AUTO_V48/smoke/sample_units/METROLOGY_V47/c367bd7300a6/RUNS/27a8f19236a274ee",
+    "config": {
+      "version": "4.7.0",
+      "mode": "smoke",
+      "bases": [
+        "polynomial",
+        "chebyshev",
+        "bernstein",
+        "bspline"
+      ],
+      "ranks": [
+        3,
+        5,
+        8
+      ],
+      "lambdas": [
+        0.0,
+        1e-06,
+        0.001
+      ],
+      "bootstrap": 32,
+      "tolerances": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "sensitivity": [
+        0.01,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "width_threshold": 0.05,
+      "negative_limit": 0.01,
+      "block_fraction": 0.05,
+      "polarity": "valley",
+      "nonnegative": false,
+      "seed": 42
+    }
+  }
+]

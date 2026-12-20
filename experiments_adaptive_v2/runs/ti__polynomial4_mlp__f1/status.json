@@ -1,0 +1,23 @@
+{
+  "job": {
+    "id": "ti__polynomial4_mlp__f1",
+    "block": "ti",
+    "dataset": "ti",
+    "model": "polynomial4_mlp",
+    "fold": 1,
+    "seed": 42,
+    "signature": "cdbd49e633a3180b0b124503012fe12cabc7967c8361d07426b845993d2412d4"
+  },
+  "signature": "cdbd49e633a3180b0b124503012fe12cabc7967c8361d07426b845993d2412d4",
+  "status": "DONE",
+  "pid": 815624,
+  "device": "cpu",
+  "runtime_threads": 1,
+  "started": 1794072430.729179,
+  "nice": 19,
+  "seconds": 1.224001407623291,
+  "model_fits": 1,
+  "scale_um": 8.837528228759766,
+  "training_groups": 9,
+  "uncertainty_type": "training_residual_floor"
+}

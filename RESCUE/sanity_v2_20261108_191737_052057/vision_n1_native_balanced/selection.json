@@ -1,0 +1,43 @@
+{
+  "partition": "train",
+  "indices": [
+    53
+  ],
+  "ids": [
+    "cfdc144257731618f3"
+  ],
+  "scale_um": 1.0,
+  "original_loss": false,
+  "rank": 9,
+  "initial_device": "cuda",
+  "original_config": {
+    "size": 224,
+    "length": 224,
+    "rank": 9,
+    "epochs": 80,
+    "patience": 12,
+    "batch_size": 4,
+    "workers": 0,
+    "lr": 0.001,
+    "foundation_lr": 0.0001,
+    "foundation_tune": "head",
+    "smooth": 1e-05,
+    "amp": true,
+    "device": "auto",
+    "cpu_threads": 4,
+    "process_epochs": 400,
+    "process_patience": 50,
+    "process_lr": 0.003,
+    "physics_weight": 0.1,
+    "corruptions": true,
+    "seed": 42,
+    "ensemble_members": 3,
+    "train_fraction": 1.0,
+    "holdout_material": null,
+    "holdout_feature": null,
+    "holdout_tail": "high",
+    "holdout_ratio": 0.2,
+    "extended": false,
+    "covariance": "full"
+  }
+}

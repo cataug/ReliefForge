@@ -1,0 +1,13 @@
+{
+  "H": 12.488283201488247,
+  "W": 58.093490798200435,
+  "A": 480.21473802221095,
+  "centroid": 2.095928976084235,
+  "left": -28.683663684625174,
+  "right": 29.409827113575265,
+  "width_threshold": 0.6244141600744124,
+  "n_points": 151,
+  "block_length": 8,
+  "source": "/home/tahiti/ReliefForge/TEST_V47/PROFILES/asymmetric.csv",
+  "profile_id": "1491a663ec8aa386"
+}

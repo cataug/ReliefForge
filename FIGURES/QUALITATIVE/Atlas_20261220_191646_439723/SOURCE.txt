@@ -1,0 +1,4 @@
+RF6 full
+/home/tahiti/ReliefForge/ReliefForge_6_0/work/full
+/home/tahiti/ReliefForge/STATS/RFSEG2_20261220_094449_848287
+[]

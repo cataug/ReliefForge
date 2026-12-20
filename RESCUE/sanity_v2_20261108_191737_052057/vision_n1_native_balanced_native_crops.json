@@ -1,0 +1,16 @@
+[
+  {
+    "index": 53,
+    "id": "cfdc144257731618f3",
+    "source": "Groove/val/000053.jpg",
+    "partition": "train",
+    "x0": 811,
+    "y0": 432,
+    "patch_size": 128,
+    "native_width": 1280,
+    "native_height": 1024,
+    "positive_burr": 210,
+    "positive_scratch": 0,
+    "foreground_pct": 1.28173828125
+  }
+]
